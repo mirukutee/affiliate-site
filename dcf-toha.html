@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0653a6">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://tousiportal.jp/dcf-toha.html">
+<title>DCF法（割引キャッシュフロー法）とは？企業価値・理論株価の計算方法を初心者向けに解説</title>
+<meta name="description" content="DCF法（割引キャッシュフロー法）とは、将来のキャッシュフローを現在価値に換算して企業価値を評価する方法です。WACC・永久成長率・ターミナルバリューの意味や、事業価値・株主価値・理論株価の計算方法を初心者向けに解説します。">
+<meta name="author" content="ミルクティー情報発信">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="DCF法（割引キャッシュフロー法）とは？企業価値・理論株価の計算方法を初心者向けに解説">
+<meta property="og:description" content="DCF法（割引キャッシュフロー法）とは、将来のキャッシュフローを現在価値に換算して企業価値を評価する方法です。WACC・永久成長率・ターミナルバリューの意味や、事業価値・株主価値・理論株価の計算方法を初心者向けに解説します。">
+<meta property="og:url" content="https://tousiportal.jp/dcf-toha.html">
+<meta property="og:image" content="https://tousiportal.jp/sonota/dcf-toha-ogp.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DCF法（割引キャッシュフロー法）による将来キャッシュフローの現在価値と企業価値・理論株価の計算方法を初心者向けに解説">
+<meta property="og:site_name" content="投資ポータル.jp">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@QwZd0ksG2138610">
+<meta name="twitter:creator" content="@QwZd0ksG2138610">
+<meta name="twitter:title" content="DCF法（割引キャッシュフロー法）とは？企業価値・理論株価の計算方法を初心者向けに解説">
+<meta name="twitter:description" content="DCF法（割引キャッシュフロー法）とは、将来のキャッシュフローを現在価値に換算して企業価値を評価する方法です。WACC・永久成長率・ターミナルバリューの意味や、事業価値・株主価値・理論株価の計算方法を初心者向けに解説します。">
+<meta name="twitter:image" content="https://tousiportal.jp/sonota/dcf-toha-ogp.webp">
+<meta name="twitter:image:alt" content="DCF法（割引キャッシュフロー法）による将来キャッシュフローの現在価値と企業価値・理論株価の計算方法を初心者向けに解説">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu-card.css">
+<link rel="stylesheet" href="sidebar.css">
+<link rel="stylesheet" href="table.css">
+<link rel="stylesheet" href="header.css">
+<style>
+
+    .dcf-page #main{min-width:0;width:100%;max-width:1120px;overflow:visible;padding:24px;background:#f7fafc}
+    .dcf-page .anime-item{padding:24px;margin:20px 0;background:#fff;border:1px solid #d4e0e8;box-shadow:none}
+    .dcf-page .title{font-size:clamp(1.55rem,3vw,2.25rem);line-height:1.55;color:#103753;margin:12px 0 18px}
+    .dcf-page .anime-title{font-size:1.45rem;line-height:1.55;color:#123f5b;border-color:#087f8c}
+    .dcf-page #main p,.dcf-page #main li,.dcf-page #main dd{font-size:1rem;line-height:1.95}
+    .dcf-page #main p{margin:12px 0}.dcf-page #main li{margin:8px 0}
+    .dcf-page #main h3{font-size:1.12rem;color:#124a69;margin:24px 0 8px}
+    .dcf-page #main a{color:#075e9b;text-underline-offset:3px;overflow-wrap:anywhere}
+    .dcf-page .eyebrow{font-weight:700;letter-spacing:.12em;color:#087781;font-size:.85rem!important}
+    .dcf-page .meta,.dcf-page .source-note{font-size:.86rem!important;color:#526574}
+    .dcf-page .note,.dcf-page .formula,.dcf-page .readmore{padding:15px 18px;border-left:4px solid #16848b;background:#eff8f8;border-radius:0 8px 8px 0;margin:16px 0}
+    .dcf-page .note--gold{border-color:#b18428;background:#fff8e8}.dcf-page .formula{font-weight:700;font-size:1.12rem;line-height:1.8}.dcf-page .readmore{border-color:#448cc3;background:#f0f7fd}
+    .dcf-page .toc ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 24px;padding-left:22px}
+    .dcf-page .table-scroll{overflow-x:auto;max-width:100%;border:1px solid #cbdce6;border-radius:8px;margin:16px 0;overscroll-behavior-x:contain}
+    .dcf-page .hub-table{border-collapse:collapse;width:100%;min-width:0;table-layout:auto;font-size:.94rem;line-height:1.8;background:#fff}
+    .dcf-page .hub-table caption{text-align:left;padding:14px;font-weight:700;color:#174661;background:#eef5fa;caption-side:top}
+    .dcf-page .hub-table th,.dcf-page .hub-table td{border:1px solid #d5e0e7;padding:14px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+    .dcf-page .hub-table thead th{color:#fff;background:#16465f}.dcf-page .hub-table tbody th{background:#f0f6f9;color:#16465f;width:auto}.dcf-page .hub-table tbody tr:nth-child(even) td{background:#f8fbfc}
+    .dcf-page .hero-image{display:block;width:100%;max-width:860px;height:auto;margin:0 auto;border:1px solid #d9e4ee;border-radius:12px}
+    .dcf-page .flow{list-style:none;counter-reset:step;padding:0!important;margin:20px 0}.dcf-page .flow li{counter-increment:step;position:relative;padding:18px 20px 18px 64px;background:#f1f7fa;border:1px solid #d0e0e9;border-radius:8px;margin:0 0 24px!important}.dcf-page .flow li:before{content:counter(step);position:absolute;left:16px;top:18px;background:#12627d;color:#fff;border-radius:50%;width:32px;height:32px;text-align:center;line-height:32px}.dcf-page .flow li:not(:last-child):after{content:'↓';position:absolute;bottom:-29px;left:29px;color:#12627d;font-size:24px}.dcf-page .flow strong{display:block}
+    .dcf-page .link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.dcf-page .link-card{border:1px solid #ccdee9;border-radius:8px;padding:15px;background:#f8fbfd}.dcf-page .link-card p{font-size:.92rem!important;margin:8px 0 0!important}.dcf-page dt{font-weight:700;color:#154c67;margin-top:20px}.dcf-page dd{margin:6px 0 18px}.dcf-page section[id]{scroll-margin-top:90px}.dcf-page .source-list{padding-left:22px}.dcf-page .source-list li{font-size:.9rem!important}
+    @media(max-width:768px){.dcf-page #main{padding:12px;max-width:100%}.dcf-page .anime-item{padding:18px 14px}.dcf-page .anime-title{font-size:1.2rem}.dcf-page .toc ul,.dcf-page .link-grid{grid-template-columns:1fr}.dcf-page #main p,.dcf-page #main li,.dcf-page #main dd{font-size:.96rem}.dcf-page .hub-table{font-size:.9rem}.dcf-page .flow li{padding-left:58px}.dcf-page .breadcrumb{font-size:.8rem}}
+    @media print{#header,#sidebar,#footer,.skip,.toc{display:none!important}.dcf-page .container{display:block;margin:0;padding:0}.dcf-page #main{max-width:none;padding:0}.dcf-page .table-scroll{overflow:visible}.dcf-page .hub-table{min-width:0;font-size:9pt}}
+  
+
+.dcf-page #main{flex:1 1 0;min-width:0;overflow-wrap:anywhere}
+.dcf-page .anime-item:hover{transform:none;box-shadow:none}
+.dcf-page #main a{text-decoration:underline}
+.dcf-page #main h3{line-height:1.6}
+.dcf-page .hub-table th,.dcf-page .hub-table td{white-space:normal;letter-spacing:normal;word-break:normal}
+.dcf-page .hub-table:has(th:nth-child(4)){min-width:590px}
+.dcf-page .hub-table.sensitivity{min-width:340px;font-variant-numeric:tabular-nums}
+.dcf-page .sensitivity td{text-align:right;background:#f0f6fa}
+.dcf-page .sensitivity tr:nth-child(2) td:nth-child(3){background:#dcebf5;outline:2px solid #12627d;outline-offset:-2px}
+.dcf-page .base-case{color:#12465f}
+.dcf-page .diagram{margin:20px 0;padding:16px;border:1px solid #d0e0e9;border-radius:10px;background:#f7fbfd}
+.dcf-page figcaption{font-weight:700;color:#174661;font-size:.95rem;margin:8px 0 12px;line-height:1.6}
+.dcf-page .bar-row{display:grid;grid-template-columns:5.5em minmax(0,1fr) 4.5em;gap:8px;align-items:center;margin:10px 0;font-size:.9rem;font-variant-numeric:tabular-nums}
+.dcf-page .bar-track{height:20px;background:#e2ebf0;border-radius:4px;overflow:hidden}
+.dcf-page .bar-track span{display:block;height:100%;background:#16848b;border-radius:3px}
+.dcf-page .bar-track .adjust{background:#b18428}.dcf-page .bar-track .subtract{background:#7894ac}
+.dcf-page .stack{display:flex;height:26px;overflow:hidden;border-radius:5px}.dcf-page .stack span:first-child{background:#8db4cc}.dcf-page .stack span:last-child{background:#12627d}
+.dcf-page .timeline{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.dcf-page .timeline span{padding:9px 5px;background:#e8f1f6;border-radius:5px;text-align:center;font-size:.85rem}.dcf-page .timeline .terminal{background:#d4e9eb;font-weight:700}
+.dcf-page .branches{display:grid;grid-template-columns:1fr 1fr;gap:12px}.dcf-page .branches>div{padding:12px;background:white;border:1px solid #d0e0e9;border-radius:8px;text-align:center}.dcf-page .result{text-align:center;font-weight:700;padding:12px;background:#e4f3f2;color:#12465f;border-radius:8px}
+.dcf-page details{border:1px solid #d4e0e8;border-radius:8px;margin:10px 0;padding:13px 16px}.dcf-page summary{cursor:pointer;font-weight:700;color:#154c67}
+.dcf-page .checklist{list-style:none;columns:2;column-gap:28px}.dcf-page .checklist li{break-inside:avoid}.dcf-page .review-link{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.dcf-page .review-link img{width:150px;height:auto;margin:0}
+.dcf-page .skip{position:absolute;left:8px;top:8px;transform:translateY(-200%);z-index:999;background:white;padding:8px}.dcf-page .skip:focus{transform:none}
+.dcf-page #header{min-height:183.75px}
+@media(min-width:769px){.dcf-page #sidebar{flex:0 0 240px;min-width:240px}}
+@media(max-width:768px){.dcf-page #main{flex:auto;width:100%}.dcf-page .timeline{grid-template-columns:repeat(2,minmax(0,1fr))}.dcf-page .timeline .terminal{grid-column:1/-1}.dcf-page .branches{grid-template-columns:1fr}.dcf-page .checklist{columns:1}.dcf-page .diagram{padding:10px}.dcf-page .hub-table th,.dcf-page .hub-table td{padding:9px}.dcf-page .bar-row{grid-template-columns:4.5em minmax(0,1fr) 4em;font-size:.8rem}.dcf-page .formula{font-size:1rem!important;padding:12px}.dcf-page .hub-table.sensitivity{font-size:.8rem}}
+@media(prefers-reduced-motion:reduce){.dcf-page .anime-item{transition:none}}
+
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://tousiportal.jp/dcf-toha.html#article",
+  "headline": "DCF法（割引キャッシュフロー法）とは？企業価値・理論株価の計算方法を初心者向けに解説",
+  "description": "DCF法（割引キャッシュフロー法）とは、将来のキャッシュフローを現在価値に換算して企業価値を評価する方法です。WACC・永久成長率・ターミナルバリューの意味や、事業価値・株主価値・理論株価の計算方法を初心者向けに解説します。",
+  "datePublished": "2026-11-28",
+  "dateModified": "2026-11-28",
+  "inLanguage": "ja",
+  "articleSection": "企業分析・財務指標",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://tousiportal.jp/dcf-toha.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "ミルクティー",
+    "url": "https://tousiportal.jp/profile.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "投資ポータル.jp",
+    "url": "https://tousiportal.jp/"
+  },
+  "image": [
+    "https://tousiportal.jp/sonota/dcf-toha-ogp.webp"
+  ]
+}</script><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://tousiportal.jp/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "記事一覧",
+      "item": "https://tousiportal.jp/column.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "DCF法とは？",
+      "item": "https://tousiportal.jp/dcf-toha.html"
+    }
+  ]
+}</script>
+</head>
+<body class="dcf-page" id="top">
+<a class="skip" href="#main">本文へ移動</a><div id="header"></div>
+<div class="container">
+<aside id="sidebar"></aside><main id="main" tabindex="-1"><nav aria-label="パンくず"><ol class="breadcrumb">
+<li class="breadcrumb-item"><a href="index.html">ホーム</a></li>
+<li class="breadcrumb-item"><a href="column.html">記事一覧</a></li>
+<li class="breadcrumb-item" aria-current="page">DCF法とは？</li>
+</ol></nav><p class="eyebrow">企業分析・財務指標</p>
+<h1 class="title">DCF法（割引キャッシュフロー法）とは？企業価値・理論株価の計算方法を初心者向けに解説</h1>
+<p class="meta">公開・最終更新：<time datetime="2026-11-28">2026年11月28日</time> ／ <a href="profile.html">管理人プロフィール</a></p>
+<p>企業の利益や資本コストは、どのように企業価値や理論株価につながるのでしょうか。DCF法を使い、将来キャッシュフロー、WACC、継続価値から事業価値を計算する流れを、架空の数値例と比較表で整理します。</p>
+<figure><img class="hero-image" src="sonota/dcf-toha.webp" alt="DCF法（割引キャッシュフロー法）による将来キャッシュフローの現在価値と企業価値・理論株価の計算方法を初心者向けに解説" width="1200" height="630" fetchpriority="high" decoding="async"><figcaption>将来の現金を現在価値に換算するDCF法。推計値は将来の株価を保証しません。</figcaption></figure><nav class="anime-item toc" aria-label="記事内目次"><h2 class="anime-title">目次</h2>
+<ul>
+<li><a href="#definition">DCF法（割引キャッシュフロー法）とは？</a></li>
+<li><a href="#present-value">なぜ将来のお金を現在価値に割り引くのか？</a></li>
+<li><a href="#structure">DCF法の基本的な計算構造</a></li>
+<li><a href="#cash-flow">DCF法で使用するFCF・FCFF・FCFE</a></li>
+<li><a href="#discount-rate">割引率とは？WACC・CAPMとの関係</a></li>
+<li><a href="#rate-impact">割引率が高くなると企業価値が低下する理由</a></li>
+<li><a href="#terminal">ターミナルバリュー（継続価値）とは？</a></li>
+<li><a href="#growth">永久成長率とは？</a></li>
+<li><a href="#example">DCF法を実際に計算してみよう</a></li>
+<li><a href="#value-bridge">事業価値・企業価値・株主価値・時価総額の違い</a></li>
+<li><a href="#share-value">DCF法で理論株価を計算する方法</a></li>
+<li><a href="#sensitivity">DCF法の感応度分析とは？</a></li>
+<li><a href="#scenario">楽観・基本・悲観シナリオの考え方</a></li>
+<li><a href="#roic">DCF法とROIC・成長率の関係</a></li>
+<li><a href="#comparison">DCF法とPER・PBR・EV/EBITDAの違い</a></li>
+<li><a href="#practice">DCF法は実際にどのような場面で使われるのか？</a></li>
+<li><a href="#difficult">DCF法が難しい企業・適用上の注意</a></li>
+<li><a href="#pros-cons">DCF法のメリット・デメリット</a></li>
+<li><a href="#misunderstanding">初心者が誤解しやすいポイント</a></li>
+<li><a href="#caution">投資における注意点</a></li>
+<li><a href="#check">初心者向けチェックリスト</a></li>
+<li><a href="#faq">FAQ｜よくある質問</a></li>
+<li><a href="#summary">まとめ</a></li>
+<li><a href="#related">関連記事・関連教材</a></li>
+<li><a href="#sources">参考資料・出典</a></li>
+</ul></nav><section id="definition" class="anime-item" aria-labelledby="definition-title"><h2 id="definition-title" class="anime-title">DCF法（割引キャッシュフロー法）とは？</h2>
+<p>DCF法（Discounted Cash Flow Method、ディーシーエフ法）は、企業や資産が将来生み出すと予想されるキャッシュフローを、時間価値とリスクに応じた割引率で現在価値に換算し、価値を推計する方法です。割引キャッシュフロー法、ディスカウンテッド・キャッシュフロー法とも呼ばれます。</p>
+<p class="note"><strong>企業が将来生み出すお金を、今の価値に換算して企業の価値を考える方法</strong>です。現在の利益だけでなく将来の資金創出力に注目します。</p>
+<p>株式や企業価値の評価、M&amp;A、TOB、設備投資、新規事業、不動産などの収益資産の評価、経営戦略や資本配分の検討に使われます。ただし将来の業績や株価を正確に予測するものではなく、仮定に基づく評価です。</p></section><section id="present-value" class="anime-item" aria-labelledby="present-value-title"><h2 id="present-value-title" class="anime-title">なぜ将来のお金を現在価値に割り引くのか？</h2>
+<p>今すぐ受け取る100万円と、1年後に受け取る100万円。今の100万円は運用や事業に利用できるため、受け取りを待つことで機会費用が生じます。金利やインフレによる購買力の変化、事業リスクや業績悪化、受け取りそのものの不確実性もあります。これが貨幣の時間価値（Time Value of Money）を考える出発点です。</p>
+<p>割引率はインフレ率だけではなく、時間価値やリスクに対応する要求収益率を反映します。</p>
+<p class="formula">PV ＝ FV ÷ (1＋r)<sup>n</sup></p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="記号の意味"><table class="hub-table ">
+<caption>記号の意味</caption>
+<thead><tr>
+<th scope="col">記号</th>
+<th scope="col">意味</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">PV</th>
+<td>現在価値</td>
+</tr>
+<tr>
+<th scope="row">FV</th>
+<td>将来受け取る金額</td>
+</tr>
+<tr>
+<th scope="row">r</th>
+<td>割引率（年率を小数で代入）</td>
+</tr>
+<tr>
+<th scope="row">n</th>
+<td>経過年数</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-scroll" tabindex="0" role="region" aria-label="将来受け取る100万円の現在価値（割引率5％）"><table class="hub-table ">
+<caption>将来受け取る100万円の現在価値（割引率5％）</caption>
+<thead><tr>
+<th scope="col">受取時期</th>
+<th scope="col">現在価値</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">現在</th>
+<td>100.00万円</td>
+</tr>
+<tr>
+<th scope="row">1年後</th>
+<td>95.24万円</td>
+</tr>
+<tr>
+<th scope="row">2年後</th>
+<td>90.70万円</td>
+</tr>
+<tr>
+<th scope="row">3年後</th>
+<td>86.38万円</td>
+</tr>
+<tr>
+<th scope="row">5年後</th>
+<td>78.35万円</td>
+</tr>
+<tr>
+<th scope="row">10年後</th>
+<td>61.39万円</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="diagram"><figcaption>図解：受取時期と現在価値（年率5％、単位：万円）</figcaption><div class="bar-row">
+<span>0年後</span><div class="bar-track"><span style="width:100.000%"></span></div>
+<strong>100.00</strong>
+</div>
+<div class="bar-row">
+<span>1年後</span><div class="bar-track"><span style="width:95.238%"></span></div>
+<strong>95.24</strong>
+</div>
+<div class="bar-row">
+<span>2年後</span><div class="bar-track"><span style="width:90.703%"></span></div>
+<strong>90.70</strong>
+</div>
+<div class="bar-row">
+<span>3年後</span><div class="bar-track"><span style="width:86.384%"></span></div>
+<strong>86.38</strong>
+</div>
+<div class="bar-row">
+<span>5年後</span><div class="bar-track"><span style="width:78.353%"></span></div>
+<strong>78.35</strong>
+</div>
+<div class="bar-row">
+<span>10年後</span><div class="bar-track"><span style="width:61.391%"></span></div>
+<strong>61.39</strong>
+</div></figure><p>割引率が正で一定なら、同じ金額を受け取る時期が遠いほど現在価値は小さくなります。年率5％では、今の約95.24万円が1年後の100万円に相当します（説明用の仮定）。</p></section><section id="structure" class="anime-item" aria-labelledby="structure-title"><h2 id="structure-title" class="anime-title">DCF法の基本的な計算構造</h2>
+<p>各年度末の予想キャッシュフローを、それぞれの受取時期に応じて割り引き、合計します。</p>
+<p class="formula">V ＝ CF<sub>1</sub> ÷ (1＋r) ＋ CF<sub>2</sub> ÷ (1＋r)<sup>2</sup> ＋ … ＋ CF<sub>n</sub> ÷ (1＋r)<sup>n</sup></p>
+<p>Vは現在価値、CFは各年度の予想キャッシュフロー、rは割引率、nは予測期間です。事業がその後も継続すると仮定する場合は、予測期間後の価値（ターミナルバリュー：TV）の現在価値も加えます。</p>
+<p class="formula">事業価値 ＝ 予測期間のFCFFの現在価値合計 ＋ TV ÷ (1＋WACC)<sup>n</sup></p>
+<figure class="diagram"><figcaption>図解：DCF法の全体構造</figcaption><ol class="flow">
+<li>将来の企業業績を予測</li>
+<li>売上・利益・再投資から将来キャッシュフローを推計</li>
+<li>リスクと資本構成に応じて割引率を設定</li>
+<li>各年度の現在価値を計算</li>
+<li>予測期間後の成長率を設定し、TVを計算・割引</li>
+<li>両者を合計して事業価値を推計</li>
+<li>現金・負債等を調整し、株主価値と1株当たり価値を推計</li>
+</ol></figure></section><section id="cash-flow" class="anime-item" aria-labelledby="cash-flow-title"><h2 id="cash-flow-title" class="anime-title">DCF法で使用するFCF・FCFF・FCFE</h2>
+<p>会計上の利益は現金の増減とは一致しません。DCFでは評価対象に対応するキャッシュフローを使います。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="利益とキャッシュフローの違い"><table class="hub-table ">
+<caption>利益とキャッシュフローの違い</caption>
+<thead><tr>
+<th scope="col">項目</th>
+<th scope="col">主な意味</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">営業利益</th>
+<td>本業の会計上の利益</td>
+</tr>
+<tr>
+<th scope="row">純利益</th>
+<td>利息・税金等を反映した会計上の最終利益</td>
+</tr>
+<tr>
+<th scope="row">営業CF</th>
+<td>営業活動による現金の増減</td>
+</tr>
+<tr>
+<th scope="row">一般的なFCF</th>
+<td>営業CFから設備投資等を控除した資金余力の目安</td>
+</tr>
+</tbody>
+</table></div>
+<h3>FCFF（Free Cash Flow to the Firm）</h3>
+<p>事業から生まれ、株主と債権者の双方に帰属する資金です。資金調達方法の影響を分離して事業価値を求めます。</p>
+<p class="formula">FCFF ＝ NOPAT ＋ 減価償却費 − 設備投資額 − 営業運転資本の増加額</p>
+<p class="formula">NOPAT（税引後営業利益）＝ 営業利益 × (1−税率)</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="FCFFの計算例（架空）"><table class="hub-table ">
+<caption>FCFFの計算例（架空）</caption>
+<thead><tr>
+<th scope="col">項目</th>
+<th scope="col">金額</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">NOPAT</th>
+<td>6億円</td>
+</tr>
+<tr>
+<th scope="row">減価償却費</th>
+<td>＋2億円</td>
+</tr>
+<tr>
+<th scope="row">設備投資</th>
+<td>−2.5億円</td>
+</tr>
+<tr>
+<th scope="row">営業運転資本の増加</th>
+<td>−0.5億円</td>
+</tr>
+<tr>
+<th scope="row">FCFF</th>
+<td>5億円</td>
+</tr>
+</tbody>
+</table></div>
+<p>減価償却費は原則として当期の現金支出を伴わないため加算し、設備投資は現金支出なので控除します。売掛金や在庫が増え、買掛金などの増加で賄えなければ営業運転資本が増加し、現金を必要とします。逆に減少すればCFを押し上げる場合があります。現金や有利子負債などの金融項目を無条件に営業運転資本に含めません。実務では税率、非現金費用、リース、投資等を適切に調整します。</p>
+<h3>FCFE（Free Cash Flow to Equity）</h3>
+<p>必要な再投資や負債に伴う資金の増減を反映した、株主に帰属するCFです。実際に支払われる配当そのものではありません。</p>
+<p class="formula">FCFE ＝ FCFF − 税引後支払利息 ＋ 純借入額</p>
+<p>純借入額は新規借入から元本返済を差し引いた額です。上式は税効果等を簡略化した関係式です。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="FCF・FCFF・FCFEの比較"><table class="hub-table ">
+<caption>FCF・FCFF・FCFEの比較</caption>
+<thead><tr>
+<th scope="col">比較</th>
+<th scope="col">一般的なFCF</th>
+<th scope="col">FCFF</th>
+<th scope="col">FCFE</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">意味</th>
+<td>資金余力</td>
+<td>株主・債権者に帰属</td>
+<td>株主に帰属</td>
+</tr>
+<tr>
+<th scope="row">計算</th>
+<td>営業CF−設備投資など</td>
+<td>NOPAT＋非現金費用−再投資など</td>
+<td>FCFF−税引後利息＋純借入など</td>
+</tr>
+<tr>
+<th scope="row">用途</th>
+<td>資金創出力</td>
+<td>事業価値評価</td>
+<td>株主価値評価</td>
+</tr>
+<tr>
+<th scope="row">割引率</th>
+<td>定義に応じる</td>
+<td>WACC</td>
+<td>株主資本コスト</td>
+</tr>
+</tbody>
+</table></div>
+<p class="note">FCFには複数の定義があります。営業CFから設備投資を引いた数値を、利息や税金等の調整なしにFCFFとして使えるとは限りません。</p>
+<p class="readmore">関連：<a href="free-cash-flow-toha.html">フリーキャッシュフロー（FCF）</a> ／ <a href="unten-shihon-toha.html">運転資本</a> ／ <a href="eigyou-keijou-junrieki-chigai.html">営業利益・経常利益・純利益</a> ／ <a href="ebitda-toha.html">EBITDA</a></p></section><section id="discount-rate" class="anime-item" aria-labelledby="discount-rate-title"><h2 id="discount-rate-title" class="anime-title">割引率とは？WACC・CAPMとの関係</h2>
+<p>割引率は将来CFを現在価値に換算するための率です。CFの帰属先とリスクに合わせることが重要です。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="キャッシュフローと割引率の対応"><table class="hub-table ">
+<caption>キャッシュフローと割引率の対応</caption>
+<thead><tr>
+<th scope="col">評価対象</th>
+<th scope="col">割引率</th>
+<th scope="col">求める価値</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">FCFF</th>
+<td>WACC</td>
+<td>事業価値</td>
+</tr>
+<tr>
+<th scope="row">FCFE</th>
+<td>株主資本コスト</td>
+<td>株主価値</td>
+</tr>
+<tr>
+<th scope="row">配当金</th>
+<td>株主資本コスト</td>
+<td>株主価値（DDM）</td>
+</tr>
+</tbody>
+</table></div>
+<p>FCFFを株主資本コストで、FCFEをWACCで割り引くと、評価対象と要求収益率がずれます。円建てには円建て、米ドル建てには米ドル建て、名目CFには名目率、実質CFには実質率、税引前・税引後もそれぞれ対応する割引率を使い、事業リスクも整合させます。</p>
+<h3>CAPMから株主資本コストを求める</h3>
+<p>リスクフリーレート2％、β1.2、株式リスクプレミアム5％と仮定します。</p>
+<p class="formula">株主資本コスト ＝ 2％ ＋ 1.2 × 5％ ＝ 8％</p>
+<h3>WACCから事業全体の資本コストを求める</h3>
+<p>株主資本の時価60億円、有利子負債の時価40億円、株主資本コスト8％、税引前負債コスト3％、税率30％と仮定します。</p>
+<p class="formula">WACC ＝ 0.6 × 8％ ＋ 0.4 × 3％ × (1−0.30) ＝ 5.64％</p>
+<p>この値は架空の年率です。以下ではWACCを一定とする簡略モデルを使用します。実務では目標資本構成や将来のリスクに応じて調整する場合があります。WACCに使う市場時価とDCFで推計する価値は別のもので、一致するとは限りません。</p>
+<p class="readmore">関連：<a href="capm-toha.html">CAPM（資本資産価格モデル）</a> ／ <a href="wacc-toha.html">WACC（加重平均資本コスト）</a> ／ <a href="jiko-shihon-hiritsu-toha.html">自己資本比率・D/Eレシオ・有利子負債</a></p></section><section id="rate-impact" class="anime-item" aria-labelledby="rate-impact-title"><h2 id="rate-impact-title" class="anime-title">割引率が高くなると企業価値が低下する理由</h2>
+<p>1年後に110万円を受け取る場合、割引率だけを変えてみます。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="割引率と110万円の現在価値"><table class="hub-table ">
+<caption>割引率と110万円の現在価値</caption>
+<thead><tr>
+<th scope="col">割引率</th>
+<th scope="col">現在価値</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">2％</th>
+<td>107.84万円</td>
+</tr>
+<tr>
+<th scope="row">5％</th>
+<td>104.76万円</td>
+</tr>
+<tr>
+<th scope="row">10％</th>
+<td>100.00万円</td>
+</tr>
+<tr>
+<th scope="row">15％</th>
+<td>95.65万円</td>
+</tr>
+<tr>
+<th scope="row">20％</th>
+<td>91.67万円</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="diagram"><figcaption>図解：金利・リスクと価値評価の関係（他の条件が同じ場合）</figcaption><ol class="flow">
+<li>市場金利の上昇・事業リスクの増大など</li>
+<li>株主資本コストや負債コストが上昇する可能性</li>
+<li>WACCが上昇する可能性</li>
+<li>将来の正のCFの現在価値が低下</li>
+<li>事業価値の評価額が低下する可能性</li>
+</ol></figure><p>遠い将来の正のCFに価値が集中する企業では、割引率の変化に敏感になることがあります。ただし金利と同時に成長率や利益予想も変わるため、金利上昇で必ず株価が下落するとは限りません。</p>
+<p class="readmore">関連：<a href="chouki-kinri-toha.html">長期金利</a> ／ <a href="seisaku-kinri-toha.html">政策金利</a> ／ <a href="kinyu-hikishime-toha.html">金融引き締め</a> ／ <a href="credit-spread-toha.html">信用スプレッド</a> ／ <a href="jisshitsu-kinri-toha.html">実質金利</a> ／ <a href="kinri-shurui-kankei.html">金利の種類と関係</a></p></section><section id="terminal" class="anime-item" aria-labelledby="terminal-title"><h2 id="terminal-title" class="anime-title">ターミナルバリュー（継続価値）とは？</h2>
+<p>ターミナルバリュー（Terminal Value：TV）は、明示的な予測期間終了後のCF等の価値を、その終了時点で評価したものです。継続価値・残存価値とも呼ばれます。5年間を個別予測するなら、6年目以降をTVで評価します。</p>
+<figure class="diagram"><figcaption>図解：5年間の明示的予測と継続価値</figcaption><div class="timeline">
+<span>現在</span><span>1年目<br>FCFF</span><span>2年目<br>FCFF</span><span>3年目<br>FCFF</span><span>4年目<br>FCFF</span><span>5年目<br>FCFF</span><span class="terminal">6年目以降<br>TVの対象</span>
+</div>
+<p class="note">5年目末でTVを計算 → そこから現在へ5年分割引（÷ (1＋WACC)<sup>5</sup>）。5年目のFCFFは別に計上し、二重計上しません。</p></figure><div class="table-scroll" tabindex="0" role="region" aria-label="TVの主な算定方法"><table class="hub-table ">
+<caption>TVの主な算定方法</caption>
+<thead><tr>
+<th scope="col">方法</th>
+<th scope="col">考え方</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">永久成長モデル</th>
+<td>一定の成長率でCFが続くと仮定</td>
+</tr>
+<tr>
+<th scope="row">エグジットマルチプル法</th>
+<td>予測終了時のEBITDA等に評価倍率を適用。相対評価の考え方も含む</td>
+</tr>
+<tr>
+<th scope="row">清算価値法</th>
+<td>事業終了時の資産処分等を考慮</td>
+</tr>
+</tbody>
+</table></div>
+<p>すべての企業が永久に成長するわけではありません。事業特性と評価目的に応じて選択します。以下は永久成長モデルを使います。</p></section><section id="growth" class="anime-item" aria-labelledby="growth-title"><h2 id="growth-title" class="anime-title">永久成長率とは？</h2>
+<p>永久成長率（Terminal Growth Rate）は、明示的な予測期間後にCFが長期的にどの程度成長すると仮定するかを示す率です。</p>
+<p class="formula">TV ＝ FCFF<sub>n+1</sub> ÷ (WACC − g)<br>＝ FCFF<sub>n</sub> × (1＋g) ÷ (WACC − g)</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="記号の意味"><table class="hub-table ">
+<caption>記号の意味</caption>
+<thead><tr>
+<th scope="col">記号</th>
+<th scope="col">意味</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">TV</th>
+<td>予測期間終了時点の価値</td>
+</tr>
+<tr>
+<th scope="row">FCFFₙ</th>
+<td>明示的予測の最終年度のFCFF（安定成長に接続できる水準）</td>
+</tr>
+<tr>
+<th scope="row">FCFFₙ₊₁</th>
+<td>安定成長の初年度のFCFF</td>
+</tr>
+<tr>
+<th scope="row">WACC</th>
+<td>安定成長期の割引率</td>
+</tr>
+<tr>
+<th scope="row">g</th>
+<td>永久成長率</td>
+</tr>
+</tbody>
+</table></div>
+<p class="note note--gold"><strong>WACC ＞ 永久成長率</strong>が必要です。同じか成長率の方が大きい場合、基本的な永久成長モデルは使用できません。差が小さいほど評価額は極端に大きくなりやすくなります。</p>
+<ul class="">
+<li>短期の高成長を永久に延長しない。経済全体の長期成長率や企業の成熟段階を考える。</li>
+<li>名目・実質、通貨を割引率と整合させる。</li>
+<li>成長を維持する設備投資・運転資本を見積もる。</li>
+<li>永久成長率は0％やマイナスの場合もある。</li>
+</ul>
+<p>安定成長では、成長率 ≒ 再投資率 × 将来の新規投資のROICという関係も重要です。再投資を無視して成長率だけを引き上げないようにします。</p></section><section id="example" class="anime-item" aria-labelledby="example-title"><h2 id="example-title" class="anime-title">DCF法を実際に計算してみよう</h2>
+<p>架空の一般事業会社A社を、円建ての名目・税引後FCFFで評価します。各年末にCFが発生し、WACCは安定成長期も一定とします。優先株式・非支配持分・新株予約権等の追加調整はないものとします。実在企業のデータではありません。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="計算条件"><table class="hub-table ">
+<caption>計算条件</caption>
+<thead><tr>
+<th scope="col">項目</th>
+<th scope="col">設定</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">株主資本コスト</th>
+<td>8％</td>
+</tr>
+<tr>
+<th scope="row">WACC</th>
+<td>5.64％</td>
+</tr>
+<tr>
+<th scope="row">明示的予測期間</th>
+<td>5年間</td>
+</tr>
+<tr>
+<th scope="row">永久成長率</th>
+<td>2％</td>
+</tr>
+<tr>
+<th scope="row">余剰現金</th>
+<td>10億円</td>
+</tr>
+<tr>
+<th scope="row">有利子負債の時価</th>
+<td>40億円</td>
+</tr>
+<tr>
+<th scope="row">自己株式を除く発行済普通株式数</th>
+<td>1,000万株</td>
+</tr>
+</tbody>
+</table></div>
+<h3>① FCFFを予測する</h3>
+<p>実務では売上高成長率、営業利益率、税率、設備投資、減価償却、売掛金・棚卸資産・買掛金、事業・競争環境、経営計画をもとに推計します。ここでは各年の値をあらかじめ設定します。</p>
+<h3>② 各年のFCFFを現在価値へ割り引く</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="5年間のFCFFと現在価値（単位：億円）"><table class="hub-table ">
+<caption>5年間のFCFFと現在価値（単位：億円）</caption>
+<thead><tr>
+<th scope="col">年度</th>
+<th scope="col">予想FCFF</th>
+<th scope="col">現在価値</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">1年目</th>
+<td>5</td>
+<td>4.73</td>
+</tr>
+<tr>
+<th scope="row">2年目</th>
+<td>5.5</td>
+<td>4.93</td>
+</tr>
+<tr>
+<th scope="row">3年目</th>
+<td>6</td>
+<td>5.09</td>
+</tr>
+<tr>
+<th scope="row">4年目</th>
+<td>6.5</td>
+<td>5.22</td>
+</tr>
+<tr>
+<th scope="row">5年目</th>
+<td>7</td>
+<td>5.32</td>
+</tr>
+<tr>
+<th scope="row">合計</th>
+<td>30</td>
+<td>25.29</td>
+</tr>
+</tbody>
+</table></div>
+<p class="formula">3年目：6億円 ÷ (1＋0.0564)<sup>3</sup> ≒ 5.09億円</p>
+<h3>③ 6年目のFCFFを求める</h3>
+<p class="formula">7億円 × (1＋0.02) ＝ 7.14億円</p>
+<h3>④ ターミナルバリューを計算する</h3>
+<p class="formula">7.14億円 ÷ (0.0564−0.02) ≒ 196.15億円</p>
+<p>これは5年目末における、6年目以降のCFの価値です。</p>
+<h3>⑤ TVを現在価値へ割り引く</h3>
+<p class="formula">196.153846…億円 ÷ (1＋0.0564)<sup>5</sup> ≒ 149.09億円</p>
+<h3>⑥ 事業価値を求める</h3>
+<p class="formula">25.29億円 ＋ 149.09億円 ≒ 174.38億円</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="推計事業価値の内訳"><table class="hub-table ">
+<caption>推計事業価値の内訳</caption>
+<thead><tr>
+<th scope="col">評価項目</th>
+<th scope="col">金額</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">1〜5年目のFCFFの現在価値</th>
+<td>25.29億円</td>
+</tr>
+<tr>
+<th scope="row">TVの現在価値</th>
+<td>149.09億円</td>
+</tr>
+<tr>
+<th scope="row">推計事業価値</th>
+<td>174.38億円</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="diagram"><figcaption>事業価値に占める継続価値の割合</figcaption><div class="stack">
+<span style="width:14.503%"></span><span style="width:85.497%"></span>
+</div>
+<p>明示的予測期間：約14.5％ ／ TVの現在価値：約85.5％</p></figure><p>本例ではTVが約85.5％を占めます。すべての企業で同じ割合になるわけではありませんが、長期前提の重要性が分かります。計算は丸め前の値で行い、表示時に小数第2位まで丸めています。</p></section><section id="value-bridge" class="anime-item" aria-labelledby="value-bridge-title"><h2 id="value-bridge-title" class="anime-title">事業価値・企業価値・株主価値・時価総額の違い</h2>
+<p>事業価値は株式の価値そのものではありません。企業価値という言葉は資料によって事業価値と同義など異なる意味で使われます。本記事では事業価値と非事業用資産を含む価値を区別します。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="価値の区分"><table class="hub-table ">
+<caption>価値の区分</caption>
+<thead><tr>
+<th scope="col">用語</th>
+<th scope="col">主な意味</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">事業価値</th>
+<td>事業が生み出す将来FCFFの現在価値</td>
+</tr>
+<tr>
+<th scope="row">企業価値</th>
+<td>本記事では事業価値＋非事業用資産の価値</td>
+</tr>
+<tr>
+<th scope="row">株主価値</th>
+<td>株主に帰属する持分価値</td>
+</tr>
+<tr>
+<th scope="row">時価総額</th>
+<td>市場株価×対応する発行済株式数（通常、自己株式を除く）</td>
+</tr>
+<tr>
+<th scope="row">EV（Enterprise Value）</th>
+<td>市場株式価値に負債等を加え現金等を控除した事業価値に近い市場指標</td>
+</tr>
+</tbody>
+</table></div>
+<p class="formula">株主価値 ＝ 事業価値 ＋ 非事業用資産 − 有利子負債等の株主以外に帰属する価値</p>
+<p>余剰現金・非事業用有価証券を加え、有利子負債、優先株式、非支配持分、年金債務等を必要に応じて控除します。新株予約権なども普通株主価値への配分・希薄化として調整します。事業に必要な現金と余剰現金を区別し、FCFFに織り込んだ資産・債務を二重計上しないことが重要です。DCFの推計事業価値と市場ベースのEVが一致する保証はありません。</p>
+<p class="readmore">関連：<a href="jiko-shihon-hiritsu-toha.html">自己資本比率・D/Eレシオ・有利子負債</a> ／ <a href="ebitda-toha.html">EBITDA</a> ／ <a href="noren-toha.html">のれん・減損損失</a></p></section><section id="share-value" class="anime-item" aria-labelledby="share-value-title"><h2 id="share-value-title" class="anime-title">DCF法で理論株価を計算する方法</h2>
+<h3>① 株主価値を求める</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="A社の株主価値（単位：億円）"><table class="hub-table ">
+<caption>A社の株主価値（単位：億円）</caption>
+<thead><tr>
+<th scope="col">項目</th>
+<th scope="col">金額</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">推計事業価値</th>
+<td>174.38</td>
+</tr>
+<tr>
+<th scope="row">余剰現金</th>
+<td>＋10</td>
+</tr>
+<tr>
+<th scope="row">有利子負債の時価</th>
+<td>−40</td>
+</tr>
+<tr>
+<th scope="row">推計株主価値</th>
+<td>144.38</td>
+</tr>
+</tbody>
+</table></div>
+<h3>② 1株当たりの価値を求める</h3>
+<p class="formula">1株当たりの推計価値 ＝ 株主価値 ÷ 自己株式を除く発行済普通株式数</p>
+<p class="formula">約144.38億円 ÷ 1,000万株 ≒ 1,444円</p>
+<p>億円と万株の単位をそろえて計算します。新株予約権等があれば、権利価値や希薄化の影響を適切に扱います。</p>
+<figure class="diagram"><figcaption>図解：事業価値から株主価値、1株当たり価値へ（億円）</figcaption><div class="waterfall">
+<div class="bar-row">
+<span>事業価値</span><div class="bar-track"><span class="" style="margin-left:0.000%;width:94.261%"></span></div>
+<strong>174.38</strong>
+</div>
+<div class="bar-row">
+<span>余剰現金</span><div class="bar-track"><span class="adjust" style="margin-left:94.261%;width:5.405%"></span></div>
+<strong>＋10</strong>
+</div>
+<div class="bar-row">
+<span>有利子負債</span><div class="bar-track"><span class="subtract" style="margin-left:78.045%;width:21.622%"></span></div>
+<strong>−40</strong>
+</div>
+<div class="bar-row">
+<span>株主価値</span><div class="bar-track"><span class="" style="margin-left:0.000%;width:78.045%"></span></div>
+<strong>144.38</strong>
+</div>
+</div>
+<p class="result">株主価値 ÷ 1,000万株 → 約1,444円／株</p></figure><h3>③ 市場株価との違いを考える</h3>
+<p>理論株価は確定した適正価格ではありません。CF、割引率、成長率の仮定に依存します。一方、市場株価は投資家の期待、需給、業績予想などの影響を受けます。推計値が市場価格を上回っていても利益は保証されず、株価が推計値に到達する保証もありません。複数のシナリオと評価手法で考えることが重要です。</p>
+<p class="readmore">関連：<a href="jishakabu-kai-toha.html">自社株買い</a> ／ <a href="kabuka-naze-ugoku.html">株価はなぜ動く？</a></p></section><section id="sensitivity" class="anime-item" aria-labelledby="sensitivity-title"><h2 id="sensitivity-title" class="anime-title">DCF法の感応度分析とは？</h2>
+<p>感応度分析は、特定の前提を変えた場合に推計価値がどの程度変動するかを確認する方法です。A社の5年間のFCFF（5、5.5、6、6.5、7億円）を固定し、WACCと永久成長率だけを変えます。各ケースでそのWACCを使い、6年目のFCFFは7億円×(1＋g)として再計算します。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="図解：WACCと永久成長率による事業価値（単位：億円）"><table class="hub-table sensitivity">
+<caption>図解：WACCと永久成長率による事業価値（単位：億円）</caption>
+<thead><tr>
+<th scope="col">WACC＼永久成長率</th>
+<th scope="col">1％</th>
+<th scope="col">2％</th>
+<th scope="col">3％</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">4.64％</th>
+<td>180.86</td>
+<td>241.62</td>
+<td>376.47</td>
+</tr>
+<tr>
+<th scope="row">5.64％</th>
+<td>141.10</td>
+<td><strong class="base-case">174.38（基本）</strong></td>
+<td>232.87</td>
+</tr>
+<tr>
+<th scope="row">6.64％</th>
+<td>115.47</td>
+<td>136.15</td>
+<td>168.20</td>
+</tr>
+</tbody>
+</table></div>
+<p>WACCが高いほど、また成長率が低いほど、本例の評価額は小さくなります。差が狭いほど敏感になり、同じFCFF予測でも約115億円から約376億円まで幅が生じます。小数第2位の表示は計算上の丸めであり、予測の精度を示すものではありません。</p>
+<p class="note">他の条件を固定した教材用試算です。高い評価額は投資上の好機を示すものではありません。実際には成長に必要な再投資も変わるため、gだけを独立に動かすことが経済的に合理的とは限りません。</p></section><section id="scenario" class="anime-item" aria-labelledby="scenario-title"><h2 id="scenario-title" class="anime-title">楽観・基本・悲観シナリオの考え方</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="事業環境を考える3つのシナリオ"><table class="hub-table ">
+<caption>事業環境を考える3つのシナリオ</caption>
+<thead><tr>
+<th scope="col">ケース</th>
+<th scope="col">想定</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">楽観</th>
+<td>売上成長、利益率改善、事業環境の好転</td>
+</tr>
+<tr>
+<th scope="row">基本</th>
+<td>現時点で合理的と考える業績・投資計画</td>
+</tr>
+<tr>
+<th scope="row">悲観</th>
+<td>売上減少、利益率悪化、設備投資負担の増加</td>
+</tr>
+</tbody>
+</table></div>
+<p>感応度分析とは別に、売上・営業利益率・設備投資・営業運転資本・CF・長期成長率・事業リスクを整合させ、必要に応じ割引率も見直します。楽観だから割引率を下げる、悲観だから上げると機械的に決めるのは適切ではありません。CF側に既に反映したリスクを割引率にも過度に織り込む二重計上に注意します。シナリオは将来を確定するのではなく、不確実性の幅を理解する手段です。</p></section><section id="roic" class="anime-item" aria-labelledby="roic-title"><h2 id="roic-title" class="anime-title">DCF法とROIC・成長率の関係</h2>
+<p>売上の成長には設備、研究開発、人材、在庫、販売網、新規事業などへの投資が必要になる場合があります。成長しても再投資が多ければFCFFは残りにくくなります。</p>
+<p class="formula">成長率 ≒ 再投資率 × 新規投資のROIC<br>FCFF ≒ NOPAT × (1−再投資率)</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="同じ4％成長でも必要な再投資が異なる（別の架空例）"><table class="hub-table ">
+<caption>同じ4％成長でも必要な再投資が異なる（別の架空例）</caption>
+<thead><tr>
+<th scope="col">項目</th>
+<th scope="col">A社</th>
+<th scope="col">B社</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">NOPAT</th>
+<td>10億円</td>
+<td>10億円</td>
+</tr>
+<tr>
+<th scope="row">新規投資のROIC</th>
+<td>20％</td>
+<td>5％</td>
+</tr>
+<tr>
+<th scope="row">想定成長率</th>
+<td>4％</td>
+<td>4％</td>
+</tr>
+<tr>
+<th scope="row">必要再投資率</th>
+<td>20％</td>
+<td>80％</td>
+</tr>
+<tr>
+<th scope="row">再投資額</th>
+<td>2億円</td>
+<td>8億円</td>
+</tr>
+<tr>
+<th scope="row">再投資後のFCFF</th>
+<td>8億円</td>
+<td>2億円</td>
+</tr>
+</tbody>
+</table></div>
+<p>前述のDCF例とは別の簡略な定常状態モデルです。同じ成長率でも高い収益性で再投資できる企業は、より多くの現金を残せる可能性があります。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="将来の追加投資のROICとWACC"><table class="hub-table ">
+<caption>将来の追加投資のROICとWACC</caption>
+<thead><tr>
+<th scope="col">関係</th>
+<th scope="col">意味</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">ROIC ＞ WACC</th>
+<td>経済的な価値創出につながる可能性</td>
+</tr>
+<tr>
+<th scope="row">ROIC ≒ WACC</th>
+<td>資本コストに見合う収益</td>
+</tr>
+<tr>
+<th scope="row">ROIC ＜ WACC</th>
+<td>成長しても価値を損なう可能性</td>
+</tr>
+</tbody>
+</table></div>
+<p>過去の全社ROICが高いことは、将来の追加投資の収益性を保証しません。安定成長を考える際も再投資と収益性を整合させます。</p>
+<figure class="diagram"><figcaption>図解：企業価値評価に関係する指標</figcaption><div class="branches">
+<div>
+<strong>リスクフリーレート・β・株式リスクプレミアム</strong><p>↓ CAPM</p>
+<p>株主資本コスト</p>
+<p>↓ 負債コスト・資本構成を反映</p>
+<strong>WACC</strong>
+</div>
+<div>
+<strong>売上・営業利益・設備投資・運転資本</strong><p>↓ ROIC・再投資・成長率を検討</p>
+<strong>FCFF</strong>
+</div>
+</div>
+<p class="result">WACC ＋ FCFF → DCF法 → 事業価値・株主価値の評価</p></figure><p class="readmore">関連：<a href="roic-roe-roa-chigai.html">ROIC・ROE・ROA</a> ／ <a href="wacc-toha.html">WACC（加重平均資本コスト）</a> ／ <a href="free-cash-flow-toha.html">フリーキャッシュフロー（FCF）</a> ／ <a href="unten-shihon-toha.html">運転資本</a></p></section><section id="comparison" class="anime-item" aria-labelledby="comparison-title"><h2 id="comparison-title" class="anime-title">DCF法とPER・PBR・EV/EBITDAの違い</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="代表的な価値評価手法"><table class="hub-table ">
+<caption>代表的な価値評価手法</caption>
+<thead><tr>
+<th scope="col">評価方法</th>
+<th scope="col">考え方</th>
+<th scope="col">特徴</th>
+<th scope="col">注意点</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">DCF法</th>
+<td>将来CFの現在価値</td>
+<td>成長・リスクを個別に反映</td>
+<td>前提への依存度が高い</td>
+</tr>
+<tr>
+<th scope="row">PER</th>
+<td>株価÷1株当たり利益</td>
+<td>利益に対する市場評価</td>
+<td>赤字や利益変動の影響</td>
+</tr>
+<tr>
+<th scope="row">PBR</th>
+<td>株価÷1株当たり純資産</td>
+<td>純資産に対する市場評価</td>
+<td>無形資産・収益力を十分に反映しない場合</td>
+</tr>
+<tr>
+<th scope="row">EV/EBITDA</th>
+<td>EV÷EBITDA</td>
+<td>資本構成の異なる企業の比較等</td>
+<td>設備投資や運転資本を直接反映しない</td>
+</tr>
+<tr>
+<th scope="row">DDM（配当割引モデル）</th>
+<td>将来配当の現在価値</td>
+<td>株主への配当を基準に評価</td>
+<td>配当政策や予測に依存</td>
+</tr>
+<tr>
+<th scope="row">純資産法</th>
+<td>資産・負債の価値</td>
+<td>資産保有型企業等で参考</td>
+<td>将来の収益・成長性の反映に限界</td>
+</tr>
+</tbody>
+</table></div>
+<p>DCF・DDMは将来の収益等を基準とするインカムアプローチ、類似企業のPER・PBR等を使う評価はマーケットアプローチ、純資産法は資産ベースのアプローチ（コストアプローチと分類される場合もある）です。分類は評価目的や資料によって異なります。DCFが常に優れるわけではなく、業種、成長段階、情報量、目的で選択します。</p>
+<p class="readmore">関連：<a href="ebitda-toha.html">EBITDA</a> ／ <a href="haitou-seikou-rimawari-doe-chigai.html">配当性向・配当利回り・DOE</a></p></section><section id="practice" class="anime-item" aria-labelledby="practice-title"><h2 id="practice-title" class="anime-title">DCF法は実際にどのような場面で使われるのか？</h2>
+<h3>株式分析・M&amp;A</h3>
+<p>将来CFをもとに株式価値や買収対象の価値を推計します。買収後に相乗効果（シナジー）が生じる想定では、単独事業価値と買収後の価値を区別します。</p>
+<h3>TOB（公開買付け）</h3>
+<p>買付価格の検討や第三者算定機関による株式価値の評価に使われ、市場株価法、類似会社比較法、DCF法が併用される場合があります。推計値が範囲で示されることもあります。</p>
+<p>東証の<a href="https://faq.jpx.co.jp/disclo/tse/web/knowledge8696.html">算定機関が作成した算定書のガイド</a>では、公開買付け等で一定条件に該当すると算定書の提出が必要とされています。DCFについては予測の財務数値・作成者、割引率、継続価値の方法と設定値等が確認項目です。提出書類の全部が一般公開されるとは限りません。実際の開示は<a href="https://disclosure2.edinet-fsa.go.jp/">EDINET</a>等で、公開買付届出書・意見表明報告書や算定結果の記載を確認します。本記事は個別のTOB事例を評価しません。</p>
+<h3>設備投資・新規事業</h3>
+<p>個別投資案件では、将来の増分CFの現在価値と初期投資額を比較するNPV（正味現在価値）が利用されます。</p>
+<p class="formula">NPV ＝ 将来キャッシュフローの現在価値合計 − 初期投資額</p>
+<p>企業全体のDCFは事業価値を推計し、NPVは特定の投資案件の経済性を検討する点で目的が異なります。東証の<a href="https://www.jpx.co.jp/equities/follow-up/02.html">資本コストや株価を意識した経営に関する資料</a>も、企業の資本配分を考える参考になります。すべての企業にDCFを義務付けるものではありません。</p>
+<p class="readmore">関連：<a href="tob-toha.html">TOB（株式公開買付け）</a></p></section><section id="difficult" class="anime-item" aria-labelledby="difficult-title"><h2 id="difficult-title" class="anime-title">DCF法が難しい企業・適用上の注意</h2>
+<h3>赤字企業・スタートアップ</h3>
+<p>黒字化の時期、成長率、資金調達、追加投資、希薄化や事業継続が不確実です。現時点でFCFFが負でもDCFを適用できる場合はありますが、現実的な改善計画と資金調達の前提が必要です。</p>
+<h3>景気循環の影響を受ける企業</h3>
+<p>景気や商品・原材料価格で収益が変動するため、一時的な好不調を永久に延長せず、景気循環を通じた正常な収益力を見ます。</p>
+<h3>銀行・保険会社などの金融機関</h3>
+<p>負債と利息が事業そのものに密接なため、一般事業会社のFCFF・WACCが適切とは限りません。FCFE、DDM、残余利益モデル等が検討されます。</p>
+<h3>事業継続に不確実性がある企業</h3>
+<p>永久成長を無条件に仮定せず、事業終了までのCF、清算価値、事業継続確率などを考慮する場合があります。負の株主価値を単純な負の株価として解釈せず、継続企業モデルの前提や普通株主の有限責任も検討します。</p>
+<p class="readmore">関連：<a href="keiki-koutai-recession-toha.html">景気後退</a> ／ <a href="credit-rating-toha.html">信用格付け</a></p></section><section id="pros-cons" class="anime-item" aria-labelledby="pros-cons-title"><h2 id="pros-cons-title" class="anime-title">DCF法のメリット・デメリット</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="メリット・デメリット"><table class="hub-table ">
+<caption>メリット・デメリット</caption>
+<thead><tr>
+<th scope="col">メリット</th>
+<th scope="col">デメリット</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">将来の収益力を反映</th>
+<td>将来予測が必要</td>
+</tr>
+<tr>
+<th scope="row">CFを重視</th>
+<td>割引率の設定が難しい</td>
+</tr>
+<tr>
+<th scope="row">成長率やリスクを考慮</th>
+<td>永久成長率の影響が大きい</td>
+</tr>
+<tr>
+<th scope="row">評価の前提を確認できる</th>
+<td>TVへの依存が大きくなる場合</td>
+</tr>
+<tr>
+<th scope="row">感応度分析が可能</th>
+<td>入力の変更で評価額が変わる</td>
+</tr>
+<tr>
+<th scope="row">市場株価と別の観点で検討</th>
+<td>実際の株価と一致する保証がない</td>
+</tr>
+</tbody>
+</table></div>
+<p>理論的に体系化されていても、計算が細かいほど正確とは限りません。桁数と予測の信頼性は別です。</p></section><section id="misunderstanding" class="anime-item" aria-labelledby="misunderstanding-title"><h2 id="misunderstanding-title" class="anime-title">初心者が誤解しやすいポイント</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="DCF法の誤解と正しい理解"><table class="hub-table ">
+<caption>DCF法の誤解と正しい理解</caption>
+<thead><tr>
+<th scope="col">誤解</th>
+<th scope="col">正しい理解</th>
+</tr></thead>
+<tbody>
+<tr>
+<th scope="row">正しい株価が確定する</th>
+<td>仮定に基づく推計</td>
+</tr>
+<tr>
+<th scope="row">営業利益をそのまま割り引く</th>
+<td>対応するCFを使用</td>
+</tr>
+<tr>
+<th scope="row">FCFは必ずFCFFと同じ</th>
+<td>定義・調整に依存</td>
+</tr>
+<tr>
+<th scope="row">必ずWACCで割り引く</th>
+<td>FCFEには株主資本コスト</td>
+</tr>
+<tr>
+<th scope="row">TVは現在価値</th>
+<td>予測終了時点の値なので割引が必要</td>
+</tr>
+<tr>
+<th scope="row">現在の高成長は永久に続く</th>
+<td>持続可能な前提が必要</td>
+</tr>
+<tr>
+<th scope="row">永久成長率がWACC以上でもよい</th>
+<td>基本モデルでは不可</td>
+</tr>
+<tr>
+<th scope="row">成長率が高いほど価値が高い</th>
+<td>再投資と資本収益性も重要</td>
+</tr>
+<tr>
+<th scope="row">事業価値＝株主価値</th>
+<td>負債や非事業用資産を調整</td>
+</tr>
+<tr>
+<th scope="row">現金をすべて加える</th>
+<td>事業用現金・二重計上に注意</td>
+</tr>
+<tr>
+<th scope="row">推計値より安ければ必ず儲かる</th>
+<td>前提や市場環境が不確実</td>
+</tr>
+<tr>
+<th scope="row">PERやPBRより常に優れている</th>
+<td>目的や企業特性に応じる</td>
+</tr>
+</tbody>
+</table></div></section><section id="caution" class="anime-item" aria-labelledby="caution-title"><h2 id="caution-title" class="anime-title">投資における注意点</h2>
+<p>過去の成長や会社の経営計画は将来の実現を保証しません。金利・信用リスク、永久成長率、TVの比率、設備投資や運転資本の過小評価によって評価額は変わります。負債・現金の二重計上、自己株式・希薄化、金融機関への手法の適用にも注意が必要です。</p>
+<p>安全余裕（Margin of Safety）は推計の不確実性に備える考え方ですが、共通の売買基準となる特定割合はありません。一つの評価方法だけで判断せず、理論株価と市場株価の差が解消される保証はないことを理解しましょう。</p></section><section id="check" class="anime-item" aria-labelledby="check-title"><h2 id="check-title" class="anime-title">初心者向けチェックリスト</h2>
+<p>売買の判定ではなく、評価の前提と内容を確認するための一覧です。</p>
+<ul class="checklist">
+<li>□ 将来CFの根拠</li>
+<li>□ FCFFとFCFEの区別</li>
+<li>□ CFと割引率の対応</li>
+<li>□ WACC・株主資本コストの算定条件</li>
+<li>□ 売上成長率・利益率の合理性</li>
+<li>□ 設備投資・運転資本</li>
+<li>□ 永久成長率の持続可能性</li>
+<li>□ WACCが永久成長率を上回ること</li>
+<li>□ TVを現在価値へ割り引いたこと</li>
+<li>□ TVの構成割合</li>
+<li>□ 現金・負債の調整</li>
+<li>□ 株式数・希薄化</li>
+<li>□ 感応度分析・複数シナリオ</li>
+<li>□ 他の価値評価手法との比較</li>
+<li>□ 理論株価を確実な将来価格と扱っていないこと</li>
+</ul></section><section id="faq" class="anime-item" aria-labelledby="faq-title"><h2 id="faq-title" class="anime-title">FAQ｜よくある質問</h2>
+<details><summary>DCF法とは何ですか？</summary><p>将来のキャッシュフローを現在価値へ割り引いて価値を推計する方法です。</p></details><details><summary>DCF法は何と読みますか？</summary><p>ディーシーエフ法です。割引キャッシュフロー法とも呼びます。</p></details><details><summary>DCF法はどのように計算しますか？</summary><p>各年度のCFと必要に応じ継続価値を割り引いて合計します。</p></details><details><summary>なぜ将来のお金を現在価値に割り引くのですか？</summary><p>時間価値や将来受取のリスクに対応する要求収益率を考慮するためです。</p></details><details><summary>DCF法ではなぜWACCを使用するのですか？</summary><p>FCFFは株主と債権者の双方に帰属するため、双方の資本コストを反映します。FCFEでは株主資本コストを使います。</p></details><details><summary>FCFFとFCFEは何が違いますか？</summary><p>FCFFは事業の資金提供者全体、FCFEは株主に帰属するCFです。</p></details><details><summary>ターミナルバリューとは何ですか？</summary><p>予測終了時点で評価した、その後のCF等の価値です。</p></details><details><summary>永久成長率は何％に設定すればよいですか？</summary><p>唯一の正解はありません。長期的な経済成長、通貨、再投資を考慮し、基本モデルでは割引率より低く設定します。</p></details><details><summary>DCF法の予測期間は何年間にすればよいですか？</summary><p>唯一の正解はありません。安定成長に移るまでの期間、事業特性、情報の信頼性に応じて考えます。</p></details><details><summary>理論株価はどのように求めますか？</summary><p>普通株主に帰属する価値を対応する株式数で割ります。</p></details><details><summary>DCF法は赤字企業にも使用できますか？</summary><p>可能な場合がありますが、将来の黒字化、資金調達、継続性の不確実性が大きくなります。</p></details><details><summary>DCF法とPERの違いは何ですか？</summary><p>DCFは将来CFに基づく推計、PERは利益に対する株価の倍率です。</p></details><details><summary>DCF法はM&amp;AやTOBでも使われますか？</summary><p>株式価値や買収対象の価値を検討する際に利用される場合があります。</p></details><details><summary>理論株価と実際の株価が異なるのはなぜですか？</summary><p>推計の前提と市場参加者の期待、需給などが異なるためです。</p></details><details><summary>DCF法で割安と判断された株式は必ず上昇しますか？</summary><p>いいえ。推計値は不確実であり、実際の価格が到達する保証はありません。</p></details></section><section id="summary" class="anime-item" aria-labelledby="summary-title"><h2 id="summary-title" class="anime-title">まとめ</h2>
+<p>DCF法は将来の資金創出力を現在価値に換算する評価方法です。FCFFにはWACC、FCFEには株主資本コストを対応させ、CAPMは株主資本コストの推計に活用します。継続価値は予測期間終了時点の価値なので現在まで割り引き、永久成長モデルでは割引率が成長率を上回る必要があります。</p>
+<p>事業価値を現金や負債等で調整して株主価値を求め、対応する株式数で割れば1株当たりの推計価値になります。割引率や成長率次第で結果は大きく変動するため、推計値は将来の株価を保証しません。FCF・ROIC・WACC・CAPMをつなげて理解し、前提条件を確認することが重要です。</p></section><section id="related" class="anime-item" aria-labelledby="related-title"><h2 id="related-title" class="anime-title">関連記事・関連教材</h2>
+<div class="link-grid">
+<a class="link-card" href="free-cash-flow-toha.html">フリーキャッシュフロー（FCF） →</a><a class="link-card" href="roic-roe-roa-chigai.html">ROIC・ROE・ROA →</a><a class="link-card" href="wacc-toha.html">WACC（加重平均資本コスト） →</a><a class="link-card" href="capm-toha.html">CAPM（資本資産価格モデル） →</a><a class="link-card" href="ebitda-toha.html">EBITDA →</a><a class="link-card" href="unten-shihon-toha.html">運転資本 →</a><a class="link-card" href="jiko-shihon-hiritsu-toha.html">自己資本比率・D/Eレシオ・有利子負債 →</a><a class="link-card" href="kinri-shurui-kankei.html">金利の種類と関係 →</a><a class="link-card" href="tob-toha.html">TOBとは？ →</a><a class="link-card" href="column.html">記事一覧 →</a>
+</div></section><section id="sources" class="anime-item" aria-labelledby="sources-title"><h2 id="sources-title" class="anime-title">参考資料・出典</h2>
+<p class="source-note">2026年11月28日確認。専門資料の考え方を初心者向けに整理し、数値例は独自の架空条件で計算しています。個別企業の算定書は使用していません。</p>
+<ul class="source-list">
+<li>
+<a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/approach.html">Aswath Damodaran / NYU Stern：Approaches to Valuation</a> — DCFと相対評価の基本</li>
+<li>
+<a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/basics.html">Discounted Cashflow Models</a> — CFと割引率の対応</li>
+<li>
+<a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/termvalapproaches.htm">Estimating Terminal Value</a> — 継続価値の方法</li>
+<li>
+<a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/stablegrowthrate.htm">The Stable Growth Rate</a> — 長期成長率の制約</li>
+<li>
+<a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/termvalueexreturns.htm">Excess Returns and Terminal Value</a> — 成長と再投資</li>
+<li>
+<a href="https://pages.stern.nyu.edu/adamodar/New_Home_Page/littlebook/valuepershare.htm">Getting to equity value per share</a> — 株主価値・1株価値への調整</li>
+<li>
+<a href="https://faq.jpx.co.jp/disclo/tse/web/knowledge8696.html">東京証券取引所：算定機関が作成した算定書</a> — 株式価値算定資料の提出条件と確認項目</li>
+<li>
+<a href="https://www.jpx.co.jp/equities/follow-up/02.html">日本取引所グループ：資本コストや株価を意識した経営</a> — 資本コスト経営</li>
+<li>
+<a href="https://disclosure2.edinet-fsa.go.jp/">金融庁：EDINET</a> — 開示資料の閲覧入口</li>
+</ul></section><section id="disclaimer" class="anime-item" aria-labelledby="disclaimer-title"><h2 id="disclaimer-title" class="anime-title">ご利用にあたっての注意事項</h2>
+<p>本記事は金融教育を目的とする一般的な情報提供であり、特定銘柄の売買や投資を推奨するものではありません。数値はすべて教材用の架空の仮定で、企業価値や株価、投資成果を保証しません。実際の投資判断では企業の最新開示資料などをご確認のうえ、ご自身の判断と責任で行ってください。</p>
+<p>運営者：<a href="profile.html">管理人プロフィール</a></p>
+<a class="review-link" href="userreview.html"><img src="Xcard/review_300x250.jpg" width="300" height="250" loading="lazy" decoding="async" alt="証券・FX・仮想通貨の個人レビュー"><span>証券・FX・仮想通貨の体験レビュー</span></a></section></main>
+</div>
+<div id="footer"></div>
+<script src="include.js" defer></script><script src="sidebar.js" defer></script>
+</body>
+</html>

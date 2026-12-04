@@ -1,0 +1,3230 @@
+<!DOCTYPE html>
+<html lang="ja">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#0653a6" name="theme-color"/>
+  <meta content="telephone=no" name="format-detection"/>
+  <link href="https://tousiportal.jp/ev-ebitda-toha.html" rel="canonical"/>
+  <title>
+   EV/EBITDA倍率とは？企業価値倍率の計算方法・目安・PERとの違いを初心者向けに解説
+  </title>
+  <meta content="EV/EBITDA倍率（企業価値倍率）の読み方・計算方法・目安・PERとの違いを初心者向けに解説。設備投資、FCF、DCF法、WACC、ROIC、M&amp;Aとの関係やマイナス倍率の注意点も数値例で整理。" name="description"/>
+  <meta content="ミルクティー情報発信" name="author"/>
+  <meta content="index,follow" name="robots"/>
+  <meta content="summary_large_image" name="twitter:card"/>
+  <meta content="@QwZd0ksG2138610" name="twitter:site"/>
+  <meta content="@QwZd0ksG2138610" name="twitter:creator"/>
+  <meta content="EV/EBITDA倍率とは？企業価値倍率の計算方法・目安・PERとの違いを初心者向けに解説" name="twitter:title"/>
+  <meta content="EV/EBITDA倍率（企業価値倍率）の読み方・計算方法・目安・PERとの違いを初心者向けに解説。設備投資、FCF、DCF法、WACC、ROIC、M&amp;Aとの関係やマイナス倍率の注意点も数値例で整理。" name="twitter:description"/>
+  <meta content="https://tousiportal.jp/sonota/ev-ebitda-toha-ogp.webp" name="twitter:image"/>
+  <meta content="EVとEBITDAから企業価値倍率を求める金融教育イメージ" name="twitter:image:alt"/>
+  <meta content="article" property="og:type"/>
+  <meta content="EV/EBITDA倍率とは？企業価値倍率の計算方法・目安・PERとの違いを初心者向けに解説" property="og:title"/>
+  <meta content="EV/EBITDA倍率（企業価値倍率）の読み方・計算方法・目安・PERとの違いを初心者向けに解説。設備投資、FCF、DCF法、WACC、ROIC、M&amp;Aとの関係やマイナス倍率の注意点も数値例で整理。" property="og:description"/>
+  <meta content="https://tousiportal.jp/ev-ebitda-toha.html" property="og:url"/>
+  <meta content="https://tousiportal.jp/sonota/ev-ebitda-toha-ogp.webp" property="og:image"/>
+  <meta content="1200" property="og:image:width"/>
+  <meta content="630" property="og:image:height"/>
+  <meta content="EVとEBITDAから企業価値倍率を求める金融教育イメージ" property="og:image:alt"/>
+  <meta content="投資ポータル.jp" property="og:site_name"/>
+  <meta content="ja_JP" property="og:locale"/>
+  <link href="/favicon.ico" rel="icon" type="image/x-icon">
+   <link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+   <link href="/favicon-48.png" rel="icon" sizes="48x48" type="image/png"/>
+   <link href="/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+   <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+   <link href="style.css" rel="stylesheet"/>
+   <link href="menu-card.css" rel="stylesheet"/>
+   <link href="sidebar.css" rel="stylesheet"/>
+   <link href="table.css" rel="stylesheet"/>
+   <link href="header.css" rel="stylesheet"/>
+   <link crossorigin="" href="https://cdnjs.cloudflare.com" rel="preconnect"/>
+   <link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/>
+   <style>
+    .neutral-page #main{min-width:0;width:100%;max-width:1120px;overflow:visible;padding:24px;background:#f7fafc}
+    .neutral-page .anime-item{padding:26px;margin:20px 0;background:#fff;border:1px solid #d4e0e8;box-shadow:none}
+    .neutral-page .title{font-size:clamp(1.55rem,3vw,2.25rem);line-height:1.55;color:#103753;margin:12px 0 18px}
+    .neutral-page .anime-title{font-size:1.45rem;line-height:1.55;color:#123f5b;border-color:#087f8c}
+    .neutral-page #main p,.neutral-page #main li,.neutral-page #main dd{font-size:1rem;line-height:1.95}
+    .neutral-page #main p{margin:12px 0}.neutral-page #main li{margin:8px 0}
+    .neutral-page #main h3{font-size:1.12rem;color:#124a69;margin:24px 0 8px}
+    .neutral-page #main a{color:#075e9b;text-underline-offset:3px;overflow-wrap:anywhere}
+    .neutral-page .eyebrow{font-weight:700;letter-spacing:.12em;color:#087781;font-size:.85rem!important}
+    .neutral-page .meta,.neutral-page .source-note{font-size:.86rem!important;color:#526574}
+    .neutral-page .note,.neutral-page .formula,.neutral-page .readmore{padding:15px 18px;border-left:4px solid #16848b;background:#eff8f8;border-radius:0 8px 8px 0;margin:16px 0}
+    .neutral-page .note--gold{border-color:#b18428;background:#fff8e8}.neutral-page .formula{font-weight:700;font-size:1.12rem;line-height:1.8}.neutral-page .readmore{border-color:#448cc3;background:#f0f7fd}
+    .neutral-page .toc ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 24px;padding-left:22px}
+    .neutral-page .table-scroll{overflow-x:auto;max-width:100%;border:1px solid #cbdce6;border-radius:8px;margin:16px 0;overscroll-behavior-x:contain}
+    .neutral-page .hub-table{border-collapse:collapse;width:100%;min-width:760px;table-layout:fixed;font-size:.94rem;line-height:1.8;background:#fff}
+    .neutral-page .hub-table caption{text-align:left;padding:14px;font-weight:700;color:#174661;background:#eef5fa;caption-side:top}
+    .neutral-page .hub-table th,.neutral-page .hub-table td{border:1px solid #d5e0e7;padding:14px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+    .neutral-page .hub-table thead th{color:#fff;background:#16465f}.neutral-page .hub-table tbody th{background:#f0f6f9;color:#16465f;width:22%}.neutral-page .hub-table tbody tr:nth-child(even) td{background:#f8fbfc}
+    .neutral-page .hero-image{display:block;width:100%;max-width:860px;height:auto;margin:0 auto;border:1px solid #d9e4ee;border-radius:12px}
+    .neutral-page .flow{list-style:none;counter-reset:step;padding:0!important;margin:20px 0}.neutral-page .flow li{counter-increment:step;position:relative;padding:18px 20px 18px 64px;background:#f1f7fa;border:1px solid #d0e0e9;border-radius:8px;margin:0 0 24px!important}.neutral-page .flow li:before{content:counter(step);position:absolute;left:16px;top:18px;background:#12627d;color:#fff;border-radius:50%;width:32px;height:32px;text-align:center;line-height:32px}.neutral-page .flow li:not(:last-child):after{content:'↓';position:absolute;bottom:-29px;left:29px;color:#12627d;font-size:24px}.neutral-page .flow strong{display:block}
+    .neutral-page .link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.neutral-page .link-card{border:1px solid #ccdee9;border-radius:8px;padding:15px;background:#f8fbfd}.neutral-page .link-card p{font-size:.92rem!important;margin:8px 0 0!important}.neutral-page dt{font-weight:700;color:#154c67;margin-top:20px}.neutral-page dd{margin:6px 0 18px}.neutral-page section[id]{scroll-margin-top:90px}.neutral-page .source-list{padding-left:22px}.neutral-page .source-list li{font-size:.9rem!important}
+    @media(max-width:768px){.neutral-page #main{padding:12px;max-width:100%}.neutral-page .anime-item{padding:18px 14px}.neutral-page .anime-title{font-size:1.2rem}.neutral-page .toc ul,.neutral-page .link-grid{grid-template-columns:1fr}.neutral-page #main p,.neutral-page #main li,.neutral-page #main dd{font-size:.96rem}.neutral-page .hub-table{font-size:.9rem}.neutral-page .flow li{padding-left:58px}.neutral-page .breadcrumb{font-size:.8rem}}
+    @media print{#header,#sidebar,#footer,.skip,.toc{display:none!important}.neutral-page .container{display:block;margin:0;padding:0}.neutral-page #main{max-width:none;padding:0}.neutral-page .table-scroll{overflow:visible}.neutral-page .hub-table{min-width:0;font-size:9pt}}
+  
+
+.neutral-page.ev-ebitda-page .anime-item:hover{transform:none;box-shadow:none}
+.ev-ebitda-page .hub-table{min-width:580px;letter-spacing:0}
+.ev-ebitda-page .hub-table.compact-table{min-width:420px}
+.ev-ebitda-page .hub-table th{white-space:normal}
+.ev-ebitda-page .hub-table tbody th{width:35%}
+.ev-ebitda-page .table-scroll:focus-visible{outline:2px solid #075e9b;outline-offset:2px}
+.ev-ebitda-page #main a{text-decoration:underline}
+.ev-ebitda-page details{border:1px solid #d4e0e8;border-radius:8px;margin:10px 0;padding:13px 16px}
+.ev-ebitda-page summary{cursor:pointer;font-weight:700;color:#154c67}
+.ev-ebitda-page .flow li{overflow:visible}
+.ev-ebitda-page figcaption{color:#526574;font-size:.9rem;margin:8px 0 15px}
+.ev-ebitda-page .hero-image{aspect-ratio:40/21;object-fit:cover}
+.ev-ebitda-page .skip{position:absolute;left:8px;top:8px;transform:translateY(-200%);z-index:1000;background:#fff;padding:10px}
+.ev-ebitda-page .skip:focus{transform:none}
+@media(min-width:769px){.ev-ebitda-page #sidebar{flex:0 0 240px;min-width:240px}.ev-ebitda-page #main{flex:1 1 0}.ev-ebitda-page .container{flex-wrap:nowrap}}
+@media(max-width:768px){.ev-ebitda-page .container{padding:10px}.ev-ebitda-page .hub-table{min-width:520px}.ev-ebitda-page .hub-table.compact-table{min-width:320px}}
+@media print{.ev-ebitda-page .hub-table,.ev-ebitda-page .hub-table.compact-table{min-width:0}.ev-ebitda-page #review-entry{display:none}}
+   </style>
+   <script type="application/ld+json">
+    {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://tousiportal.jp/ev-ebitda-toha.html#article",
+  "headline": "EV/EBITDA倍率とは？企業価値倍率の計算方法・目安・PERとの違いを初心者向けに解説",
+  "description": "EV/EBITDA倍率（企業価値倍率）の読み方・計算方法・目安・PERとの違いを初心者向けに解説。設備投資、FCF、DCF法、WACC、ROIC、M&Aとの関係やマイナス倍率の注意点も数値例で整理。",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "inLanguage": "ja",
+  "articleSection": "企業分析・財務指標",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://tousiportal.jp/ev-ebitda-toha.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "ミルクティー",
+    "url": "https://tousiportal.jp/profile.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "投資ポータル.jp",
+    "url": "https://tousiportal.jp/"
+  },
+  "image": [
+    "https://tousiportal.jp/sonota/ev-ebitda-toha-ogp.webp"
+  ]
+}
+   </script>
+   <script type="application/ld+json">
+    {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://tousiportal.jp/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "記事一覧",
+      "item": "https://tousiportal.jp/column.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "EV/EBITDA倍率とは？",
+      "item": "https://tousiportal.jp/ev-ebitda-toha.html"
+    }
+  ]
+}
+   </script>
+  </link>
+ </head>
+ <body class="neutral-page ev-ebitda-page" id="top">
+  <a class="skip" href="#main">
+   本文へ移動
+  </a>
+  <div id="header">
+  </div>
+  <div class="container">
+   <aside id="sidebar">
+   </aside>
+   <main id="main" tabindex="-1">
+    <nav aria-label="パンくず">
+     <ol class="breadcrumb">
+      <li class="breadcrumb-item">
+       <a href="index.html">
+        ホーム
+       </a>
+      </li>
+      <li class="breadcrumb-item">
+       <a href="column.html">
+        記事一覧
+       </a>
+      </li>
+      <li aria-current="page" class="breadcrumb-item active">
+       EV/EBITDA倍率とは？
+      </li>
+     </ol>
+    </nav>
+    <p class="eyebrow">
+     <a href="column.html#sec-company">
+      企業分析・財務指標
+     </a>
+    </p>
+    <h1 class="title">
+     EV/EBITDA倍率とは？企業価値倍率の計算方法・目安・PERとの違いを初心者向けに解説
+    </h1>
+    <p class="meta">
+     公開・最終更新：
+     <time datetime="2026-12-05">
+      2026年12月5日
+     </time>
+     ／
+     <a href="profile.html">
+      管理人プロフィール
+     </a>
+    </p>
+    <p>
+     企業の事業全体は、利益の何倍で評価されているのでしょうか。EV/EBITDAは年間EBITDAに対する事業全体の市場評価を示す倍率です。PERとの違い、同業他社の比較、設備投資やDCFとの関係を、架空の数値例で整理します。
+    </p>
+    <p class="note note--gold">
+     <strong>
+      倍率だけで割安・割高は判断できません。10倍でも10年で資金を回収できるという意味ではありません。
+     </strong>
+    </p>
+    <figure>
+     <img alt="EVとEBITDAから企業価値倍率を求める金融教育イメージ" class="hero-image" decoding="async" fetchpriority="high" height="630" src="sonota/ev-ebitda-toha.webp" width="1200"/>
+     <figcaption>
+      EV/EBITDAは事業の利益水準と市場評価を比較する指標です。
+     </figcaption>
+    </figure>
+    <nav aria-labelledby="toc-title" class="anime-item toc">
+     <h2 class="anime-title" id="toc-title">
+      この記事の内容
+     </h2>
+     <ul>
+      <li>
+       <a href="#definition">
+        EV/EBITDA倍率とは？
+       </a>
+      </li>
+      <li>
+       <a href="#components">
+        EVとEBITDAの基本的な意味
+       </a>
+      </li>
+      <li>
+       <a href="#calculation">
+        EV/EBITDA倍率の計算方法
+       </a>
+      </li>
+      <li>
+       <a href="#matching">
+        なぜ時価総額ではなくEVを使用するのか？
+       </a>
+      </li>
+      <li>
+       <a href="#same-equity">
+        時価総額とEBITDAが同じ企業を比較する
+       </a>
+      </li>
+      <li>
+       <a href="#benchmark">
+        EV/EBITDA倍率は何倍が目安？
+       </a>
+      </li>
+      <li>
+       <a href="#drivers">
+        EV/EBITDAが低くなる理由・高くなる理由
+       </a>
+      </li>
+      <li>
+       <a href="#per">
+        EV/EBITDAとPERの違い
+       </a>
+      </li>
+      <li>
+       <a href="#other-multiples">
+        EV/EBITDAとPBR・EV/EBITなどの違い
+       </a>
+      </li>
+      <li>
+       <a href="#capex">
+        EV/EBITDAでは設備投資の負担が見えにくい
+       </a>
+      </li>
+      <li>
+       <a href="#payback">
+        EV/EBITDAが10倍なら10年で資金を回収できる？
+       </a>
+      </li>
+      <li>
+       <a href="#industry">
+        業種によってEV/EBITDA倍率が異なる理由
+       </a>
+      </li>
+      <li>
+       <a href="#peers">
+        同業他社との比較方法
+       </a>
+      </li>
+      <li>
+       <a href="#estimate">
+        EV/EBITDAを使って企業価値を推計する方法
+       </a>
+      </li>
+      <li>
+       <a href="#forward">
+        実績EV/EBITDAと予想EV/EBITDAの違い
+       </a>
+      </li>
+      <li>
+       <a href="#negative">
+        EBITDAがマイナスの場合はどうなるのか？
+       </a>
+      </li>
+      <li>
+       <a href="#adjusted">
+        調整後EBITDA（Adjusted EBITDA）とは？
+       </a>
+      </li>
+      <li>
+       <a href="#leases">
+        リース負債と会計基準の違いに注意する
+       </a>
+      </li>
+      <li>
+       <a href="#consolidation">
+        非支配持分と連結範囲の整合性
+       </a>
+      </li>
+      <li>
+       <a href="#dcf">
+        EV/EBITDAとDCF法・WACCの関係
+       </a>
+      </li>
+      <li>
+       <a href="#roic">
+        EV/EBITDAとROIC・成長性の関係
+       </a>
+      </li>
+      <li>
+       <a href="#ma">
+        EV/EBITDAはM&amp;A・企業買収でどう使われる？
+       </a>
+      </li>
+      <li>
+       <a href="#exceptions">
+        EV/EBITDAを使用する際に注意が必要な企業
+       </a>
+      </li>
+      <li>
+       <a href="#documents">
+        EV/EBITDAはどこで確認できるのか？
+       </a>
+      </li>
+      <li>
+       <a href="#pros-cons">
+        EV/EBITDAのメリット・デメリット
+       </a>
+      </li>
+      <li>
+       <a href="#misunderstandings">
+        初心者が誤解しやすいポイント
+       </a>
+      </li>
+      <li>
+       <a href="#check">
+        倍率を見るときのチェックリスト
+       </a>
+      </li>
+      <li>
+       <a href="#faq">
+        よくある質問（FAQ）
+       </a>
+      </li>
+      <li>
+       <a href="#summary">
+        まとめ
+       </a>
+      </li>
+      <li>
+       <a href="#related">
+        関連記事・関連教材
+       </a>
+      </li>
+      <li>
+       <a href="#sources">
+        参考資料・公式情報
+       </a>
+      </li>
+     </ul>
+    </nav>
+    <section aria-labelledby="definition-title" class="anime-item" id="definition">
+     <h2 class="anime-title" id="definition-title">
+      EV/EBITDA倍率とは？
+     </h2>
+     <p>
+      <strong>
+       EV/EBITDA（イーブイ・イービットディーエー、またはイーブイ・イービッダー）倍率
+      </strong>
+      とは、事業全体の市場評価を年間のEBITDAで割った指標です。企業価値倍率とも呼ばれ、同業他社との相対比較やM&amp;A（合併・買収）に用いられます。
+     </p>
+     <ul>
+      <li>
+       EV（Enterprise Value）：事業全体に対する市場ベースの評価額。
+      </li>
+      <li>
+       EBITDA（Earnings Before Interest, Taxes, Depreciation and Amortization）：利息・税金・有形固定資産の減価償却費・無形資産償却費の影響を調整した利益指標。
+      </li>
+     </ul>
+     <p>
+      つまり、事業全体が年間EBITDAの何倍に相当する金額で評価されているかを示します。市場評価と利益水準の関係を捉える相対評価指標です。
+     </p>
+     <p class="note note--gold">
+      <strong>
+       10倍＝10年で買収資金を回収できる、ではありません。
+      </strong>
+      EBITDAは設備投資や運転資本などを差し引いた現金収支ではないためです。
+     </p>
+    </section>
+    <section aria-labelledby="components-title" class="anime-item" id="components">
+     <h2 class="anime-title" id="components-title">
+      EVとEBITDAの基本的な意味
+     </h2>
+     <h3>
+      EVとは？
+     </h3>
+     <p class="formula">
+      EV ＝ 時価総額 ＋ 有利子負債 − 現金及び現金同等物
+     </p>
+     <p>
+      時価総額は普通株主の持分の市場価値です。EVは負債や現金などを調整して、事業全体の市場評価を捉えます。上式は簡易式であり、実務では負債の市場価値、非支配持分、優先株式、リース負債、非事業用資産、事業に必要な現金なども考慮します。詳しくは
+      <a href="ev-toha.html">
+       EV（企業価値）とは？
+      </a>
+      をご覧ください。
+     </p>
+     <h3>
+      EBITDAとは？
+     </h3>
+     <p class="formula">
+      EBITDA ≒ 営業利益 ＋ 減価償却費 ＋ 無形資産償却費
+     </p>
+     <p>
+      営業利益に含まれていた償却費を加え戻す簡略式です。利息や税金の影響を調整した利益を比較します。ただし営業利益とEBITが一致するとは限らず、EBITDAは会計基準で統一された利益項目ではありません。減価償却費に無形資産償却費が含まれている場合は二重に加算しないようにします。企業独自の調整後EBITDAもあります。詳しくは
+      <a href="ebitda-toha.html">
+       EBITDAの計算方法と見方
+      </a>
+      へ。
+     </p>
+    </section>
+    <section aria-labelledby="calculation-title" class="anime-item" id="calculation">
+     <h2 class="anime-title" id="calculation-title">
+      EV/EBITDA倍率の計算方法
+     </h2>
+     <p class="formula">
+      EV/EBITDA倍率 ＝ EV ÷ 年間EBITDA
+     </p>
+     <p class="formula">
+      簡易式： （時価総額 ＋ 有利子負債 − 現金等） ÷ 年間EBITDA
+     </p>
+     <div aria-labelledby="table-3-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table compact-table">
+       <caption id="table-3-0">
+        架空企業の計算条件
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          項目
+         </th>
+         <th scope="col">
+          金額
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          時価総額
+         </th>
+         <td>
+          100億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          有利子負債
+         </th>
+         <td>
+          40億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          現金及び現金同等物
+         </th>
+         <td>
+          20億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          営業利益
+         </th>
+         <td>
+          12億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          減価償却費
+         </th>
+         <td>
+          6億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          無形資産償却費
+         </th>
+         <td>
+          2億円
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <ol class="flow">
+      <li>
+       <strong>
+        EVを計算
+       </strong>
+       100億円＋40億円−20億円＝120億円
+      </li>
+      <li>
+       <strong>
+        EBITDAを計算
+       </strong>
+       12億円＋6億円＋2億円＝20億円
+      </li>
+      <li>
+       <strong>
+        倍率を計算
+       </strong>
+       120億円÷20億円＝
+       <strong>
+        6倍
+       </strong>
+      </li>
+     </ol>
+     <p>
+      年間EBITDAの6倍に相当する事業評価です。非支配持分等の追加調整は省略しています。金額単位・通貨は統一し、年間または直近12か月など同じ期間のEBITDAを使用します。四半期単独の値はそのまま分母に使いません。6倍だけで割安・割高とは判断できません。
+     </p>
+    </section>
+    <section aria-labelledby="matching-title" class="anime-item" id="matching">
+     <h2 class="anime-title" id="matching-title">
+      なぜ時価総額ではなくEVを使用するのか？
+     </h2>
+     <p>
+      倍率の基本は、
+      <strong>
+       分子の価値と分母の利益・キャッシュフローの帰属先をそろえる
+      </strong>
+      ことです。純利益は通常、利息や法人税等を差し引いた利益であり、普通株主に帰属する利益は株主価値に対応します。EBITDAは利息控除前の事業利益水準なので、株主だけでなく債権者などの資金提供者に対応するEVと組み合わせます。
+     </p>
+     <div aria-labelledby="table-4-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table">
+       <caption id="table-4-0">
+        評価対象と対応する指標
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          評価対象
+         </th>
+         <th scope="col">
+          市場価値の指標
+         </th>
+         <th scope="col">
+          対応する利益・CF指標
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          株主に帰属する価値
+         </th>
+         <td>
+          時価総額・株価
+         </td>
+         <td>
+          株主に帰属する純利益・EPS・FCFE
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          事業全体の価値
+         </th>
+         <td>
+          EV
+         </td>
+         <td>
+          EBIT・EBITDA・FCFF
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      EPSは1株当たり利益、FCFEは株主に帰属するフリーキャッシュフロー、FCFFは事業全体の資金提供者に帰属するフリーキャッシュフローです。株価にはEPS、時価総額には対応する利益総額を使います。EBITは利息・税引前利益です。時価総額÷EBITDAはEV/EBITDAと同じ意味にはならず、負債・現金の違いを十分に反映しません。
+     </p>
+    </section>
+    <section aria-labelledby="same-equity-title" class="anime-item" id="same-equity">
+     <h2 class="anime-title" id="same-equity-title">
+      時価総額とEBITDAが同じ企業を比較する
+     </h2>
+     <div aria-labelledby="table-5-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table">
+       <caption id="table-5-0">
+        A社・B社の比較（架空）
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          項目
+         </th>
+         <th scope="col">
+          A社
+         </th>
+         <th scope="col">
+          B社
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          株価
+         </th>
+         <td>
+          1,000円
+         </td>
+         <td>
+          1,000円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          普通株式数
+         </th>
+         <td>
+          1,000万株
+         </td>
+         <td>
+          1,000万株
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          時価総額
+         </th>
+         <td>
+          100億円
+         </td>
+         <td>
+          100億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          有利子負債
+         </th>
+         <td>
+          50億円
+         </td>
+         <td>
+          10億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          現金及び現金同等物
+         </th>
+         <td>
+          10億円
+         </td>
+         <td>
+          50億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          ネットデット
+         </th>
+         <td>
+          40億円
+         </td>
+         <td>
+          －40億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV
+         </th>
+         <td>
+          140億円
+         </td>
+         <td>
+          60億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EBITDA
+         </th>
+         <td>
+          20億円
+         </td>
+         <td>
+          20億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV/EBITDA
+         </th>
+         <td>
+          7倍
+         </td>
+         <td>
+          3倍
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p class="formula">
+      A社：140億円 ÷ 20億円 ＝ 7倍
+     </p>
+     <p class="formula">
+      B社：60億円 ÷ 20億円 ＝ 3倍
+     </p>
+     <p>
+      株価と株式数、時価総額、EBITDAが同じでも、ネットデット（有利子負債−現金等）が異なるため簡易EVは違います。B社の倍率が低いのは簡易EVが小さいためであり、株式が必ず割安という意味ではありません。現金の使用制限、事業リスク、成長性、キャッシュフローなども確認します。
+     </p>
+     <p class="note note--gold">
+      A社とB社は独立した架空企業です。単に借入や現金を増減させれば事業価値が増減するという説明ではありません。
+     </p>
+    </section>
+    <section aria-labelledby="benchmark-title" class="anime-item" id="benchmark">
+     <h2 class="anime-title" id="benchmark-title">
+      EV/EBITDA倍率は何倍が目安？
+     </h2>
+     <p>
+      <strong>
+       すべての企業に共通する絶対的な適正倍率は存在しません。
+      </strong>
+      EV・EBITDAがともに正の場合、低倍率は現在または予想のEBITDAに対して市場評価が小さいこと、高倍率は大きいことを示します。
+     </p>
+     <div aria-labelledby="table-6-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table">
+       <caption id="table-6-0">
+        倍率の構造を示す架空の例（適正倍率の基準ではない）
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          EV
+         </th>
+         <th scope="col">
+          EBITDA
+         </th>
+         <th scope="col">
+          EV/EBITDA
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          100億円
+         </th>
+         <td>
+          20億円
+         </td>
+         <td>
+          5倍
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          200億円
+         </th>
+         <td>
+          20億円
+         </td>
+         <td>
+          10倍
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          300億円
+         </th>
+         <td>
+          20億円
+         </td>
+         <td>
+          15倍
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          400億円
+         </th>
+         <td>
+          20億円
+         </td>
+         <td>
+          20倍
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      5倍なら割安、10倍なら適正、15倍以上なら割高という区分はできません。業種、事業モデル、将来の成長率、利益の持続性、事業リスク、WACC（加重平均資本コスト）、設備投資、運転資本、ROIC（投下資本利益率）、金利環境、市場参加者の期待によって評価は異なります。
+     </p>
+     <p>
+      目安を考える際は、比較可能な同業他社や自社の過去の倍率を参考にし、成長性やキャッシュフローの違いを整理します。過去と現在では金利や事業環境が変化している可能性にも注意します。
+     </p>
+    </section>
+    <section aria-labelledby="drivers-title" class="anime-item" id="drivers">
+     <h2 class="anime-title" id="drivers-title">
+      EV/EBITDAが低くなる理由・高くなる理由
+     </h2>
+     <div aria-labelledby="table-7-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table compact-table">
+       <caption id="table-7-0">
+        倍率に影響する要因の例
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          倍率が低くなる可能性のある要因
+         </th>
+         <th scope="col">
+          倍率が高くなる可能性のある要因
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          将来の成長期待が低い
+         </th>
+         <td>
+          将来の成長期待が高い
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          事業リスクが大きい
+         </th>
+         <td>
+          事業リスクが比較的小さい
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          WACCが高い
+         </th>
+         <td>
+          WACCが低い
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          設備投資負担が大きい
+         </th>
+         <td>
+          設備投資負担が比較的小さい
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          利益の持続性に懸念がある
+         </th>
+         <td>
+          安定した利益が期待されている
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EBITDAが一時的に増加している
+         </th>
+         <td>
+          EBITDAが一時的に減少している
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          市場評価が低下している
+         </th>
+         <td>
+          市場評価が上昇している
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      表は他の条件が一定の場合の関係、または倍率の違いを説明する背景の例です。例えば景気のピークでEBITDAが一時的に増えると、EVが変わらなくても倍率は低くなります。逆に市場が将来の成長を織り込むと高くなる場合があります。現実には複数の要因が同時に変化するため、低倍率・高倍率それぞれの背景を確認します。
+     </p>
+    </section>
+    <section aria-labelledby="per-title" class="anime-item" id="per">
+     <h2 class="anime-title" id="per-title">
+      EV/EBITDAとPERの違い
+     </h2>
+     <p class="formula">
+      PER ＝ 株価 ÷ EPS（1株当たり利益）
+     </p>
+     <p>
+      株式数と利益の定義が整合する場合は、時価総額÷普通株主に帰属する純利益でも表せます。期中平均株式数と期末株式数が異なる場合などには注意が必要です。
+     </p>
+     <p class="formula">
+      EV/EBITDA ＝ EV ÷ EBITDA
+     </p>
+     <div aria-labelledby="table-8-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table">
+       <caption id="table-8-0">
+        PERとEV/EBITDAの比較
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          比較項目
+         </th>
+         <th scope="col">
+          PER
+         </th>
+         <th scope="col">
+          EV/EBITDA
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          評価対象
+         </th>
+         <td>
+          普通株主の持分
+         </td>
+         <td>
+          事業全体
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          分子
+         </th>
+         <td>
+          株価または時価総額
+         </td>
+         <td>
+          EV
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          分母
+         </th>
+         <td>
+          EPSまたは対応する純利益
+         </td>
+         <td>
+          EBITDA
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          有利子負債
+         </th>
+         <td>
+          分子に直接加算しない
+         </td>
+         <td>
+          EVの計算で考慮する
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          現金等
+         </th>
+         <td>
+          分子から直接控除しない
+         </td>
+         <td>
+          EVの計算で考慮する
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          支払利息
+         </th>
+         <td>
+          純利益に影響する
+         </td>
+         <td>
+          EBITDAでは原則として除外する
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          法人税等
+         </th>
+         <td>
+          純利益に影響する
+         </td>
+         <td>
+          EBITDAでは原則として除外する
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          減価償却費
+         </th>
+         <td>
+          純利益に影響する
+         </td>
+         <td>
+          EBITDAでは加え戻す
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          主な用途
+         </th>
+         <td>
+          株主持分の利益に対する評価
+         </td>
+         <td>
+          事業の利益水準に対する評価
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          主な注意点
+         </th>
+         <td>
+          財務構成・税金・一時的な損益などの影響
+         </td>
+         <td>
+          設備投資・運転資本などを直接反映しない
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <h3>
+      資本構成が異なる2社の比較
+     </h3>
+     <p>
+      以下は負債金利5％、税率30％、支払利息以外の営業外損益や非支配持分等はないと仮定した独立した架空企業です。
+     </p>
+     <div aria-labelledby="table-8-1" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table">
+       <caption id="table-8-1">
+        C社・D社の財務構成と評価倍率
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          項目
+         </th>
+         <th scope="col">
+          C社
+         </th>
+         <th scope="col">
+          D社
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          時価総額
+         </th>
+         <td>
+          100億円
+         </td>
+         <td>
+          60億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          有利子負債
+         </th>
+         <td>
+          20億円
+         </td>
+         <td>
+          60億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          現金等
+         </th>
+         <td>
+          0億円
+         </td>
+         <td>
+          0億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV
+         </th>
+         <td>
+          120億円
+         </td>
+         <td>
+          120億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EBITDA
+         </th>
+         <td>
+          20億円
+         </td>
+         <td>
+          20億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          減価償却費等
+         </th>
+         <td>
+          5億円
+         </td>
+         <td>
+          5億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EBIT
+         </th>
+         <td>
+          15億円
+         </td>
+         <td>
+          15億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          支払利息
+         </th>
+         <td>
+          1億円
+         </td>
+         <td>
+          3億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          税引前利益
+         </th>
+         <td>
+          14億円
+         </td>
+         <td>
+          12億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          法人税等
+         </th>
+         <td>
+          4.2億円
+         </td>
+         <td>
+          3.6億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          普通株主に帰属する純利益
+         </th>
+         <td>
+          9.8億円
+         </td>
+         <td>
+          8.4億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          PER
+         </th>
+         <td>
+          約10.20倍
+         </td>
+         <td>
+          約7.14倍
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV/EBITDA
+         </th>
+         <td>
+          6倍
+         </td>
+         <td>
+          6倍
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      C社は100÷9.8≒10.20倍、D社は60÷8.4≒7.14倍です。一方、両社とも120÷20＝6倍です。事業のEVとEBITDAは同じですが、普通株主の市場価値や支払利息の違いでPERが異なります。借入を増やせば必ずPERが低下するという意味ではありません。
+     </p>
+     <p>
+      EV/EBITDAは資本構成の違う企業を比較する際に役立ちますが、財務リスクを完全に除くわけではありません。PERは株主に帰属する利益を評価する役割があり、どちらかが常に優れているわけでもありません。
+     </p>
+    </section>
+    <section aria-labelledby="other-multiples-title" class="anime-item" id="other-multiples">
+     <h2 class="anime-title" id="other-multiples-title">
+      EV/EBITDAとPBR・EV/EBITなどの違い
+     </h2>
+     <div aria-labelledby="table-9-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table">
+       <caption id="table-9-0">
+        評価指標・財務指標の比較
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          指標
+         </th>
+         <th scope="col">
+          計算方法
+         </th>
+         <th scope="col">
+          主に確認するもの
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          PER
+         </th>
+         <td>
+          株価÷EPS
+         </td>
+         <td>
+          株主に帰属する利益に対する評価
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          PBR
+         </th>
+         <td>
+          株価÷BPS
+         </td>
+         <td>
+          株主に帰属する帳簿上の持分に対する評価
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV/EBITDA
+         </th>
+         <td>
+          EV÷EBITDA
+         </td>
+         <td>
+          償却費などを調整した利益に対する事業評価
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV/EBIT
+         </th>
+         <td>
+          EV÷EBIT
+         </td>
+         <td>
+          償却費などを反映した事業利益に対する評価
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV/Sales
+         </th>
+         <td>
+          EV÷売上高
+         </td>
+         <td>
+          売上高に対する事業評価
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          ネットデット/EBITDA
+         </th>
+         <td>
+          ネットデット÷EBITDA
+         </td>
+         <td>
+          収益力に対する純有利子負債の規模
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          DCF法
+         </th>
+         <td>
+          将来CFの現在価値
+         </td>
+         <td>
+          将来の収益力に基づく価値評価
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      BPSは1株当たり純資産です。
+      <strong>
+       ネットデット/EBITDAは財務レバレッジや純債務負担の指標
+      </strong>
+      で、事業評価倍率であるEV/EBITDAとは用途が異なります。
+     </p>
+     <h3>
+      EV/EBITとの比較例
+     </h3>
+     <div aria-labelledby="table-9-1" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table">
+       <caption id="table-9-1">
+        E社・F社の償却費の違い（架空）
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          項目
+         </th>
+         <th scope="col">
+          E社
+         </th>
+         <th scope="col">
+          F社
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          EV
+         </th>
+         <td>
+          100億円
+         </td>
+         <td>
+          100億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EBITDA
+         </th>
+         <td>
+          20億円
+         </td>
+         <td>
+          20億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          減価償却費等
+         </th>
+         <td>
+          5億円
+         </td>
+         <td>
+          15億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EBIT
+         </th>
+         <td>
+          15億円
+         </td>
+         <td>
+          5億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV/EBITDA
+         </th>
+         <td>
+          5倍
+         </td>
+         <td>
+          5倍
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV/EBIT
+         </th>
+         <td>
+          約6.67倍
+         </td>
+         <td>
+          20倍
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      両社のEV/EBITDAは5倍ですが、EV/EBITは約6.67倍と20倍です。EV/EBITは償却費を反映するため差が出ます。ただし、現在の減価償却費だけでは将来の設備投資額は判断できません。
+     </p>
+    </section>
+    <section aria-labelledby="capex-title" class="anime-item" id="capex">
+     <h2 class="anime-title" id="capex-title">
+      EV/EBITDAでは設備投資の負担が見えにくい
+     </h2>
+     <p>
+      減価償却費は過去の投資を会計上の費用として配分したものです。これを加え戻しても、設備購入・維持・更新に必要な現金支出がなくなるわけではありません。
+     </p>
+     <div aria-labelledby="table-10-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table">
+       <caption id="table-10-0">
+        G社・H社の設備投資とFCFF（架空）
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          項目
+         </th>
+         <th scope="col">
+          G社
+         </th>
+         <th scope="col">
+          H社
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          EV
+         </th>
+         <td>
+          100億円
+         </td>
+         <td>
+          100億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EBITDA
+         </th>
+         <td>
+          20億円
+         </td>
+         <td>
+          20億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV/EBITDA
+         </th>
+         <td>
+          5倍
+         </td>
+         <td>
+          5倍
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          減価償却費等
+         </th>
+         <td>
+          5億円
+         </td>
+         <td>
+          5億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EBIT
+         </th>
+         <td>
+          15億円
+         </td>
+         <td>
+          15億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          税率
+         </th>
+         <td>
+          30％
+         </td>
+         <td>
+          30％
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          NOPAT
+         </th>
+         <td>
+          10.5億円
+         </td>
+         <td>
+          10.5億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          設備投資額
+         </th>
+         <td>
+          5億円
+         </td>
+         <td>
+          15億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          営業運転資本の増加額
+         </th>
+         <td>
+          0.5億円
+         </td>
+         <td>
+          0.5億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          簡易FCFF
+         </th>
+         <td>
+          10億円
+         </td>
+         <td>
+          0億円
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p class="formula">
+      簡易FCFF ＝ NOPAT ＋ 減価償却費等 − 設備投資額 − 営業運転資本の増加額
+     </p>
+     <p>
+      NOPAT（税引後営業利益）はここではEBIT×（1−税率）で計算します。
+     </p>
+     <ol class="flow">
+      <li>
+       <strong>
+        G社
+       </strong>
+       10.5億円＋5億円−5億円−0.5億円＝10億円
+      </li>
+      <li>
+       <strong>
+        H社
+       </strong>
+       10.5億円＋5億円−15億円−0.5億円＝0億円
+      </li>
+     </ol>
+     <p>
+      同じ5倍でも、設備投資後の資金創出力は大きく異なります。売掛金・在庫が増えても現金を使うため、営業運転資本の増減も重要です。維持更新投資と成長投資を区別し、一時的な大型投資によるFCFF減少と恒常的な負担を見分けます。現在のFCFFだけで将来の企業価値は断定できません。
+     </p>
+     <p class="note note--gold">
+      EBITDAはFCFそのものではありません。同じEV/EBITDAでも同じ条件で価値が正当化されるとは限りません。
+     </p>
+     <p>
+      関連：
+      <a href="free-cash-flow-toha.html">
+       FCF
+      </a>
+      ／
+      <a href="unten-shihon-toha.html">
+       運転資本
+      </a>
+      ／
+      <a href="dcf-toha.html">
+       DCF法
+      </a>
+      ／
+      <a href="roic-roe-roa-chigai.html">
+       ROIC
+      </a>
+     </p>
+    </section>
+    <section aria-labelledby="payback-title" class="anime-item" id="payback">
+     <h2 class="anime-title" id="payback-title">
+      EV/EBITDAが10倍なら10年で資金を回収できる？
+     </h2>
+     <p>
+      EVが100億円、年間EBITDAが10億円なら10倍です。ただし毎年10億円のEBITDAが続いたとしても、全額が投資資金の回収に使えるわけではありません。
+     </p>
+     <ul>
+      <li>
+       法人税等、設備投資、営業運転資本の増減が現金創出力に影響する。
+      </li>
+      <li>
+       株主に帰属するCFでは利息・借入返済・新規借入も影響する。FCFFでは資金調達に伴う利息や元本返済を控除しない。
+      </li>
+      <li>
+       売上・利益の変化、取引条件、将来の売却価値などで回収状況は変わる。
+      </li>
+     </ul>
+     <p>
+      さらに、同じ金額でも受け取る時期によって現在価値は異なります。投資採算性の評価にはNPV（正味現在価値）やIRR（内部収益率）などの考え方も使われます。EV/EBITDAの「何年分」という説明と実際の回収期間は区別します。
+     </p>
+    </section>
+    <section aria-labelledby="industry-title" class="anime-item" id="industry">
+     <h2 class="anime-title" id="industry-title">
+      業種によってEV/EBITDA倍率が異なる理由
+     </h2>
+     <div aria-labelledby="table-12-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table compact-table">
+       <caption id="table-12-0">
+        業種別の事業特性（定性的な比較）
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          業種の例
+         </th>
+         <th scope="col">
+          比較時に注意する主な要因
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          ソフトウェア・IT
+         </th>
+         <td>
+          成長率、研究開発費、株式報酬、継続収益
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          製造業
+         </th>
+         <td>
+          設備投資、減価償却、在庫、景気循環
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          通信
+         </th>
+         <td>
+          通信設備への投資、負債、競争環境
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          小売業
+         </th>
+         <td>
+          在庫、利益率、店舗リース、運転資本
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          航空・運輸
+         </th>
+         <td>
+          設備投資、リース負債、燃料費、景気変動
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          電力・インフラ
+         </th>
+         <td>
+          設備維持、規制、資本コスト
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          資源・エネルギー
+         </th>
+         <td>
+          商品価格、設備投資、利益の循環性
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          銀行・保険
+         </th>
+         <td>
+          負債・利息の事業上の性質、評価手法の適合性
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      設備を多く持つ企業では償却方法の違いを調整して比較する用途がありますが、設備更新の現金支出を別途確認することが特に重要です。ソフトウェアでも研究開発の資産計上や株式報酬、事業構成の差が影響します。銀行・保険のように負債と利息が事業自体に関係する業種では別の手法が適する場合があります。
+     </p>
+     <p>
+      業種別の実測倍率を調べる場合は、
+      <a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html">
+       NYU Sternの業種別データ
+      </a>
+      などで、対象地域、集計日、業種分類、企業数、負のEV・EBITDAの扱い、集計方式、定義を確認します。本記事は定性的な比較のみとし、実測倍率を掲載していません。米国の倍率を日本企業の適正値としてそのまま使うことはできません。
+     </p>
+    </section>
+    <section aria-labelledby="peers-title" class="anime-item" id="peers">
+     <h2 class="anime-title" id="peers-title">
+      同業他社との比較方法
+     </h2>
+     <p>
+      マルチプル法（類似会社比較法）は比較対象企業の評価倍率を参考にする相対評価の方法です。
+     </p>
+     <div aria-labelledby="table-13-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table">
+       <caption id="table-13-0">
+        類似企業の倍率を比較する架空の例
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          企業
+         </th>
+         <th scope="col">
+          EV
+         </th>
+         <th scope="col">
+          EBITDA
+         </th>
+         <th scope="col">
+          EV/EBITDA
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          I社
+         </th>
+         <td>
+          100億円
+         </td>
+         <td>
+          20億円
+         </td>
+         <td>
+          5倍
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          J社
+         </th>
+         <td>
+          140億円
+         </td>
+         <td>
+          20億円
+         </td>
+         <td>
+          7倍
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          K社
+         </th>
+         <td>
+          180億円
+         </td>
+         <td>
+          20億円
+         </td>
+         <td>
+          9倍
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          L社
+         </th>
+         <td>
+          220億円
+         </td>
+         <td>
+          20億円
+         </td>
+         <td>
+          11倍
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p class="formula">
+      単純平均： （5＋7＋9＋11）÷4＝8倍
+     </p>
+     <p class="formula">
+      中央値： （7＋9）÷2＝8倍
+     </p>
+     <p>
+      この例では平均と中央値が同じですが、極端な倍率があると平均値は影響を受けます。EV合計÷EBITDA合計はこの例では640÷80＝8倍ですが、各社のEBITDAが違えば単純平均と一致しない場合があります（分母が正ならEBITDAを重みとする加重平均）。
+     </p>
+     <ul>
+      <li>
+       業種・事業内容・規模・地域・成長段階
+      </li>
+      <li>
+       利益率・ROIC・設備投資負担・財務リスク
+      </li>
+      <li>
+       会計基準・EBITDAの算定方法・評価基準日
+      </li>
+     </ul>
+     <p>
+      同業種でも事業構成が異なる場合があります。平均や中央値は参考値であって、対象企業の適正倍率を保証しません。
+     </p>
+    </section>
+    <section aria-labelledby="estimate-title" class="anime-item" id="estimate">
+     <h2 class="anime-title" id="estimate-title">
+      EV/EBITDAを使って企業価値を推計する方法
+     </h2>
+     <p class="formula">
+      推計事業価値 ＝ 対象企業のEBITDA × 参考評価倍率
+     </p>
+     <p>
+      架空企業の年間EBITDAを20億円、参考倍率を8倍、調整対象現金を10億円、有利子負債を40億円、自己株式を除く普通株式数を1,000万株とします。非支配持分や優先株式などはないものとします。
+     </p>
+     <ol class="flow">
+      <li>
+       <strong>
+        事業価値を推計
+       </strong>
+       20億円×8倍＝160億円
+      </li>
+      <li>
+       <strong>
+        株主価値を推計
+       </strong>
+       160億円＋10億円−40億円＝130億円
+      </li>
+      <li>
+       <strong>
+        1株当たりの価値を推計
+       </strong>
+       130億円÷1,000万株＝1,300円
+      </li>
+     </ol>
+     <div aria-labelledby="table-14-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table">
+       <caption id="table-14-0">
+        参考倍率による推計値の違い（感応度分析）
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          参考倍率
+         </th>
+         <th scope="col">
+          推計事業価値
+         </th>
+         <th scope="col">
+          推計株主価値
+         </th>
+         <th scope="col">
+          1株当たりの推計価値
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          5倍
+         </th>
+         <td>
+          100億円
+         </td>
+         <td>
+          70億円
+         </td>
+         <td>
+          700円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          6倍
+         </th>
+         <td>
+          120億円
+         </td>
+         <td>
+          90億円
+         </td>
+         <td>
+          900円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          7倍
+         </th>
+         <td>
+          140億円
+         </td>
+         <td>
+          110億円
+         </td>
+         <td>
+          1,100円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          8倍
+         </th>
+         <td>
+          160億円
+         </td>
+         <td>
+          130億円
+         </td>
+         <td>
+          1,300円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          9倍
+         </th>
+         <td>
+          180億円
+         </td>
+         <td>
+          150億円
+         </td>
+         <td>
+          1,500円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          10倍
+         </th>
+         <td>
+          200億円
+         </td>
+         <td>
+          170億円
+         </td>
+         <td>
+          1,700円
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      同じEBITDAでも参考倍率が変われば、推計株主価値と1株当たりの推計価値は大きく変わります。ここでいう推計値は仮定に基づく試算で、実際の株価や将来の投資成果を保証するものではありません。
+     </p>
+    </section>
+    <section aria-labelledby="forward-title" class="anime-item" id="forward">
+     <h2 class="anime-title" id="forward-title">
+      実績EV/EBITDAと予想EV/EBITDAの違い
+     </h2>
+     <ul>
+      <li>
+       実績ベース：直近の通期実績などを使用。
+      </li>
+      <li>
+       LTM（Last Twelve Months）：直近12か月の実績。
+      </li>
+      <li>
+       Forward：今期・来期などの将来予想を使用。
+      </li>
+      <li>
+       NTM（Next Twelve Months）：今後12か月の予想。
+      </li>
+     </ul>
+     <div aria-labelledby="table-15-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table">
+       <caption id="table-15-0">
+        同じEVで分母の期間が異なる場合（架空）
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          項目
+         </th>
+         <th scope="col">
+          実績ベース
+         </th>
+         <th scope="col">
+          将来予想ベース
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          現時点のEV
+         </th>
+         <td>
+          120億円
+         </td>
+         <td>
+          120億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EBITDA
+         </th>
+         <td>
+          20億円
+         </td>
+         <td>
+          30億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV/EBITDA
+         </th>
+         <td>
+          6倍
+         </td>
+         <td>
+          4倍
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      予想EBITDAが大きいと、同時点のEVを使っても倍率は低くなります。予想が実現する保証はなく、業績予想の下方修正によって予想倍率が上がることもあります。前期実績とLTM、来期予想とNTMは必ずしも一致しません。季節性がある場合、四半期EBITDAを4倍するだけでは適切な年間値にならないこともあります。
+     </p>
+     <p>
+      実績と予想を混同せず、会社予想・アナリスト予想・自身の推計を区別します。情報サービスの分母の対象期間も確認しましょう。
+     </p>
+    </section>
+    <section aria-labelledby="negative-title" class="anime-item" id="negative">
+     <h2 class="anime-title" id="negative-title">
+      EBITDAがマイナスの場合はどうなるのか？
+     </h2>
+     <div aria-labelledby="table-16-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table">
+       <caption id="table-16-0">
+        EV・EBITDAの符号による解釈（架空）
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          EV
+         </th>
+         <th scope="col">
+          EBITDA
+         </th>
+         <th scope="col">
+          計算上の結果
+         </th>
+         <th scope="col">
+          一般的な評価上の注意
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          100億円
+         </th>
+         <td>
+          10億円
+         </td>
+         <td>
+          10倍
+         </td>
+         <td>
+          比較条件を確認する
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          100億円
+         </th>
+         <td>
+          0億円
+         </td>
+         <td>
+          計算不可
+         </td>
+         <td>
+          分母がゼロ
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          100億円
+         </th>
+         <td>
+          －10億円
+         </td>
+         <td>
+          －10倍
+         </td>
+         <td>
+          通常の正の倍率と比較しない
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          －10億円
+         </th>
+         <td>
+          5億円
+         </td>
+         <td>
+          －2倍
+         </td>
+         <td>
+          マイナスEVの背景を確認する
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          －10億円
+         </th>
+         <td>
+          －5億円
+         </td>
+         <td>
+          2倍
+         </td>
+         <td>
+          正の倍率でも通常の比較には適さない
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      EBITDAが0ならゼロ除算となり、倍率は計算できません。負のEBITDAでは計算上のマイナス倍率が得られても通常の正の倍率と比較する意味は乏しくなります。EVが負になる場合は現金の性質や事業リスク等を確認します。両方が負なら計算結果が正でも、通常の正の倍率とは区別します。EVが0の場合も通常の比較には注意が必要です。
+     </p>
+     <p>
+      情報提供会社によってはN/A（利用不可）やN/M（Not Meaningful：有意な比較が困難）などと表示します。EBITDAが正でも償却費・利息などにより営業利益や純利益が赤字のことがあります。赤字企業ではEV/SalesやDCF法などを、収益化の見通しに応じて検討する場合があります。
+     </p>
+    </section>
+    <section aria-labelledby="adjusted-title" class="anime-item" id="adjusted">
+     <h2 class="anime-title" id="adjusted-title">
+      調整後EBITDA（Adjusted EBITDA）とは？
+     </h2>
+     <p>
+      企業が通常のEBITDAに独自の調整を加えた指標です。一時的な事業再編費用、M&amp;A費用、減損損失、株式報酬費用、特定の訴訟費用などを加算する場合があります。
+     </p>
+     <div aria-labelledby="table-17-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table compact-table">
+       <caption id="table-17-0">
+        調整後EBITDAの計算条件（架空）
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          項目
+         </th>
+         <th scope="col">
+          金額
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          通常のEBITDA
+         </th>
+         <td>
+          20億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          一時的な費用として加算する項目
+         </th>
+         <td>
+          5億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          調整後EBITDA
+         </th>
+         <td>
+          25億円
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV
+         </th>
+         <td>
+          100億円
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p class="formula">
+      通常：100億円÷20億円＝5倍 ／ 調整後：100億円÷25億円＝4倍
+     </p>
+     <p>
+      EVが同じでも調整によって倍率は低下する場合があります。企業ごとに定義が異なるため、調整前・調整後をそのまま比較することはできません。
+     </p>
+     <ul>
+      <li>
+       一時的とされる費用が繰り返し発生していないか。
+      </li>
+      <li>
+       株式報酬が現金支出を伴わなくても希薄化などの経済的負担がないか。
+      </li>
+      <li>
+       非経常的な利益も必要に応じて除いているか。
+      </li>
+      <li>
+       EBITDAで既に加え戻した項目を二重に加算していないか。
+      </li>
+      <li>
+       会計上の利益との調整表が開示されているか。
+      </li>
+     </ul>
+     <p>
+      米国SECの
+      <a href="https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations/non-gaap-financial-measures">
+       Non-GAAP Financial Measuresに関するガイダンス
+      </a>
+      は米国での開示上の考え方を確認する資料です。調整後指標が常に実態をより正確に表すとは限りません。
+     </p>
+    </section>
+    <section aria-labelledby="leases-title" class="anime-item" id="leases">
+     <h2 class="anime-title" id="leases-title">
+      リース負債と会計基準の違いに注意する
+     </h2>
+     <p>
+      店舗、航空機、事務所、設備を借りる企業ではリース会計が倍率に影響します。IFRS第16号では、短期・少額資産などの例外を除き、借手が使用権資産とリース負債を認識します。従来賃借料を費用処理していた契約では、減価償却費と利息費用に置き換わることでEBITDAが増える場合があります。同時にリース負債をEVに含めれば分子も変化するため、倍率の方向は一概に決まりません。
+     </p>
+     <p>
+      日本の企業会計基準第34号「リースに関する会計基準」は原則として
+      <strong>
+       2027年4月1日以後開始する連結会計年度・事業年度の期首
+      </strong>
+      から適用されます。2025年4月1日以後開始する年度の期首から早期適用が可能です。決算期や早期適用の有無が異なるので、全企業が同時に会計処理を変えるわけではありません。
+     </p>
+     <ul>
+      <li>
+       リース負債をEVに含めるか。
+      </li>
+      <li>
+       賃借料・使用権資産償却費・利息がEBITDAにどう反映されているか。
+      </li>
+      <li>
+       適用会計基準・適用時期・比較対象期間が同じか。
+      </li>
+      <li>
+       調整方法を統一し、リース負債や賃借料を二重に計上していないか。
+      </li>
+     </ul>
+     <p>
+      公式資料：
+      <a href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/">
+       IFRS 16 Leases
+      </a>
+      ／
+      <a href="https://www.asb-j.jp/jp/accounting_standards_system/details.html?topics_id=157">
+       ASBJ 会計基準第34号（現行基準・適用時期）
+      </a>
+      （2026年12月5日確認）。
+     </p>
+    </section>
+    <section aria-labelledby="consolidation-title" class="anime-item" id="consolidation">
+     <h2 class="anime-title" id="consolidation-title">
+      非支配持分と連結範囲の整合性
+     </h2>
+     <p>
+      親会社が子会社株式の80％を保有して支配しているとします。連結上は子会社の売上高や利益を原則100％取り込むため、連結EBITDAにも全体が反映されます。一方、親会社の普通株式時価総額に残り20％の非支配株主の持分価値は直接含まれません。
+     </p>
+     <p>
+      このため、EVに非支配持分の価値を加え、連結EBITDAと評価範囲をそろえる場合があります。時価が取得できない場合には簿価を近似値とすることもありますが、必ず時価と一致するわけではありません。
+     </p>
+     <p>
+      持分法適用会社の利益や非事業用投資資産、優先株式などがある場合にも分子と分母の範囲を確認します。情報提供会社によって調整方法が異なる場合があるため、詳しくは
+      <a href="ev-toha.html">
+       EVの解説
+      </a>
+      も参照してください。
+     </p>
+    </section>
+    <section aria-labelledby="dcf-title" class="anime-item" id="dcf">
+     <h2 class="anime-title" id="dcf-title">
+      EV/EBITDAとDCF法・WACCの関係
+     </h2>
+     <p>
+      市場倍率は将来の成長期待、キャッシュフロー、利益の持続性、事業リスク、資本コストなどを反映する場合があります。他の条件が同じなら資本コストの上昇は事業価値を押し下げる方向に働き、設備投資・運転資本負担が大きいほど同じEBITDAでもFCFFが小さくなる場合があります。
+     </p>
+     <h3>
+      永久成長モデルによる理論上の倍率
+     </h3>
+     <p class="formula">
+      事業価値 ＝ 翌年度FCFF ÷（WACC − 永久成長率）
+     </p>
+     <p class="formula">
+      事業価値 ÷ 翌年度EBITDA ＝（翌年度FCFF ÷ 翌年度EBITDA）÷（WACC − 永久成長率）
+     </p>
+     <p>
+      翌年度EBITDA20億円、FCFF8億円、WACC8％、永久成長率3％の架空企業では、8億円÷（0.08−0.03）＝160億円、160億円÷20億円＝8倍です。
+     </p>
+     <div aria-labelledby="table-20-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table">
+       <caption id="table-20-0">
+        WACCの違いによる理論上の倍率（翌年度EBITDA20億円）
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          WACC
+         </th>
+         <th scope="col">
+          永久成長率
+         </th>
+         <th scope="col">
+          翌年度FCFF
+         </th>
+         <th scope="col">
+          推計事業価値
+         </th>
+         <th scope="col">
+          理論上のForward EV/EBITDA
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          7％
+         </th>
+         <td>
+          3％
+         </td>
+         <td>
+          8億円
+         </td>
+         <td>
+          200億円
+         </td>
+         <td>
+          10倍
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          8％
+         </th>
+         <td>
+          3％
+         </td>
+         <td>
+          8億円
+         </td>
+         <td>
+          160億円
+         </td>
+         <td>
+          8倍
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          9％
+         </th>
+         <td>
+          3％
+         </td>
+         <td>
+          8億円
+         </td>
+         <td>
+          約133.33億円
+         </td>
+         <td>
+          約6.67倍
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      これは安定成長モデルによる理論上のForward EV/EBITDAに相当する関係で、市場倍率が必ず一致するわけではありません。WACCが永久成長率を上回り、成長率・再投資・資本収益性などが整合することが前提です。成長を維持するための再投資負担もあるため、成長期待だけで倍率が決まるわけではありません。
+     </p>
+     <p>
+      関連：
+      <a href="dcf-toha.html">
+       DCF法
+      </a>
+      ／
+      <a href="wacc-toha.html">
+       WACC
+      </a>
+      ／
+      <a href="capm-toha.html">
+       CAPM
+      </a>
+     </p>
+    </section>
+    <section aria-labelledby="roic-title" class="anime-item" id="roic">
+     <h2 class="anime-title" id="roic-title">
+      EV/EBITDAとROIC・成長性の関係
+     </h2>
+     <p>
+      成長率が同じでも、成長に必要な再投資が異なればFCFFは変わります。新規投資の資本収益性が高い事業ほど、一定の成長に必要な再投資額が少なくなる可能性があります。
+     </p>
+     <ol class="flow">
+      <li>
+       <strong>
+        資本収益性が高い事業
+       </strong>
+       追加投資で得られる収益性が高い場合
+      </li>
+      <li>
+       <strong>
+        必要な再投資が比較的少ない可能性
+       </strong>
+       同じ成長率を維持する前提
+      </li>
+      <li>
+       <strong>
+        FCFFを多く生み出せる可能性
+       </strong>
+       その他の条件が同じ場合
+      </li>
+      <li>
+       <strong>
+        事業価値・倍率に影響
+       </strong>
+       成長率・WACC・事業リスクも考慮する
+      </li>
+     </ol>
+     <div aria-labelledby="table-21-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table compact-table">
+       <caption id="table-21-0">
+        企業価値評価に関連する指標の役割
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          指標
+         </th>
+         <th scope="col">
+          主な役割
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          EBITDA
+         </th>
+         <td>
+          償却費などを調整した利益水準
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          FCF・FCFF
+         </th>
+         <td>
+          再投資などを踏まえた資金創出力
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          ROIC
+         </th>
+         <td>
+          投下資本に対する事業の収益性
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          WACC
+         </th>
+         <td>
+          事業に必要な資本コスト
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          CAPM
+         </th>
+         <td>
+          株主資本コストなどの推計
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          DCF法
+         </th>
+         <td>
+          将来CFの現在価値による評価
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV
+         </th>
+         <td>
+          事業全体に対する市場評価
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV/EBITDA
+         </th>
+         <td>
+          事業の利益水準に対する市場評価倍率
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      高ROICの企業が必ず高倍率になるわけではありません。過去のROICと将来の追加投資の収益性も同じとは限りません。
+      <a href="roic-roe-roa-chigai.html">
+       ROIC・ROE・ROAの違い
+      </a>
+      と
+      <a href="wacc-toha.html">
+       WACCの意味
+      </a>
+      も参照してください。
+     </p>
+    </section>
+    <section aria-labelledby="ma-title" class="anime-item" id="ma">
+     <h2 class="anime-title" id="ma-title">
+      EV/EBITDAはM&amp;A・企業買収でどう使われる？
+     </h2>
+     <p>
+      M&amp;Aでは類似上場会社の市場倍率、過去の類似取引の買収倍率を参考にして、DCF法などと組み合わせることがあります。
+     </p>
+     <p class="formula">
+      合意事業価値150億円 ÷ 年間EBITDA25億円 ＝ 買収倍率6倍
+     </p>
+     <p>
+      架空の取引例です。株式の取得価格は事業価値に調整対象現金を加え、有利子負債などを差し引いて算定することがあります。実際の契約では運転資本調整、債務類似項目なども考慮します。
+     </p>
+     <ul>
+      <li>
+       支配権プレミアムや経営権の取得
+      </li>
+      <li>
+       買収後の相乗効果（シナジー）
+      </li>
+      <li>
+       成長性・事業リスク・財務状況・設備投資
+      </li>
+      <li>
+       取引条件や交渉による価格の決定
+      </li>
+     </ul>
+     <p>
+      上場株式の市場倍率と支配権取得を伴う過去の取引倍率は単純比較できません。
+      <a href="tob-toha.html">
+       TOB（株式公開買付け）
+      </a>
+      、
+      <a href="ev-toha.html">
+       EV
+      </a>
+      、
+      <a href="noren-toha.html">
+       のれん・減損損失
+      </a>
+      、
+      <a href="dcf-toha.html">
+       DCF法
+      </a>
+      も関連します。
+     </p>
+    </section>
+    <section aria-labelledby="exceptions-title" class="anime-item" id="exceptions">
+     <h2 class="anime-title" id="exceptions-title">
+      EV/EBITDAを使用する際に注意が必要な企業
+     </h2>
+     <h3>
+      銀行・保険会社
+     </h3>
+     <p>
+      預金・負債・利息が事業活動に深く関わるため一般事業会社と同じEV/EBITDAが適切とは限りません。PBR、PER、ROE、残余利益モデルなどが参考になる場合があります。
+     </p>
+     <h3>
+      赤字企業・スタートアップ
+     </h3>
+     <p>
+      EBITDAがゼロ以下の場合は通常の比較が困難です。将来の収益構造、資金調達、成長性を確認します。
+     </p>
+     <h3>
+      設備投資負担の大きい企業
+     </h3>
+     <p>
+      EBITDAの規模だけでなく、維持更新・成長投資とFCFを確認します。
+     </p>
+     <h3>
+      景気循環の影響が大きい企業
+     </h3>
+     <p>
+      資源・素材・製造業では景気や商品価格によりEBITDAが一時的に変動します。景気のピークで利益が増加すると低倍率に見える場合があります。
+     </p>
+     <h3>
+      大規模なM&amp;Aを行った企業
+     </h3>
+     <p>
+      EVに買収後の負債等が反映されてもLTMのEBITDAは買収事業を一部期間しか含まない場合があります。買収前後で事業範囲を統一したプロフォーマ（仮定に基づく調整後）情報等の有無を確認します。
+     </p>
+    </section>
+    <section aria-labelledby="documents-title" class="anime-item" id="documents">
+     <h2 class="anime-title" id="documents-title">
+      EV/EBITDAはどこで確認できるのか？
+     </h2>
+     <div aria-labelledby="table-24-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table compact-table">
+       <caption id="table-24-0">
+        計算に使用する項目と確認先
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          確認項目
+         </th>
+         <th scope="col">
+          主な確認先
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          株価
+         </th>
+         <td>
+          取引所・証券会社・株価情報
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          発行済株式数・自己株式
+         </th>
+         <td>
+          決算短信・有価証券報告書
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          有利子負債
+         </th>
+         <td>
+          貸借対照表・財務諸表注記
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          現金及び現金同等物
+         </th>
+         <td>
+          貸借対照表・CF計算書・注記
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          営業利益
+         </th>
+         <td>
+          損益計算書
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          減価償却費等
+         </th>
+         <td>
+          CF計算書・財務諸表注記・決算資料
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EBITDA
+         </th>
+         <td>
+          決算説明資料・統合報告書など
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          調整後EBITDA
+         </th>
+         <td>
+          企業の公式開示資料
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          EV/EBITDA
+         </th>
+         <td>
+          企業分析サービス・証券会社など
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      企業の公式IRサイト、有価証券報告書、決算短信、決算説明資料、統合報告書などで確認できます。
+      <a href="https://disclosure2.edinet-fsa.go.jp/">
+       金融庁 EDINET
+      </a>
+      では法定開示、
+      <a href="https://www.jpx.co.jp/listing/disclosure/01.html">
+       JPX 適時開示情報閲覧サービス（TDnet）
+      </a>
+      では適時開示資料を確認できます。
+     </p>
+     <p>
+      EV/EBITDAはすべての企業が公表する統一会計指標ではありません。株価の基準日と財務数値の基準日が異なる場合があります。株数は自己株式を除くなど定義をそろえ、情報提供会社の調整範囲や分母の期間も確認します。関連：
+      <a href="kessan-happyou-toha.html">
+       決算発表とは？
+      </a>
+     </p>
+    </section>
+    <section aria-labelledby="pros-cons-title" class="anime-item" id="pros-cons">
+     <h2 class="anime-title" id="pros-cons-title">
+      EV/EBITDAのメリット・デメリット
+     </h2>
+     <div aria-labelledby="table-25-0" class="table-scroll" role="region" tabindex="0">
+      <table class="hub-table compact-table">
+       <caption id="table-25-0">
+        長所と短所
+       </caption>
+       <thead>
+        <tr>
+         <th scope="col">
+          メリット
+         </th>
+         <th scope="col">
+          デメリット
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <th scope="row">
+          事業全体に対する市場評価を確認できる
+         </th>
+         <td>
+          設備投資を直接反映しない
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          資本構成の異なる企業の比較に役立つ
+         </th>
+         <td>
+          営業運転資本の負担を直接反映しない
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          支払利息や法人税等の違いを調整できる
+         </th>
+         <td>
+          実際の税負担を直接反映しない
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          償却費の影響を調整できる
+         </th>
+         <td>
+          設備の維持更新費用が見えにくい
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          類似企業比較やM&amp;Aに利用できる
+         </th>
+         <td>
+          業種や会計基準の違いに注意が必要
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          純利益が赤字でも利用できる場合がある
+         </th>
+         <td>
+          EBITDAがゼロ以下の場合は比較が難しい
+         </td>
+        </tr>
+        <tr>
+         <th scope="row">
+          比較的簡単に評価倍率を計算できる
+         </th>
+         <td>
+          将来の成長性や事業リスクを別途考慮する必要がある
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p>
+      EV/EBITDAは簡便な相対評価に役立ちますが、収益力や財務状態を一つの指標で完全に評価することはできません。
+     </p>
+    </section>
+    <section aria-labelledby="misunderstandings-title" class="anime-item" id="misunderstandings">
+     <h2 class="anime-title" id="misunderstandings-title">
+      初心者が誤解しやすいポイント
+     </h2>
+     <ul>
+      <li>
+       <strong>
+        低いほど割安？
+       </strong>
+       成長鈍化や高リスク、一時的な利益増加が原因の場合もあります。
+      </li>
+      <li>
+       <strong>
+        10倍なら10年で回収？
+       </strong>
+       EBITDAは投資回収に使える現金そのものではありません。
+      </li>
+      <li>
+       <strong>
+        PERの上位互換？
+       </strong>
+       株主価値と事業価値という評価対象が違います。
+      </li>
+      <li>
+       <strong>
+        負の倍率ならより割安？
+       </strong>
+       通常の正の倍率との比較には適しません。
+      </li>
+      <li>
+       <strong>
+        調整後EBITDAが正確？
+       </strong>
+       調整内容と継続性を確認する必要があります。
+      </li>
+      <li>
+       <strong>
+        同じ業種ならそのまま比較可能？
+       </strong>
+       会計基準や資本収益性、事業範囲が異なる場合があります。
+      </li>
+     </ul>
+    </section>
+    <section aria-labelledby="check-title" class="anime-item" id="check">
+     <h2 class="anime-title" id="check-title">
+      倍率を見るときのチェックリスト
+     </h2>
+     <ul>
+      <li>
+       □ EVの基準日、時価総額・負債・現金の定義は整合しているか。
+      </li>
+      <li>
+       □ 非支配持分、リース負債、優先株式などの調整は適切か。
+      </li>
+      <li>
+       □ EBITDAは通期・LTM・Forward・NTMのどれか。
+      </li>
+      <li>
+       □ 調整前と調整後を区別し、二重加算を避けているか。
+      </li>
+      <li>
+       □ EVとEBITDAの通貨・連結範囲・符号は確認したか。
+      </li>
+      <li>
+       □ 類似企業の成長性、利益率、資本コスト、リスクを比較したか。
+      </li>
+      <li>
+       □ 設備投資、営業運転資本、FCF・FCFFを確認したか。
+      </li>
+      <li>
+       □ PER、ROIC、財務健全性、DCFなど別の視点も確認したか。
+      </li>
+     </ul>
+    </section>
+    <section aria-labelledby="faq-title" class="anime-item" id="faq">
+     <h2 class="anime-title" id="faq-title">
+      よくある質問（FAQ）
+     </h2>
+     <details>
+      <summary>
+       EV/EBITDAは何と読みますか？
+      </summary>
+      <p>
+       イーブイ・イービットディーエー、またはイーブイ・イービッダーなどと読みます。
+      </p>
+     </details>
+     <details>
+      <summary>
+       EV/EBITDA倍率は何倍が適正ですか？
+      </summary>
+      <p>
+       すべての企業に共通する適正倍率はありません。同業他社や自社の過去の倍率と成長性・キャッシュフローを比較します。
+      </p>
+     </details>
+     <details>
+      <summary>
+       EV/EBITDAの計算式は？
+      </summary>
+      <p>
+       EV÷年間EBITDAです。簡易EVは時価総額＋有利子負債−現金等で求めます。
+      </p>
+     </details>
+     <details>
+      <summary>
+       PERとは何が違いますか？
+      </summary>
+      <p>
+       PERは普通株主の持分と利益を、EV/EBITDAは事業全体の市場評価と償却費などを調整した利益水準を対応させます。
+      </p>
+     </details>
+     <details>
+      <summary>
+       10倍なら10年で回収できますか？
+      </summary>
+      <p>
+       いいえ。税金、設備投資、運転資本、時間価値などを考慮していないため、実際の回収期間とは異なります。
+      </p>
+     </details>
+     <details>
+      <summary>
+       EBITDAが赤字の場合も使えますか？
+      </summary>
+      <p>
+       負の倍率を計算できても通常の正の倍率と比較することは適切ではありません。ゼロの場合は計算できません。
+      </p>
+     </details>
+     <details>
+      <summary>
+       EV/EBITDAとネットデット/EBITDAの違いは？
+      </summary>
+      <p>
+       前者は事業評価倍率、後者は純債務負担を確認する指標です。
+      </p>
+     </details>
+     <details>
+      <summary>
+       EV/EBITDAとFCFの関係は？
+      </summary>
+      <p>
+       EBITDAは設備投資や運転資本増減などを直接反映しません。同じ倍率でもFCFは異なります。
+      </p>
+     </details>
+     <details>
+      <summary>
+       M&amp;Aではどのように使われますか？
+      </summary>
+      <p>
+       類似上場企業・類似取引の倍率などを参考に事業価値を試算し、現金や負債などを調整する場合があります。
+      </p>
+     </details>
+     <details>
+      <summary>
+       どこで確認できますか？
+      </summary>
+      <p>
+       決算説明資料や有価証券報告書、企業分析サービスなどです。定義、算定期間、評価基準日を確認してください。
+      </p>
+     </details>
+    </section>
+    <section aria-labelledby="summary-title" class="anime-item" id="summary">
+     <h2 class="anime-title" id="summary-title">
+      まとめ
+     </h2>
+     <p>
+      <strong>
+       EV/EBITDAは事業全体の市場評価を年間EBITDAと比較する指標です。
+      </strong>
+      分子と分母の範囲を一致させることで、資本構成の違う企業の比較に役立ちます。ただし、設備投資や運転資本などは直接反映しません。倍率の低さを割安と決めつけず、成長率、ROIC、WACC、FCFなどとの関係を整理することが企業価値評価の基本です。
+     </p>
+    </section>
+    <section aria-labelledby="related-title" class="anime-item" id="related">
+     <h2 class="anime-title" id="related-title">
+      関連記事・関連教材
+     </h2>
+     <div class="link-grid">
+      <div class="link-card">
+       <a href="ev-toha.html">
+        <strong>
+         EV（企業価値）とは？
+        </strong>
+       </a>
+       <p>
+        事業価値と株主価値
+       </p>
+      </div>
+      <div class="link-card">
+       <a href="ebitda-toha.html">
+        <strong>
+         EBITDAとは？
+        </strong>
+       </a>
+       <p>
+        利益指標の計算方法
+       </p>
+      </div>
+      <div class="link-card">
+       <a href="free-cash-flow-toha.html">
+        <strong>
+         フリーキャッシュフローとは？
+        </strong>
+       </a>
+       <p>
+        現金創出力
+       </p>
+      </div>
+      <div class="link-card">
+       <a href="roic-roe-roa-chigai.html">
+        <strong>
+         ROIC・ROE・ROAの違い
+        </strong>
+       </a>
+       <p>
+        資本効率
+       </p>
+      </div>
+      <div class="link-card">
+       <a href="jiko-shihon-hiritsu-toha.html">
+        <strong>
+         自己資本比率・D/Eレシオ・有利子負債
+        </strong>
+       </a>
+       <p>
+        財務健全性
+       </p>
+      </div>
+      <div class="link-card">
+       <a href="wacc-toha.html">
+        <strong>
+         WACCとは？
+        </strong>
+       </a>
+       <p>
+        資本コスト
+       </p>
+      </div>
+      <div class="link-card">
+       <a href="capm-toha.html">
+        <strong>
+         CAPMとは？
+        </strong>
+       </a>
+       <p>
+        株主資本コスト
+       </p>
+      </div>
+      <div class="link-card">
+       <a href="dcf-toha.html">
+        <strong>
+         DCF法とは？
+        </strong>
+       </a>
+       <p>
+        将来CFの現在価値
+       </p>
+      </div>
+      <div class="link-card">
+       <a href="unten-shihon-toha.html">
+        <strong>
+         運転資本とは？
+        </strong>
+       </a>
+       <p>
+        事業に必要な資金
+       </p>
+      </div>
+      <div class="link-card">
+       <a href="noren-toha.html">
+        <strong>
+         のれんとは？
+        </strong>
+       </a>
+       <p>
+        企業買収・減損
+       </p>
+      </div>
+      <div class="link-card">
+       <a href="tob-toha.html">
+        <strong>
+         TOBとは？
+        </strong>
+       </a>
+       <p>
+        株式公開買付け
+       </p>
+      </div>
+      <div class="link-card">
+       <a href="eigyou-keijou-junrieki-chigai.html">
+        <strong>
+         営業利益・経常利益・純利益
+        </strong>
+       </a>
+       <p>
+        利益の違い
+       </p>
+      </div>
+      <div class="link-card">
+       <a href="kessan-happyou-toha.html">
+        <strong>
+         決算発表とは？
+        </strong>
+       </a>
+       <p>
+        企業の開示資料
+       </p>
+      </div>
+     </div>
+    </section>
+    <section aria-labelledby="sources-title" class="anime-item" id="sources">
+     <h2 class="anime-title" id="sources-title">
+      参考資料・公式情報
+     </h2>
+     <ul class="source-list">
+      <li>
+       <a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/vebitnote.html">
+        NYU Stern：Aswath Damodaran, Value/EBITDA Multiples
+       </a>
+       ：倍率とDCF、資本コスト・再投資の関係
+      </li>
+      <li>
+       <a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html">
+        NYU Stern：Enterprise Value Multiples by Sector
+       </a>
+       ：業種別データの参照先（本記事には実測値を転載していない）
+      </li>
+      <li>
+       <a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/variable.htm">
+        NYU Stern：Variables used in Data Set
+       </a>
+       ：EV・EBITDA等の定義
+      </li>
+      <li>
+       <a href="https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations/non-gaap-financial-measures">
+        米国SEC：Non-GAAP Financial Measures
+       </a>
+       ：EBITDA・調整後指標の開示上の注意
+      </li>
+      <li>
+       <a href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/">
+        IFRS Foundation：IFRS 16 Leases
+       </a>
+       ：借手のリース会計
+      </li>
+      <li>
+       <a href="https://www.asb-j.jp/jp/accounting_standards_system/details.html?topics_id=157">
+        企業会計基準委員会：企業会計基準第34号
+       </a>
+       ：リース会計基準・適用時期
+      </li>
+      <li>
+       <a href="https://disclosure2.edinet-fsa.go.jp/">
+        金融庁：EDINET
+       </a>
+       ：法定開示
+      </li>
+      <li>
+       <a href="https://www.jpx.co.jp/listing/disclosure/01.html">
+        日本取引所グループ：適時開示情報閲覧サービス
+       </a>
+       ：TDnet
+      </li>
+     </ul>
+     <p>
+      参照日：2026年12月5日。記事内の企業名・数値・倍率・取引例はすべて説明用の架空データです。制度・会計基準は最新の公式資料をご確認ください。
+     </p>
+    </section>
+    <section aria-labelledby="review-entry-title" class="anime-item" id="review-entry">
+     <h2 class="anime-title" id="review-entry-title">
+      一般ユーザー目線の体験レビュー
+     </h2>
+     <div class="review">
+      <a class="review-card" href="userreview.html">
+       <img alt="証券・FX・仮想通貨の個人レビュー" decoding="async" height="250" loading="lazy" src="Xcard/review_300x250.jpg" width="300"/>
+       <span>
+        証券・FX・仮想通貨の個人レビューを見る
+       </span>
+      </a>
+     </div>
+    </section>
+    <section aria-labelledby="caution-title" class="anime-item" id="caution">
+     <h2 class="anime-title" id="caution-title">
+      ご利用にあたっての注意事項
+     </h2>
+     <p>
+      本記事は金融教育・情報提供を目的とし、特定の有価証券の購入や投資を勧誘するものではありません。数値例は投資成果を保証しません。株式投資には価格変動等による損失の可能性があります。最新の開示資料等をご確認のうえ、ご自身の判断と責任でお取引ください。
+     </p>
+    </section>
+   </main>
+  </div>
+  <div id="footer">
+  </div>
+  <script defer="" src="include.js">
+  </script>
+  <script defer="" src="sidebar.js">
+  </script>
+ </body>
+</html>

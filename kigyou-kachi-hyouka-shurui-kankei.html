@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0653a6">
+<meta name="format-detection" content="telephone=no">
+<title>企業価値評価の種類と関係を一覧で解説｜PER・PBR・EV/EBITDA・DCF法・WACC｜投資ポータル.jp</title>
+<meta name="description" content="企業価値評価の方法と関連指標を初心者向けに体系化。PER・PBR・EV/EBITDA・DCF法の違いから、CAPM・WACC・ROICとの関係まで、比較表・関係図・計算例でわかりやすく整理します。">
+<meta name="author" content="ミルクティー情報発信">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://tousiportal.jp/kigyou-kachi-hyouka-shurui-kankei.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="企業価値評価の種類と関係を一覧で解説｜PER・PBR・EV/EBITDA・DCF法・WACCを比較表と関係図で整理">
+<meta property="og:description" content="企業価値評価の方法と関連指標を初心者向けに体系化。PER・PBR・EV/EBITDA・DCF法の違いから、CAPM・WACC・ROICとの関係まで、比較表・関係図・計算例でわかりやすく整理します。">
+<meta property="og:url" content="https://tousiportal.jp/kigyou-kachi-hyouka-shurui-kankei.html">
+<meta property="og:image" content="https://tousiportal.jp/sonota/kigyou-kachi-hyouka-shurui-kankei-ogp.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="企業価値評価の種類と関係をPER・PBR・EV/EBITDA・DCF法・WACCの比較表と関係図で学ぶ金融教育教材">
+<meta property="og:site_name" content="投資ポータル.jp">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-12-08">
+<meta property="article:modified_time" content="2026-12-08">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@QwZd0ksG2138610">
+<meta name="twitter:title" content="企業価値評価の種類と関係を一覧で解説｜PER・PBR・EV/EBITDA・DCF法・WACCを比較表と関係図で整理">
+<meta name="twitter:description" content="企業価値評価の方法と関連指標を初心者向けに体系化。PER・PBR・EV/EBITDA・DCF法の違いから、CAPM・WACC・ROICとの関係まで、比較表・関係図・計算例でわかりやすく整理します。">
+<meta name="twitter:image" content="https://tousiportal.jp/sonota/kigyou-kachi-hyouka-shurui-kankei-ogp.webp">
+<meta name="twitter:image:alt" content="企業価値評価の種類と関係をPER・PBR・EV/EBITDA・DCF法・WACCの比較表と関係図で学ぶ金融教育教材">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu-card.css">
+<link rel="stylesheet" href="sidebar.css">
+<link rel="stylesheet" href="table.css">
+<link rel="stylesheet" href="header.css">
+<style>
+.valuation-page #header{min-height:183.75px}
+.valuation-page #main{width:100%;min-width:0;max-width:1120px;padding:22px;background:#f7fafc;overflow:visible}
+.valuation-page .anime-item{min-width:0;padding:24px;margin:18px 0;background:#fff;border:1px solid #d4e0e8;box-shadow:none;transition:none}
+.valuation-page .anime-item:hover{transform:none;box-shadow:none}
+.valuation-page .title{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.5;color:#103753;margin:10px 0 14px}
+.valuation-page .anime-title{font-size:clamp(1.2rem,2.3vw,1.5rem);color:#12465f;border-color:#087f8c;line-height:1.5}
+.valuation-page #main p,.valuation-page #main li{line-height:1.85;margin:10px 0;overflow-wrap:anywhere}
+.valuation-page #main h3{font-size:1.12rem;color:#154c67;margin:20px 0 8px;line-height:1.5}
+.valuation-page #main a{color:#075e9b;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.valuation-page #main a:focus-visible,.valuation-page .table-scroll:focus-visible,.valuation-page summary:focus-visible,.valuation-page button:focus-visible{outline:3px solid #087f8c;outline-offset:3px}
+.valuation-page .eyebrow{font-size:.88rem;color:#087781;font-weight:700;letter-spacing:.08em}
+.valuation-page .meta,.valuation-page .small{font-size:.88rem;color:#526574}
+.valuation-page .hero-image{display:block;width:100%;max-width:860px;height:auto;border-radius:12px;margin:12px auto;border:1px solid #d4e0e8}
+.valuation-page .intro{background:#fff;border:1px solid #d4e0e8;border-radius:12px;padding:20px;margin:18px 0}
+.valuation-page .print-button{background:#12627d;color:white;border:0;border-radius:7px;padding:10px 16px;font:inherit;cursor:pointer}
+.valuation-page .toc ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 22px;padding-left:22px}
+.valuation-page .toc li{margin:4px 0!important}
+.valuation-page .note,.valuation-page .formula{padding:14px 16px;border-left:4px solid #087f8c;background:#eff8f8;border-radius:0 8px 8px 0}
+.valuation-page .note{border-color:#b18428;background:#fff8e8}
+.valuation-page .formula{font-size:1.06rem;font-weight:700;color:#123f5b}
+.valuation-page .table-scroll{width:100%;max-width:100%;overflow-x:auto;overflow-y:hidden;margin:14px 0 20px;overscroll-behavior-x:contain;border:1px solid #cbdce6;border-radius:8px}
+.valuation-page .hub-table{width:100%;min-width:660px;border-collapse:collapse;table-layout:auto;background:white;font-size:.92rem;letter-spacing:normal;line-height:1.65;border:0}
+.valuation-page .hub-table caption{caption-side:top;padding:12px;text-align:left;background:#edf5f9;color:#16465f;font-weight:700}
+.valuation-page .hub-table th,.valuation-page .hub-table td{padding:10px 12px;text-align:left;vertical-align:top;white-space:normal;overflow-wrap:anywhere;border:1px solid #d5e0e7}
+.valuation-page .hub-table thead th{background:#16465f;color:white}
+.valuation-page .hub-table tbody th{background:#f0f6f9;color:#16465f;min-width:110px}
+.valuation-page .hub-table tbody tr:nth-child(even) td{background:#f8fbfc}
+.valuation-page .compact .hub-table{min-width:0}
+.valuation-page .compact .hub-table tbody th{min-width:0}
+.valuation-page .diagram{margin:18px 0;padding:15px;background:#f5f9fc;border:1px solid #cbdce6;border-radius:10px}
+.valuation-page .diagram figcaption{font-size:.95rem;font-weight:700;color:#174661;margin:0 0 12px;line-height:1.6}
+.valuation-page .flow{list-style:none;padding:0!important;counter-reset:step;margin:0}
+.valuation-page .flow>li{position:relative;counter-increment:step;background:white;border:1px solid #cddfea;border-left:4px solid #087f8c;border-radius:8px;padding:14px;margin:0 0 26px!important}
+.valuation-page .flow>li:last-child{margin-bottom:0!important}
+.valuation-page .flow>li:not(:last-child):after{content:'↓';position:absolute;left:50%;bottom:-27px;line-height:26px;color:#087f8c;font-size:23px;font-weight:bold}
+.valuation-page .flow>li>strong,.valuation-page .diagram-card>strong{display:block;color:#123f5b;margin-bottom:5px}
+.valuation-page .diagram-grid,.valuation-page .link-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px}
+.valuation-page .diagram-card,.valuation-page .link-card{min-width:0;border:1px solid #ccdee9;background:#fff;border-radius:8px;padding:13px}
+.valuation-page .diagram-card p{margin:5px 0!important}
+.valuation-page .link-card{display:block;background:#f8fbfd;line-height:1.55}
+.valuation-page .link-card span{display:block;font-size:.85rem;color:#526574;margin-top:4px}
+.valuation-page .roadmap .link-grid{margin-top:10px}
+.valuation-page .bar-chart{display:grid;gap:12px}
+.valuation-page .bar-chart span{font-size:.9rem;font-weight:700;color:#174661}
+.valuation-page .track{height:22px;background:#e1eaf0;border-radius:4px;overflow:hidden;margin-top:4px}
+.valuation-page .bar{height:100%;border-radius:4px}
+.valuation-page .market{background:#697e91}.valuation-page .dcf{background:#087f8c}.valuation-page .relative{background:#b18428}
+.valuation-page .axis{display:flex;justify-content:space-between}
+.valuation-page .checklist{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.valuation-page .checklist li{margin:0!important;border:1px solid #d4e0e8;border-radius:6px;background:#f8fbfd}
+.valuation-page .checklist label{display:flex;gap:8px;padding:10px;cursor:pointer;align-items:flex-start}
+.valuation-page .checklist input{width:18px;height:18px;flex:none;margin-top:4px;accent-color:#087f8c}
+.valuation-page details{border:1px solid #d0e0e9;border-radius:8px;padding:12px 15px;margin:10px 0}
+.valuation-page summary{cursor:pointer;font-weight:700;color:#12465f}
+.valuation-page section[id],.valuation-page li[id]{scroll-margin-top:100px}
+.valuation-page .source-list{padding-left:22px}
+.valuation-page .skip{position:absolute;left:10px;top:0;z-index:99999;transform:translateY(-150%);background:white;padding:10px;color:#075e9b}
+.valuation-page .skip:focus{transform:none}
+@media(min-width:769px){.valuation-page #sidebar{flex:0 0 240px;min-width:240px}.valuation-page #main{flex:1 1 0}}
+@media(max-width:768px){.valuation-page #main{padding:10px;max-width:100%}.valuation-page .anime-item,.valuation-page .intro{padding:15px 12px}.valuation-page .toc ul,.valuation-page .checklist{grid-template-columns:1fr}.valuation-page .hub-table{min-width:610px;font-size:.9rem}.valuation-page .compact .hub-table{min-width:0}.valuation-page .diagram{padding:10px}.valuation-page .diagram-grid,.valuation-page .link-grid{grid-template-columns:1fr}.valuation-page .breadcrumb{font-size:.8rem}}
+@media print{.valuation-page #header,.valuation-page #sidebar,.valuation-page #footer,.valuation-page .print-button,.valuation-page .skip,.valuation-page .toc{display:none!important}.valuation-page,.valuation-page .container,.valuation-page #main{display:block!important;background:white!important;margin:0!important;padding:0!important;max-width:none!important;width:100%!important;overflow:visible!important}.valuation-page .anime-item{box-shadow:none;padding:10px;margin:8px 0}.valuation-page .table-scroll{overflow:visible}.valuation-page .hub-table{min-width:0;font-size:8.5pt;table-layout:fixed}.valuation-page .hub-table th,.valuation-page .hub-table td{padding:5px;min-width:0}.valuation-page .diagram,.valuation-page tr{break-inside:avoid}.valuation-page h2,.valuation-page h3{break-after:avoid}.valuation-page .hero-image{max-width:420px}.valuation-page .bar,.valuation-page .hub-table th{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://tousiportal.jp/kigyou-kachi-hyouka-shurui-kankei.html#article",
+  "headline": "企業価値評価の種類と関係を一覧で解説｜PER・PBR・EV/EBITDA・DCF法・WACCを比較表と関係図で整理",
+  "description": "企業価値評価の方法と関連指標を初心者向けに体系化。PER・PBR・EV/EBITDA・DCF法の違いから、CAPM・WACC・ROICとの関係まで、比較表・関係図・計算例でわかりやすく整理します。",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "inLanguage": "ja",
+  "articleSection": "教材・資料",
+  "image": [
+    "https://tousiportal.jp/sonota/kigyou-kachi-hyouka-shurui-kankei-ogp.webp"
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://tousiportal.jp/kigyou-kachi-hyouka-shurui-kankei.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "ミルクティー",
+    "url": "https://tousiportal.jp/profile.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "投資ポータル.jp",
+    "url": "https://tousiportal.jp/"
+  }
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://tousiportal.jp/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "記事一覧",
+      "item": "https://tousiportal.jp/column.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "教材・資料",
+      "item": "https://tousiportal.jp/column.html#sec-materials"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "企業価値評価の種類と関係",
+      "item": "https://tousiportal.jp/kigyou-kachi-hyouka-shurui-kankei.html"
+    }
+  ]
+}</script>
+</head>
+<body class="valuation-page" id="top">
+<a class="skip" href="#main">本文へ移動</a>
+
+<div id="header"></div>
+
+<div class="container">
+<aside id="sidebar"></aside>
+<main id="main" tabindex="-1">
+
+<nav aria-label="パンくず">
+<ol class="breadcrumb">
+<li class="breadcrumb-item"><a href="index.html">ホーム</a></li>
+<li class="breadcrumb-item"><a href="column.html">記事一覧</a></li>
+<li class="breadcrumb-item"><a href="column.html#sec-materials">教材・資料</a></li>
+<li class="breadcrumb-item active" aria-current="page">企業価値評価の種類と関係</li></ol></nav>
+
+<p class="eyebrow">教材・資料 04 ／ 企業価値評価の全体像</p>
+
+<h1 class="title">企業価値評価の種類と関係を一覧で解説｜PER・PBR・EV/EBITDA・DCF法・WACCを比較表と関係図で整理</h1>
+
+<p class="meta">公開・最終更新：<time datetime="2026-12-08">2026年12月8日</time> ／ <a href="profile.html">ミルクティー（管理人プロフィール）</a></p>
+
+<figure><img class="hero-image" src="sonota/kigyou-kachi-hyouka-shurui-kankei.webp" width="1729" height="910" alt="企業価値評価の種類と関係をPER・PBR・EV/EBITDA・DCF法・WACCの比較表と関係図で学ぶ金融教育教材" decoding="async" fetchpriority="high"></figure>
+<button type="button" class="print-button" onclick="window.print()">この教材を印刷する</button>
+
+<div class="intro">
+<h2 class="anime-title">企業価値評価を、一つの地図で整理する</h2>
+<p>PERは利益、PBRは純資産、EV/EBITDAは償却前利益、DCF法は将来キャッシュフローを主な手がかりにします。WACC・CAPM・ROICは評価を支える概念であり、同じ種類の手法ではありません。</p>
+<p>本教材では一つの架空企業を通して、決算書から理論株価までのつながりを比較表・関係図・計算例で学びます。詳細な用語は個別記事へ進めます。</p></div>
+
+<nav class="anime-item toc" aria-label="教材の目次">
+<h2 class="anime-title">目次</h2>
+<ul>
+<li><a href="#definition">企業価値評価とは？</a></li>
+<li><a href="#map">企業価値評価の全体像【関係図】</a></li>
+<li><a href="#value">株価・時価総額・EV・事業価値・株主価値の違い</a></li>
+<li><a href="#approach">企業価値評価の主な3つのアプローチ</a></li>
+<li><a href="#list">企業価値評価手法と関連指標の一覧比較表</a></li>
+<li><a href="#multiples">PER・PBR・EV/EBITDA倍率の違い</a></li>
+<li><a href="#example">共通の企業データで評価倍率を計算してみよう</a></li>
+<li><a href="#per-pbr-roe">PER・PBR・ROEの関係</a></li>
+<li><a href="#capital">CAPM・WACC・DCF法の関係</a></li>
+<li><a href="#dcf">DCF法で事業価値と理論株価を推計する流れ</a></li>
+<li><a href="#relative">相対評価とDCF法を比較してみよう</a></li>
+<li><a href="#roic">ROICとWACCは企業価値評価にどう関係するのか？</a></li>
+<li><a href="#industry">業種によって企業価値評価の方法は異なる</a></li>
+<li><a href="#myths">企業価値評価でよくある誤解</a></li>
+<li><a href="#roadmap">企業価値評価を学ぶためのロードマップ</a></li>
+<li><a href="#check">初心者向け企業価値評価チェックリスト</a></li>
+<li><a href="#faq">企業価値評価に関するよくある質問（FAQ）</a></li>
+<li><a href="#summary">まとめ｜企業価値評価は複数の指標を組み合わせて考える</a></li>
+<li><a href="#sources">参考資料・公式情報</a></li>
+<li><a href="#related">関連教材・関連記事</a></li>
+<li><a href="#disclaimer">ご利用にあたっての注意事項</a></li></ul></nav>
+
+<section class="anime-item" id="definition" aria-labelledby="definition-title">
+<h2 class="anime-title" id="definition-title">企業価値評価とは？</h2>
+<p>企業価値評価（バリュエーション）とは、企業が営む事業や、株主に帰属する経済的価値を推計・比較する考え方です。市場で成立している価格と、財務データや将来の収益力から推計する価値を区別することから始まります。</p>
+<p>株式投資・企業分析だけでなく、M&amp;A（合併・買収）、<a href="tob-toha.html">TOB（株式公開買付け）</a>、IPO（新規株式公開）、経営戦略、設備投資・事業投資、資本効率改善にも用いられます。</p>
+<p class="note">企業価値評価は将来の株価を正確に予測する手法ではありません。何を評価し、どんな前提を置くかによって結果は変わります。</p>
+<p>評価の考え方は<a href="#ref-1">［資料1］</a>、開示資料の使い方は<a href="#ref-6">［資料6］</a>を参照してください。</p></section>
+
+<section class="anime-item" id="map" aria-labelledby="map-title">
+<h2 class="anime-title" id="map-title">企業価値評価の全体像【関係図】</h2>
+<figure class="diagram">
+<figcaption>図1｜財務情報から市場価格との比較まで</figcaption>
+<ol class="flow">
+<li><strong>STEP 1　企業の財務情報を確認する</strong><span>売上高・営業利益・純利益・総資産・純資産・有利子負債・現金及び現金同等物</span></li>
+<li><strong>STEP 2　収益力・財務健全性・資本効率を分析する</strong><span>EBITDA・FCF・FCFF・ROE・ROA・ROIC・自己資本比率</span></li>
+<li><strong>STEP 3　リスクと資本コストを把握する</strong><span>リスクフリーレート・β（ベータ）・株式リスクプレミアム → CAPM → 株主資本コスト／負債コスト → WACC</span></li>
+<li><strong>STEP 4　企業価値を評価する</strong><span>PER・PBR・EV/EBITDA倍率を使う相対評価／DCF法／純資産法</span></li>
+<li><strong>STEP 5　評価結果を市場価格と比較する</strong><span>推計事業価値・推計株主価値・理論株価と、実際の株価・時価総額を比較する</span></li></ol></figure>
+<p class="note">これは学習の順番です。純資産法や相対評価で必ずCAPM・WACCを計算するわけではありません。CAPM・WACC・ROICは評価を支えるモデル・指標であり、単独で企業価値を算出する方法ではありません。</p></section>
+
+<section class="anime-item" id="value" aria-labelledby="value-title">
+<h2 class="anime-title" id="value-title">株価・時価総額・EV・事業価値・株主価値の違い</h2>
+<div class="table-scroll " tabindex="0" role="region" aria-label="資料1｜価格と価値の区別">
+<table class="hub-table"><caption>資料1｜価格と価値の区別</caption>
+<thead>
+<tr><th scope="col">用語</th><th scope="col">意味</th><th scope="col">基本的な計算・把握方法</th><th scope="col">主な用途</th></tr></thead>
+<tbody>
+<tr><th scope="row">株価</th><td>株式1株の市場価格</td><td>株式市場で形成</td><td>株式取引</td></tr>
+
+<tr><th scope="row">時価総額</th><td>株主価値の市場評価</td><td>株価 × 対象株式数</td><td>企業規模の比較</td></tr>
+
+<tr><th scope="row">EV</th><td>資本構成を考慮した市場ベースの価値指標</td><td>時価総額 ＋ 有利子負債 − 現金等（簡略式）</td><td>事業規模・評価倍率の比較</td></tr>
+
+<tr><th scope="row">事業価値</th><td>事業活動が生み出す経済的価値</td><td>FCFFを用いるDCF法など</td><td>事業評価</td></tr>
+
+<tr><th scope="row">株主価値</th><td>株主に帰属する経済的価値</td><td>事業価値に非事業用資産・負債等を調整</td><td>理論株価の推計</td></tr>
+
+<tr><th scope="row">理論株価</th><td>推計株主価値の1株あたり金額</td><td>推計株主価値 ÷ 対象株式数</td><td>株価評価</td></tr></tbody></table></div>
+<figure class="diagram">
+<figcaption>図2｜市場ベースと推計ベースを区別する</figcaption>
+<div class="diagram-grid">
+<div class="diagram-card"><strong>市場ベース</strong>
+<p>株価 × 株式数 → 時価総額<br>時価総額 ＋ 負債 − 現金等 → EV</p></div>
+<div class="diagram-card"><strong>推計ベース</strong>
+<p>将来FCFFの現在価値 → 推計事業価値<br>推計事業価値 ＋ 非事業用資産 − 負債等 → 推計株主価値<br>推計株主価値 ÷ 株式数 → 理論株価</p></div></div></figure>
+<p>「企業価値」「事業価値」「EV」は資料や実務で定義が異なります。本教材では企業価値評価を広い概念として扱い、EVは市場ベースの簡略指標、事業価値は事業の経済価値の推計と区別します。市場EVとDCFによる推計事業価値は同じとは限りません。</p>
+<p>実務では非支配株主持分、優先株式、リース負債、非事業用資産などを評価範囲に合わせて調整します。事業に不可欠な現金まで無条件に控除・加算せず、二重計上も避けます。株式数は自己株式や希薄化の扱いを確認します。</p>
+<p>詳しくは<a href="ev-toha.html">EV（企業価値）とは？</a>。株価・時価総額の基本は<a href="#ref-4">［資料4］</a>も参照。</p></section>
+
+<section class="anime-item" id="approach" aria-labelledby="approach-title">
+<h2 class="anime-title" id="approach-title">企業価値評価の主な3つのアプローチ</h2>
+<figure class="diagram">
+<figcaption>図3｜何を価値の根拠にするか</figcaption>
+<div class="diagram-grid">
+<div class="diagram-card"><strong>インカム</strong>
+<p>将来の収益・キャッシュフロー → 現在価値</p></div>
+<div class="diagram-card"><strong>マーケット</strong>
+<p>類似会社・類似取引の価格 → 評価倍率 → 推計価値</p></div>
+<div class="diagram-card"><strong>コスト・アセット</strong>
+<p>資産の価値 − 負債 → 純資産価値</p></div></div></figure>
+<h3>インカムアプローチ</h3>
+<p>将来得られるキャッシュフローや収益から価値を推計する考え方です。代表例はDCF法と配当割引モデル（DDM）です。</p>
+<h3>マーケットアプローチ</h3>
+<p>PER・PBR・EV/EBITDAなどを使う類似会社比較法や、類似取引比較法が代表例です。現在の倍率を計算するだけでは価値推計ではありません。比較対象の倍率を対象企業の利益などに掛けて推計する段階が別にあります。</p>
+<h3>コスト・アセットアプローチ</h3>
+<p>資産と負債を基準に評価します。簿価純資産法は帳簿価額、時価純資産法は資産・負債の時価等を基礎にします。帳簿純資産が経済的価値や清算価値と一致するとは限りません。</p>
+<div class="table-scroll " tabindex="0" role="region" aria-label="資料2｜3アプローチの比較">
+<table class="hub-table"><caption>資料2｜3アプローチの比較</caption>
+<thead>
+<tr><th scope="col">アプローチ</th><th scope="col">基準</th><th scope="col">代表例</th><th scope="col">メリット</th><th scope="col">注意点</th></tr></thead>
+<tbody>
+<tr><th scope="row">インカム</th><td>将来の収益・CF</td><td>DCF法・DDM</td><td>将来の収益力を反映</td><td>予測への依存</td></tr>
+
+<tr><th scope="row">マーケット</th><td>市場価格・倍率</td><td>PER・PBR・EV/EBITDA</td><td>比較しやすい</td><td>比較対象・市場環境に依存</td></tr>
+
+<tr><th scope="row">コスト・アセット</th><td>資産・負債</td><td>純資産法</td><td>財産的価値を把握しやすい</td><td>成長性・無形資産の評価に限界</td></tr></tbody></table></div>
+<p>いずれにも長所と限界があります。評価目的に応じて使い分けます。<a href="#ref-1">［資料1］</a> <a href="#ref-2">［資料2］</a></p></section>
+
+<section class="anime-item" id="list" aria-labelledby="list-title">
+<h2 class="anime-title" id="list-title">企業価値評価手法と関連指標の一覧比較表</h2>
+<div class="table-scroll " tabindex="0" role="region" aria-label="資料3-A｜評価手法・評価倍率">
+<table class="hub-table"><caption>資料3-A｜評価手法・評価倍率</caption>
+<thead>
+<tr><th scope="col">指標・手法</th><th scope="col">基本的な計算式</th><th scope="col">評価対象・用途</th><th scope="col">単位</th><th scope="col">分類</th></tr></thead>
+<tbody>
+<tr><th scope="row">PER</th><td>株価 ÷ EPS（1株利益）</td><td>株主価値と利益</td><td>倍</td><td>相対評価指標</td></tr>
+
+<tr><th scope="row">PBR</th><td>株価 ÷ BPS（1株純資産）</td><td>株主価値と純資産</td><td>倍</td><td>相対評価指標</td></tr>
+
+<tr><th scope="row">PSR</th><td>時価総額 ÷ 売上高</td><td>株主価値と売上高</td><td>倍</td><td>相対評価指標</td></tr>
+
+<tr><th scope="row">EV/EBITDA</th><td>EV ÷ EBITDA</td><td>事業の償却前利益と市場評価</td><td>倍</td><td>相対評価指標</td></tr>
+
+<tr><th scope="row">EV/EBIT</th><td>EV ÷ EBIT</td><td>事業の利息・税引前利益と市場評価</td><td>倍</td><td>相対評価指標</td></tr>
+
+<tr><th scope="row"><a href="dcf-toha.html">DCF法</a></th><td>将来CFの割引現在価値の合計</td><td>事業価値・株主価値の推計</td><td>円など</td><td>インカム</td></tr>
+
+<tr><th scope="row">DDM</th><td>将来配当の割引現在価値の合計</td><td>株主価値の推計</td><td>円など</td><td>インカム</td></tr>
+
+<tr><th scope="row">純資産法</th><td>資産 − 負債を基礎に算定</td><td>株主価値等の推計</td><td>円など</td><td>アセット</td></tr></tbody></table></div>
+<div class="table-scroll " tabindex="0" role="region" aria-label="資料3-B｜評価を支える指標・モデル">
+<table class="hub-table"><caption>資料3-B｜評価を支える指標・モデル</caption>
+<thead>
+<tr><th scope="col">指標・モデル</th><th scope="col">基本的な計算式</th><th scope="col">主な用途</th><th scope="col">単位</th><th scope="col">分類</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="roic-roe-roa-chigai.html">ROIC</a></th><td>NOPAT ÷ 投下資本</td><td>投下資本の収益性</td><td>%</td><td>資本効率</td></tr>
+
+<tr><th scope="row">ROE</th><td>純利益 ÷ 自己資本</td><td>株主資本の収益性</td><td>%</td><td>資本効率</td></tr>
+
+<tr><th scope="row"><a href="wacc-toha.html">WACC</a></th><td>株主資本コストと税引後負債コストの加重平均</td><td>事業評価の割引率等</td><td>%</td><td>資本コスト</td></tr>
+
+<tr><th scope="row">CAPM</th><td>Rf ＋ β × 株式リスクプレミアム</td><td>株主資本コスト等の推計</td><td>%</td><td>リスク・リターンモデル</td></tr></tbody></table></div>
+<h3>利益・キャッシュフロー・資本効率の違い</h3>
+<p>EBITは利息・税引前利益、EBITDAはそこに減価償却費・償却費を加えた利益指標です。FCFは必要な投資を考慮した現金創出力を示す総称で、定義は一つではありません。</p>
+<div class="table-scroll " tabindex="0" role="region" aria-label="資料3-C｜価値評価の入力となる利益・CF">
+<table class="hub-table"><caption>資料3-C｜価値評価の入力となる利益・CF</caption>
+<thead>
+<tr><th scope="col">項目</th><th scope="col">考え方・代表式</th><th scope="col">用途・注意点</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="ebitda-toha.html">EBITDA</a></th><td>EBIT ＋ 減価償却費等</td><td>利益指標。現金そのものではない</td></tr>
+
+<tr><th scope="row"><a href="free-cash-flow-toha.html">FCF</a></th><td>営業CF − 設備投資額（簡便式）</td><td>資金余力。企業によって定義が異なる</td></tr>
+
+<tr><th scope="row">FCFF</th><td>NOPAT ＋ 減価償却費等 − 設備投資 − 営業運転資本増加額</td><td>株主・債権者に帰属する事業CF。WACCで割り引く</td></tr>
+
+<tr><th scope="row">FCFE</th><td>株主に帰属するCF。純利益に非現金項目・投資・運転資本・純借入等を調整</td><td>株主資本コストで割り引く</td></tr>
+
+<tr><th scope="row">NOPAT</th><td>税引後営業利益（例：営業利益 × (1 − 税率)）</td><td>ROIC・FCFFの基礎</td></tr></tbody></table></div>
+<p>利益・資本・CFの定義は比較する企業や時点に合わせます。ROAは総資産に対する利益の効率、自己資本比率は財務健全性の参考です。</p></section>
+
+<section class="anime-item" id="multiples" aria-labelledby="multiples-title">
+<h2 class="anime-title" id="multiples-title">PER・PBR・EV/EBITDA倍率の違い</h2>
+<figure class="diagram">
+<figcaption>図4｜誰に帰属する価値を分子にするか</figcaption>
+<div class="diagram-grid">
+<div class="diagram-card"><strong>株主価値ベース</strong>
+<p>時価総額 ÷ 純利益 → PER<br>時価総額 ÷ 株主帰属純資産 → PBR</p></div>
+<div class="diagram-card"><strong>EVベース</strong>
+<p>時価総額 ＋ 有利子負債 − 現金等 → EV<br>EV ÷ EBITDA → EV/EBITDA</p></div></div></figure>
+<div class="table-scroll " tabindex="0" role="region" aria-label="資料4｜倍率の違い">
+<table class="hub-table"><caption>資料4｜倍率の違い</caption>
+<thead>
+<tr><th scope="col">観点</th><th scope="col">PER</th><th scope="col">PBR</th><th scope="col">EV/EBITDA</th></tr></thead>
+<tbody>
+<tr><th scope="row">分子</th><td>株価・時価総額</td><td>株価・時価総額</td><td>EV</td></tr>
+
+<tr><th scope="row">分母</th><td>EPS・純利益</td><td>BPS・株主帰属純資産</td><td>EBITDA</td></tr>
+
+<tr><th scope="row">負債・資本構成</th><td>利息や株主価値に反映</td><td>純資産や株主価値に反映</td><td>分子で負債・現金を調整。影響を完全に除くわけではない</td></tr>
+
+<tr><th scope="row">減価償却</th><td>純利益に影響</td><td>資産簿価・純資産に影響</td><td>分母では原則足し戻す</td></tr>
+
+<tr><th scope="row">赤字の場合</th><td>純利益がゼロ以下では通常の倍率比較に不向き</td><td>純資産が正なら算出可能。債務超過では解釈困難</td><td>純利益が赤字でもEBITDAが正なら算出可。ゼロ以下では通常不向き</td></tr>
+
+<tr><th scope="row">業種・成長性</th><td>利益成長・リスク・一時損益</td><td>資産の質・ROE・成長期待</td><td>設備投資負担・成長性・会計処理</td></tr></tbody></table></div>
+<p class="note">倍率が低いことだけでは割安とは判断できません。同業でも成長率、収益性、リスク、会計処理や事業構成が異なります。</p>
+<p>PER・PBRの定義は<a href="#ref-4">［資料4］</a>、EV/EBITDAの詳しい考え方は<a href="ebitda-toha.html">EBITDAの解説（EV/EBITDA倍率を含む）</a>を参照してください。</p></section>
+
+<section class="anime-item" id="example" aria-labelledby="example-title">
+<h2 class="anime-title" id="example-title">共通の企業データで評価倍率を計算してみよう</h2>
+<p>ここからは一つの架空企業Aを使います。株式数は一定、非支配株主持分・優先株式はなく、純利益・純資産はすべて普通株主に帰属し、現金等は全額非事業用と仮定します。営業利益をEBITとして扱う簡略例です。</p>
+<div class="table-scroll compact" tabindex="0" role="region" aria-label="資料5-A｜架空企業Aのデータ">
+<table class="hub-table"><caption>資料5-A｜架空企業Aのデータ</caption>
+<thead>
+<tr><th scope="col">項目</th><th scope="col">数値</th></tr></thead>
+<tbody>
+<tr><th scope="row">株価</th><td>1,000円</td></tr>
+
+<tr><th scope="row">対象株式数</th><td>1,000万株</td></tr>
+
+<tr><th scope="row">時価総額</th><td>100億円</td></tr>
+
+<tr><th scope="row">売上高</th><td>150億円</td></tr>
+
+<tr><th scope="row">営業利益</th><td>15億円</td></tr>
+
+<tr><th scope="row">純利益</th><td>8億円</td></tr>
+
+<tr><th scope="row">減価償却費</th><td>5億円</td></tr>
+
+<tr><th scope="row">純資産</th><td>80億円</td></tr>
+
+<tr><th scope="row">有利子負債</th><td>40億円</td></tr>
+
+<tr><th scope="row">現金及び現金同等物</th><td>10億円</td></tr>
+
+<tr><th scope="row">EBITDA</th><td>20億円</td></tr></tbody></table></div>
+<div class="table-scroll " tabindex="0" role="region" aria-label="資料5-B｜計算結果">
+<table class="hub-table"><caption>資料5-B｜計算結果</caption>
+<thead>
+<tr><th scope="col">指標</th><th scope="col">計算</th><th scope="col">結果</th></tr></thead>
+<tbody>
+<tr><th scope="row">PER</th><td>100億円 ÷ 8億円</td><td>12.5倍</td></tr>
+
+<tr><th scope="row">PBR</th><td>100億円 ÷ 80億円</td><td>1.25倍</td></tr>
+
+<tr><th scope="row">PSR</th><td>100億円 ÷ 150億円</td><td>約0.67倍</td></tr>
+
+<tr><th scope="row">EV</th><td>100億円 ＋ 40億円 − 10億円</td><td>130億円</td></tr>
+
+<tr><th scope="row">EV/EBITDA</th><td>130億円 ÷ 20億円</td><td>6.5倍</td></tr>
+
+<tr><th scope="row">EV/EBIT</th><td>130億円 ÷ 15億円</td><td>約8.67倍</td></tr></tbody></table></div>
+<p>EPSは80円、BPSは800円なので、株価1,000円から計算してもPER12.5倍・PBR1.25倍です。評価の基準が違うため、同じ企業でも数値は異なります。すべて架空の数値で、実在銘柄の投資判断を示しません。</p></section>
+
+<section class="anime-item" id="per-pbr-roe" aria-labelledby="per-pbr-roe-title">
+<h2 class="anime-title" id="per-pbr-roe-title">PER・PBR・ROEの関係</h2>
+<p>利益・純資産・株式数の対象範囲と時点をそろえると、時価総額÷純利益と純利益÷自己資本を掛けた結果が時価総額÷自己資本になります。</p>
+<p class="formula">PBR ＝ PER × ROE（小数で代入）</p>
+<p class="formula">架空企業A：ROE ＝ 8億円 ÷ 80億円 ＝ 10%<br>PBR ＝ 12.5 × 0.10 ＝ 1.25倍</p>
+<p>通常のROEは期首・期末平均自己資本を使うことがあり、実績・予想利益や株式数の算定条件が異なる場合には厳密に一致しません。赤字・純資産ゼロ等では通常の倍率の意味にも注意が必要です。<a href="#ref-4">［資料4］</a></p>
+<p class="note">PBR1倍未満は帳簿上の株主帰属純資産より市場評価が低いことを示す場合がありますが、割安や清算時の利益を保証しません。</p></section>
+
+<section class="anime-item" id="capital" aria-labelledby="capital-title">
+<h2 class="anime-title" id="capital-title">CAPM・WACC・DCF法の関係</h2>
+<figure class="diagram">
+<figcaption>図5｜リスクの評価から事業価値へ</figcaption>
+<ol class="flow">
+<li><strong>リスクフリーレート・β・株式リスクプレミアム</strong><span>時間価値と市場リスクへの感応度、株式のリスクに対する上乗せ期待収益率</span></li>
+<li><strong>CAPM → 株主資本コスト</strong><span>株主が要求する期待収益率をモデルで推計する</span></li>
+<li><strong>負債コスト・資本構成・税効果 → WACC</strong><span>株主資本と負債のコストを加重平均する</span></li>
+<li><strong>将来FCFFをWACCで割り引く → 推計事業価値</strong><span>DCF法で将来の事業CFを現在の価値に換算する</span></li></ol></figure>
+<h3>CAPMの数値例</h3>
+<p>リスクフリーレート2%、β1.2、株式リスクプレミアム5%と仮定します。βは市場全体の変動に対する感応度であり、企業のすべてのリスクを示すわけではありません。</p>
+<p class="formula">株主資本コスト ＝ 2% ＋ 1.2 × 5% ＝ 8%</p>
+<h3>WACCの数値例</h3>
+<p>架空企業Aの株主資本の市場価値100億円、負債の市場価値40億円、税引前負債コスト3%、実効税率30%とします。利息の税効果を利用できるものと仮定します。</p>
+<p class="formula">WACC ＝ (100 ÷ 140) × 8% ＋ (40 ÷ 140) × 3% × (1 − 0.30)<br>≒ 6.31%</p>
+<p>負債の市場価値と帳簿価額が一致すると仮定しました。原則は市場価値ベースの資本構成で、実務では目標資本構成を使うこともあります。割引率はCFの通貨・期間・名目／実質・リスクと整合させます。</p>
+<p>詳しくは<a href="wacc-toha.html">WACCとは？</a>、<a href="kinri-shurui-kankei.html">教材01：金利の種類と関係</a>、<a href="dcf-toha.html">DCF法とは？</a>。<a href="#ref-2">［資料2］</a></p></section>
+
+<section class="anime-item" id="dcf" aria-labelledby="dcf-title">
+<h2 class="anime-title" id="dcf-title">DCF法で事業価値と理論株価を推計する流れ</h2>
+<p>架空企業Aが翌年度にFCFF6億円を生み、以降は毎年2%で永久に成長する安定成長モデルを仮定します。WACCは前節の未丸め値（約6.3142857%）を使い、現金等10億円、有利子負債40億円、対象株式数1,000万株は変えません。</p>
+<figure class="diagram">
+<figcaption>図6｜永久成長モデルの簡略計算</figcaption>
+<ol class="flow">
+<li><strong>翌年度FCFFと割引率・成長率を設定</strong><span>6億円、WACC約6.31%、永久成長率2%</span></li>
+<li><strong>推計事業価値</strong><span>6億円 ÷ (WACC − 2%) ≒ 139億円</span></li>
+<li><strong>推計株主価値</strong><span>推計事業価値 ＋ 10億円 − 40億円 ≒ 109億円</span></li>
+<li><strong>理論株価</strong><span>推計株主価値 ÷ 1,000万株 ≒ 1,090円</span></li></ol></figure>
+<p class="small">計算途中は丸めず、事業価値約139.07億円、株主価値約109.07億円、1株約1,090.73円。図では億円単位・10円単位で丸めています。</p>
+<p class="note">永久成長率がWACC以上の場合、この永久成長モデルは成立しません。成長率は長期的に持続可能で、必要な再投資と整合する前提を置きます。</p>
+<p>一般的な多段階DCF法では、複数年度のFCFFを予測し、各年の現在価値と、予測期間末の継続価値を現在価値へ割り引いた金額を合計します。ここでは初年度から安定成長する極めて簡略化された例を使っています。FCFEを使う場合は原則として株主資本コストで割り引き、直接株主価値を推計します。</p>
+<p>詳しくは<a href="dcf-toha.html">DCF法の計算・継続価値・感応度分析</a>。<a href="#ref-2">［資料2］</a></p></section>
+
+<section class="anime-item" id="relative" aria-labelledby="relative-title">
+<h2 class="anime-title" id="relative-title">相対評価とDCF法を比較してみよう</h2>
+<p>架空企業Aの類似企業のEV/EBITDA倍率を仮に8倍とします。これは説明用の設定で、市場平均・適正倍率ではありません。</p>
+<p class="formula">推計EV ＝ 20億円 × 8倍 ＝ 160億円<br>推計株主価値 ＝ 160億円 ＋ 10億円 − 40億円 ＝ 130億円<br>推計1株価値 ＝ 130億円 ÷ 1,000万株 ＝ 1,300円</p>
+<div class="table-scroll compact" tabindex="0" role="region" aria-label="資料6｜1株あたりの金額">
+<table class="hub-table"><caption>資料6｜1株あたりの金額</caption>
+<thead>
+<tr><th scope="col">評価方法</th><th scope="col">金額</th></tr></thead>
+<tbody>
+<tr><th scope="row">市場株価（仮定）</th><td>1,000円</td></tr>
+
+<tr><th scope="row">DCF法による簡略推計</th><td>約1,090円</td></tr>
+
+<tr><th scope="row">類似企業倍率による推計</th><td>1,300円</td></tr></tbody></table></div>
+<figure class="diagram">
+<figcaption>図7｜架空企業Aの1株価値（共通のゼロ起点・最大1,500円）</figcaption>
+<div class="bar-chart">
+<div><span>市場株価　1,000円</span>
+<div class="track">
+<div class="bar market" style="width:66.6667%"></div></div></div>
+<div><span>DCF法　約1,090円</span>
+<div class="track">
+<div class="bar dcf" style="width:72.6667%"></div></div></div>
+<div><span>類似企業倍率　1,300円</span>
+<div class="track">
+<div class="bar relative" style="width:86.6667%"></div></div></div>
+<div class="axis"><span>0円</span><span>1,500円</span></div></div></figure>
+<p>差が生じるのは、将来CF・割引率・成長率、比較対象の市場評価や企業ごとのリスク、市場の期待と需給が異なるためです。平均値を取れば正しい価値になるわけではなく、前提や比較対象の妥当性を点検します。<a href="#ref-3">［資料3］</a></p>
+<p>実際の株価が推計値より低くても、推計の前提が楽観的であれば割安とは限りません。評価値は予測株価でも売買シグナルでもありません。</p></section>
+
+<section class="anime-item" id="roic" aria-labelledby="roic-title">
+<h2 class="anime-title" id="roic-title">ROICとWACCは企業価値評価にどう関係するのか？</h2>
+<p>ROIC（投下資本利益率）は投下資本からどれだけ税引後営業利益を生み出したか、WACCは資金調達に伴う資本コストの目安を示します。比較には計算対象や期間の整合が必要です。</p>
+<div class="table-scroll compact" tabindex="0" role="region" aria-label="資料7｜ROICとWACCの比較">
+<table class="hub-table"><caption>資料7｜ROICとWACCの比較</caption>
+<thead>
+<tr><th scope="col">状態</th><th scope="col">基本的な考え方</th></tr></thead>
+<tbody>
+<tr><th scope="row">ROIC ＞ WACC</th><td>資本コストを超える収益性</td></tr>
+
+<tr><th scope="row">ROIC ≒ WACC</th><td>資本コストと同程度の収益性</td></tr>
+
+<tr><th scope="row">ROIC ＜ WACC</th><td>資本コストを十分に上回れていない可能性</td></tr></tbody></table></div>
+<p class="formula">ROICスプレッド ＝ ROIC − WACC<br>例：10% − 6.31% ≒ 3.69パーセントポイント</p>
+<p>新規投資が価値を生むかを考えるには、過去の平均ROICだけでなく、追加投資から期待される将来の収益性を見る必要があります。成長率・再投資・競争環境・利益の持続性も重要です。ROICがWACCを上回っても、すでに市場に織り込まれていれば株価が上昇するとは限りません。</p>
+<p>関連：<a href="roic-roe-roa-chigai.html">ROIC・ROE・ROAの違い</a> ／ <a href="wacc-toha.html">WACCとは？</a>。<a href="#ref-5">［資料5］</a> <a href="#ref-7">［資料7］</a></p></section>
+
+<section class="anime-item" id="industry" aria-labelledby="industry-title">
+<h2 class="anime-title" id="industry-title">業種によって企業価値評価の方法は異なる</h2>
+<div class="table-scroll " tabindex="0" role="region" aria-label="資料8｜業種・企業タイプ別の参考指標">
+<table class="hub-table"><caption>資料8｜業種・企業タイプ別の参考指標</caption>
+<thead>
+<tr><th scope="col">業種・企業タイプ</th><th scope="col">参考となる方法・指標</th><th scope="col">主な注意点</th></tr></thead>
+<tbody>
+<tr><th scope="row">製造業</th><td>PER・EV/EBITDA・DCF・ROIC</td><td>設備投資、減価償却</td></tr>
+
+<tr><th scope="row">IT・ソフトウェア</th><td>PER・PSR・DCF</td><td>成長率・無形資産</td></tr>
+
+<tr><th scope="row">小売業</th><td>PER・EV/EBITDA・FCF</td><td>在庫・運転資本・利益率</td></tr>
+
+<tr><th scope="row">銀行・金融業</th><td>PBR・ROE・PER・DDM</td><td>負債の性質・規制資本</td></tr>
+
+<tr><th scope="row">不動産業</th><td>PBR・NAV（純資産価値）・DCF</td><td>保有資産の時価・負債</td></tr>
+
+<tr><th scope="row">インフラ・資本集約型</th><td>EV/EBITDA・EV/EBIT・DCF</td><td>設備更新・資金調達負担</td></tr>
+
+<tr><th scope="row">赤字の成長企業</th><td>PSR・EV/Sales（EV÷売上高）・DCF</td><td>将来の黒字化・資金調達リスク</td></tr></tbody></table></div>
+<p>この表は参考例であり、業種別の必須指標ではありません。銀行などでは預金や利息が事業活動そのものに深く関係し、一般事業会社と同じEV/EBITDAやFCFFが適さない場合があります。赤字企業でも将来CFや資産を用いて推計できますが、予測の不確実性は大きくなり得ます。</p></section>
+
+<section class="anime-item" id="myths" aria-labelledby="myths-title">
+<h2 class="anime-title" id="myths-title">企業価値評価でよくある誤解</h2>
+<h3>誤解1：PERが低ければ必ず割安</h3>
+<p>低い成長期待や事業リスクが反映されることがあります。</p>
+<h3>誤解2：PBRが1倍未満なら必ず買い時</h3>
+<p>資産の質、収益性、将来損失、売却費用などを確認します。</p>
+<h3>誤解3：EV/EBITDAが低ければ買収価値が高い</h3>
+<p>設備投資、負債、成長性、特殊な費用、買収条件を考慮します。</p>
+<h3>誤解4：EBITDAは自由に使える現金</h3>
+<p>税金、設備投資、運転資本などが反映されないため、CFとは異なります。</p>
+<h3>誤解5：DCF法なら正確な株価が分かる</h3>
+<p>将来CF・割引率・成長率の仮定に依存します。</p>
+<h3>誤解6：WACCが低い企業ほど優良企業</h3>
+<p>資本コストだけでは収益力や財務健全性は判断できません。</p>
+<h3>誤解7：ROICがWACCを上回れば必ず株価上昇</h3>
+<p>市場価格に将来の期待が織り込まれている可能性があります。</p>
+<h3>誤解8：時価総額と企業価値は同じ</h3>
+<p>事業価値やEVでは負債、現金、非事業用資産等の扱いが異なります。</p></section>
+
+<section class="anime-item" id="roadmap" aria-labelledby="roadmap-title">
+<h2 class="anime-title" id="roadmap-title">企業価値評価を学ぶためのロードマップ</h2>
+<figure class="diagram">
+<figcaption>図8｜決算書からバリュエーションへ進む5つの段階</figcaption>
+<ol class="flow roadmap">
+<li><strong>STEP 1　決算書の基本を理解する</strong>
+<div class="link-grid"><a class="link-card" href="eigyou-keijou-junrieki-chigai.html"><strong>営業利益・経常利益・純利益</strong><span>利益の段階を区別</span></a><a class="link-card" href="jiko-shihon-hiritsu-toha.html"><strong>自己資本比率・D/Eレシオ</strong><span>有利子負債と財務健全性</span></a></div></li>
+<li><strong>STEP 2　収益力と現金創出力を理解する</strong>
+<div class="link-grid"><a class="link-card" href="ebitda-toha.html"><strong>EBITDA</strong><span>償却前の利益</span></a><a class="link-card" href="free-cash-flow-toha.html"><strong>フリーキャッシュフロー</strong><span>利益と現金の違い</span></a><a class="link-card" href="unten-shihon-toha.html"><strong>運転資本</strong><span>売掛金・在庫・買掛金</span></a><a class="link-card" href="noren-toha.html"><strong>のれん・減損損失</strong><span>買収と資産価値の変化</span></a></div></li>
+<li><strong>STEP 3　資本効率を理解する</strong>
+<div class="link-grid"><a class="link-card" href="roic-roe-roa-chigai.html"><strong>ROIC・ROE・ROA</strong><span>資本・資産の収益性</span></a></div></li>
+<li><strong>STEP 4　リスクと資本コストを理解する</strong>
+<div class="link-grid"><a class="link-card" href="wacc-toha.html"><strong>WACC</strong><span>資本コストとCAPMの関係</span></a><a class="link-card" href="kinri-shurui-kankei.html"><strong>教材01：金利の種類と関係</strong><span>リスクフリーレートの基礎</span></a></div>
+<p>CAPMの基本は<a href="#capital">本教材のCAPM・WACCの関係</a>で確認できます。</p></li>
+<li><strong>STEP 5　企業の価値を評価する</strong>
+<div class="link-grid"><a class="link-card" href="dcf-toha.html"><strong>DCF法</strong><span>将来CFと現在価値</span></a><a class="link-card" href="ev-toha.html"><strong>EV・企業価値</strong><span>市場EVと株主価値</span></a><a class="link-card" href="ebitda-toha.html"><strong>EV/EBITDA倍率</strong><span>EBITDA解説内で倍率を確認</span></a></div></li></ol></figure>
+<p>決算資料の読み方は<a href="kessan-happyou-toha.html">決算発表とは？</a>も参考になります。学習順は目安です。必要な項目から読み返せます。</p></section>
+
+<section class="anime-item" id="check" aria-labelledby="check-title">
+<h2 class="anime-title" id="check-title">初心者向け企業価値評価チェックリスト</h2>
+<p>決算短信・有価証券報告書・決算説明資料を使い、比較条件をそろえましょう。チェックは学習用で保存されません。</p>
+<ul class="checklist">
+<li><label><input type="checkbox"> <span>企業がどのような事業で利益を得ているか確認したか</span></label></li>
+<li><label><input type="checkbox"> <span>売上高・営業利益・純利益の推移を確認したか</span></label></li>
+<li><label><input type="checkbox"> <span>利益とキャッシュフローの違いを確認したか</span></label></li>
+<li><label><input type="checkbox"> <span>有利子負債と現金保有額を確認したか</span></label></li>
+<li><label><input type="checkbox"> <span>自己資本比率や資本効率を確認したか</span></label></li>
+<li><label><input type="checkbox"> <span>評価指標が株主価値・事業価値のどちらを対象とするか理解したか</span></label></li>
+<li><label><input type="checkbox"> <span>同業他社と比較したか</span></label></li>
+<li><label><input type="checkbox"> <span>過去の評価倍率と比較したか</span></label></li>
+<li><label><input type="checkbox"> <span>実績値と予想値を区別したか</span></label></li>
+<li><label><input type="checkbox"> <span>一時的な利益・損失の影響を確認したか</span></label></li>
+<li><label><input type="checkbox"> <span>設備投資・運転資本の負担を考慮したか</span></label></li>
+<li><label><input type="checkbox"> <span>成長率・割引率の仮定を確認したか</span></label></li>
+<li><label><input type="checkbox"> <span>楽観・基本・悲観など複数のシナリオを考慮したか</span></label></li>
+<li><label><input type="checkbox"> <span>一つの指標だけで投資判断をしていないか</span></label></li></ul></section>
+
+<section class="anime-item" id="faq" aria-labelledby="faq-title">
+<h2 class="anime-title" id="faq-title">企業価値評価に関するよくある質問（FAQ）</h2>
+<details>
+<summary>企業価値評価で最も重要な指標は何ですか？</summary>
+<p>一つに決められません。評価目的、業種、財務状況、成長段階に合う指標を組み合わせます。</p></details>
+<details>
+<summary>PERとEV/EBITDAはどちらを使えばよいですか？</summary>
+<p>株主価値と利益を見るPER、資本構成を調整した市場評価と償却前利益を見るEV/EBITDAは目的が異なります。</p></details>
+<details>
+<summary>企業価値と時価総額は同じですか？</summary>
+<p>同じとは限りません。時価総額は株主価値の市場評価で、EV等では負債や現金を調整します。</p></details>
+<details>
+<summary>DCF法とPERは何が違うのですか？</summary>
+<p>DCF法は将来CFを割り引く価値推計方法、PERは利益に対する株価の倍率です。比較企業のPERを使って価値推計する方法もあります。</p></details>
+<details>
+<summary>CAPMとWACCは何が違うのですか？</summary>
+<p>CAPMは株主資本コストの推計に使えるモデル、WACCは株主資本・負債のコストを加重平均したものです。</p></details>
+<details>
+<summary>WACCとROICはなぜ比較するのですか？</summary>
+<p>資本コストを上回る収益性があるかを考えるためです。将来の追加投資の収益性も重要です。</p></details>
+<details>
+<summary>赤字企業でも企業価値評価はできますか？</summary>
+<p>できます。売上高倍率、将来CF、資産を基準に考える方法などがありますが、将来の不確実性に注意します。</p></details>
+<details>
+<summary>理論株価より実際の株価が低ければ割安ですか？</summary>
+<p>必ずしもそうではありません。理論株価は前提に依存し、市場価格との違いの理由を検討する必要があります。</p></details>
+<details>
+<summary>初心者はどの指標から勉強すればよいですか？</summary>
+<p>売上高・利益・財務状況、キャッシュフローの基礎から、資本効率、資本コスト、評価手法へ進むと理解しやすくなります。</p></details>
+<details>
+<summary>企業価値評価の結果が方法によって異なるのはなぜですか？</summary>
+<p>評価対象、将来の見通し、割引率、市場の比較対象などが異なるためです。</p></details></section>
+
+<section class="anime-item" id="summary" aria-labelledby="summary-title">
+<h2 class="anime-title" id="summary-title">まとめ｜企業価値評価は複数の指標を組み合わせて考える</h2>
+<ul>
+<li>企業価値評価にはインカム・マーケット・アセットという複数のアプローチがある。</li>
+<li>PER・PBR・EV/EBITDAは評価対象と分母が異なる。</li>
+<li>DCF法は将来CFを現在価値に換算する価値推計方法。</li>
+<li>CAPM・WACCはリスクと資本コスト、ROIC・ROEは資本効率を考えるために使う。</li>
+<li>推計値は前提・業種・財務状況・成長段階に依存する。</li>
+<li>複数の視点を組み合わせ、結果の違いを生む条件を確認することが重要。</li></ul>
+<p>個別の指標を暗記するより、財務情報・収益力・資本コスト・評価手法・市場価格のつながりを理解することが、この教材の目的です。</p></section>
+
+<section class="anime-item" id="sources" aria-labelledby="sources-title">
+<h2 class="anime-title" id="sources-title">参考資料・公式情報</h2>
+<p>確認日：2026年12月8日。本文・数値例・図表は教材用に独自に整理したものです。</p>
+<ol class="source-list">
+<li id="ref-1"><a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/background/valintro.htm" target="_blank" rel="noopener noreferrer">NYU Stern / Aswath Damodaran：An Introduction to Valuation</a><span> — 価値評価の基本と評価アプローチ（用語分類は本教材用に整理）</span></li>
+<li id="ref-2"><a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/littlebook/intrinsicvsrelative.htm" target="_blank" rel="noopener noreferrer">NYU Stern / Aswath Damodaran：Intrinsic vs Relative Value</a><span> — DCF・相対評価・事業／株主価値・CFと割引率</span></li>
+<li id="ref-3"><a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/littlebook/reconcilingdcfandrelative.htm" target="_blank" rel="noopener noreferrer">NYU Stern / Aswath Damodaran：Reconciling Relative and Discounted Cash Flow Valuations</a><span> — DCFと相対評価の結果が異なる理由</span></li>
+<li id="ref-4"><a href="https://port.jpx.co.jp/jpxhp/portdocs/beginner_a_03.html" target="_blank" rel="noopener noreferrer">JPX：株価検索 はじめての方へ（検索結果の見方）</a><span> — PER・PBR・ROE・株式数・時価総額</span></li>
+<li id="ref-5"><a href="https://www.jpx.co.jp/equities/follow-up/02.html" target="_blank" rel="noopener noreferrer">東京証券取引所：資本コストや株価を意識した経営の実現に向けた対応</a><span> — 資本収益性・資本コスト・持続的な成長</span></li>
+<li id="ref-6"><a href="https://www.fsa.go.jp/search/20130917.html" target="_blank" rel="noopener noreferrer">金融庁：EDINETについて</a><span> — 有価証券報告書等の開示資料の確認先</span></li>
+<li id="ref-7"><a href="https://www.meti.go.jp/policy/economy/keiei_innovation/kigyoukaikei/ESGguidance.html" target="_blank" rel="noopener noreferrer">経済産業省：価値協創ガイダンス2.0 公表ページ</a><span> — 持続的企業価値創造と開示・対話（公開案内の検索結果を参照）</span></li>
+<li id="ref-8"><a href="https://disclosure2.edinet-fsa.go.jp/" target="_blank" rel="noopener noreferrer">金融庁：EDINET閲覧サイト</a><span> — 企業ごとの実際の開示資料を検索する入口</span></li></ol></section>
+
+<section class="anime-item" id="related" aria-labelledby="related-title">
+<h2 class="anime-title" id="related-title">関連教材・関連記事</h2>
+<div class="link-grid"><a class="link-card" href="kinri-shurui-kankei.html">教材01：金利の種類と関係</a><a class="link-card" href="bukka-shihyou-chigai.html">教材02：物価指標の違いと関係</a><a class="link-card" href="kokusai-kakaku-rimawari.html">教材03：国債価格・利回り・長期金利</a><a class="link-card" href="jishakabu-kai-toha.html">自社株買いとは？</a><a class="link-card" href="haitou-seikou-rimawari-doe-chigai.html">配当性向・配当利回り・DOEの違い</a><a class="link-card" href="kabuka-naze-ugoku.html">株価が上下する理由</a><a class="link-card" href="column.html">教材・コラム一覧</a></div></section>
+
+<section class="anime-item" id="disclaimer" aria-labelledby="disclaimer-title">
+<h2 class="anime-title" id="disclaimer-title">ご利用にあたっての注意事項</h2>
+<p>本教材は金融教育を目的とする一般的な情報提供であり、特定の銘柄や金融商品の売買を勧めるものではありません。掲載の企業・株価・評価倍率は架空の例です。実際の投資判断では最新の開示資料や前提を確認し、ご自身の判断と責任で行ってください。</p></section>
+
+<p><a href="column.html#sec-materials">教材・資料一覧へ戻る</a> ／ <a href="#top">ページ上部へ戻る</a></p>
+</main>
+</div>
+
+<div id="footer"></div>
+<script src="include.js" defer></script>
+<script src="sidebar.js" defer></script>
+</body>
+</html>
